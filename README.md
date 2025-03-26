@@ -4,9 +4,9 @@ We want to model the service offered by a house renovation company to its client
 Based on the requests of the client (the householder) contact them and select the best ones
 
 ## Members:
-* member A (Firstname, Lastname, Person Code) 
-* member B (Firstname, Lastname, Person Code)
-* member C (Firstname, Lastname, Person Code)
+* member A (Nicolo', Bossi, 10710040) 
+* member B (Alessandro, Assini, 10726342)
+* member C (Alessio, Bezzi, )
 
 ## Choreographed process
 Short description of the choreographed process
