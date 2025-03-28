@@ -6,7 +6,7 @@ Based on the requests of the client (the householder) contact them and select th
 ## Members:
 * member A (Nicolo', Bossi, 10710040) 
 * member B (Alessandro, Assini, 10726342)
-* member C (Alessio, Bezzi, )
+* member C (Alessio, Bezzi, 10710931)
 
 ## Choreographed process
 Short description of the choreographed process
