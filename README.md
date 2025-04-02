@@ -1,5 +1,5 @@
 # CLINICAL TRIAL
-
+(Description)
 
 ## Members:
 * member A (Nicolo', Bossi, 10710040) 
@@ -8,19 +8,24 @@
 
 ## Choreographed process
 
+### Description
+(Description)
 
-place here an image of the BPMN Choreography diagram
+### Image
+
+![BPMN Choreography diagram](images/choreography_model.png)
 
 
 ## Collaboration Diagram
 
+![BPMN Collaborator diagram](images/collaborator_model.png)
 
 
 ## Petri Net
 
-place here the image of the PetriNet corresponding to the ClinicalTrial executable model
 
-# Third party services
+
+## Third party services
 
 
 
