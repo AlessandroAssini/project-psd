@@ -1,19 +1,23 @@
 # CLINICAL TRIAL
+
 This project aims to model the process of defining a clinical trial, capturing the interactions among key stakeholders and ensuring a structured workflow. The model will the approval mechanisms necessary for conducting a clinical trial in a hospital setting.
 
 The process involves three main types of actors:
+
 - Initiator Hospital: The hospital that originates the research idea and defines the clinical trial protocol.
 - Collaborator Hospitals: Other hospitals participating in the trial by running the experiment based on the protocol set by the initiator and using their own data.
 - Ethical Committee: The regulatory body responsible for approving the trial protocol.
 
 ## Members:
-* member A (Nicolo' Bossi, 10710040) 
+
+* member A (Nicolo' Bossi, 10710040)
 * member B (Alessandro Assini, 10726342)
 * member C (Alessio Bezzi, 10710931)
 
 ## Choreographed process
 
 ### Description
+
 The initiator hospital starts the process by sending participation requests to potential collaborator hospitals.
 The initiator waits for responses. If no response is received within seven days, the hospital is assumed to have declined participation.
 After seven days or once all responses are collected, the initiator checks if at least five hospitals have confirmed participation.
@@ -29,24 +33,14 @@ If approved, the process ends. If not approved, the initiator revises the docume
 
 ![BPMN Choreography diagram](images/choreography_model.png)
 
-
 ## Collaboration Diagram
 
 ![BPMN Collaborator diagram](images/collaborator_model.png)
 
-
 ## Petri Net
 
-
-
 ## Third party services
-
-
 
 ## Executable process
 
 place here an image of the BPMN diagram corresponding to the executable model of the ClinicalTrial process
-
-
-
-
