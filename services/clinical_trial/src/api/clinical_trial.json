@@ -1,0 +1,421 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Clinical Trial Collaboration API",
+    "version": "1.2.0",
+    "description": "API to orchestrate the message exchange among Initiator, Ethical Committees, and Collaborators in a clinical trial workflow."
+  },
+  "servers": [
+    {
+      "url": "https://api.clinicaltrial.com/v1"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "description": "Use a JWT obtained from Keycloak to authenticate requests."
+      }
+    },
+    "schemas": {
+      "ResearchIdea": {
+        "type": "object",
+        "properties": {
+          "protocolId": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "protocolId",
+          "title"
+        ]
+      },
+      "Feedback": {
+        "type": "object",
+        "properties": {
+          "committeeId": {
+            "type": "string"
+          },
+          "protocolId": {
+            "type": "string"
+          },
+          "is_approved": {
+            "type": "boolean"
+          },
+          "comments": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "committeeId",
+          "protocolId",
+          "is_approved"
+        ]
+      },
+      "CollaboratorInvite": {
+        "type": "object",
+        "properties": {
+          "protocolId": {
+            "type": "string"
+          },
+          "collaboratorIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "title": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "protocolId",
+          "collaboratorIds",
+          "title",
+          "message"
+        ]
+      },
+      "CollaboratorFeedback": {
+        "type": "object",
+        "properties": {
+          "collaboratorId": {
+            "type": "string"
+          },
+          "protocolId": {
+            "type": "string"
+          },
+          "is_accepted": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "collaboratorId",
+          "protocolId",
+          "is_accepted"
+        ]
+      },
+      "ProtocolDocument": {
+        "type": "object",
+        "properties": {
+          "initiatorId": {
+            "type": "string"
+          },
+          "protocolId": {
+            "type": "string"
+          },
+          "content": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "initiatorId",
+          "protocolId",
+          "content"
+        ]
+      },
+      "ModificationProposal": {
+        "type": "object",
+        "properties": {
+          "collaboratorId": {
+            "type": "string"
+          },
+          "protocolId": {
+            "type": "string"
+          },
+          "modifications": {
+            "type": "string"
+          },
+          "is_approved": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "collaboratorId",
+          "protocolId",
+          "is_approved"
+        ]
+      },
+      "FinalizationRequest": {
+        "type": "object",
+        "properties": {
+          "protocolId": {
+            "type": "string"
+          },
+          "technicalSetup": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "protocolId"
+        ]
+      }
+    }
+  },
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "paths": {
+    "/initiator/{initiatorId}/idea": {
+      "post": {
+        "summary": "Initiator submits research idea to its Ethical Committee",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "initiatorId",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ResearchIdea"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Idea received, awaiting Ethical Committee feedback"
+          }
+        },
+        "callbacks": {
+          "onIdeaFeedback": {
+            "{$request.body#/initiatorId}/idea/feedback": {
+              "post": {
+                "summary": "Ethical Committee sends feedback on research idea",
+                "requestBody": {
+                  "required": true,
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/Feedback"
+                      }
+                    }
+                  }
+                },
+                "responses": {
+                  "200": {
+                    "description": "Feedback received"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/initiator/{initiatorId}/collaborators/invite": {
+      "post": {
+        "summary": "Initiator invites Collaborators to join the trial",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "initiatorId",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CollaboratorInvite"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Invites sent; awaiting feedback (max 7 days)"
+          }
+        },
+        "callbacks": {
+          "onCollaboratorInviteResponse": {
+            "{$request.body#/initiatorId}/collaborators/feedback": {
+              "post": {
+                "summary": "Collaborator sends feedback (accept/reject) or may not respond within 7 days",
+                "requestBody": {
+                  "required": true,
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/CollaboratorFeedback"
+                      }
+                    }
+                  }
+                },
+                "responses": {
+                  "200": {
+                    "description": "Feedback received"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/initiator/{initiatorId}/document": {
+      "post": {
+        "summary": "Initiator submits full protocol document to its Ethical Committee",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "initiatorId",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProtocolDocument"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Document received, awaiting Ethical Committee feedback"
+          }
+        },
+        "callbacks": {
+          "onDocumentFeedback": {
+            "{$request.body#/initiatorId}/document/feedback": {
+              "post": {
+                "summary": "Ethical Committee feedback on full document",
+                "requestBody": {
+                  "required": true,
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/Feedback"
+                      }
+                    }
+                  }
+                },
+                "responses": {
+                  "200": {
+                    "description": "Feedback received"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/collaborator/{collaboratorId}/document": {
+      "post": {
+        "summary": "Initiator sends approved document to Collaborator for final feedback",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "collaboratorId",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProtocolDocument"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Document delivered; awaiting collaborator feedback"
+          }
+        },
+        "callbacks": {
+          "onModificationProposal": {
+            "{$request.body#/collaboratorId}/modifications": {
+              "post": {
+                "summary": "Collaborator proposes modifications or positive feedback",
+                "requestBody": {
+                  "required": true,
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/ModificationProposal"
+                      }
+                    }
+                  }
+                },
+                "responses": {
+                  "200": {
+                    "description": "Proposal received"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/initiator/{initiatorId}/finalize": {
+      "post": {
+        "summary": "Initiator finalizes the protocol and requests technical setup",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "initiatorId",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FinalizationRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Final document and setup request registered"
+          }
+        }
+      }
+    }
+  }
+}
