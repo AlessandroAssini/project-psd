@@ -58,7 +58,9 @@ Petri Net of the collaboration diagram above
 
 ## Third party services
 
-- **TrialConnect**: service used to retrieve collaborators
+- **TrialConnect**
+- **service 1**
+- **service 2**
 
 ## Executable process
 
