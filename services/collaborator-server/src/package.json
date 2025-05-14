@@ -1,0 +1,16 @@
+{
+    "name": "research-collaboration-external-api",
+    "version": "1.0.0",
+    "description": "RESTful endpoints exposed by each Collaborator in the research‑trial negotiation workflow (Ethical Committee interactions are handled on another host).",
+    "license": "UNLICENSED",
+    
+    "private": true,
+    "main": "index.js",
+    "scripts": {
+        "prestart": "npm install --only=prod",
+        "start": "node index.js"    },
+    "dependencies": {
+        "express": "^4.18.0",
+        "@oas-tools/core": "^3.0.0"
+    }
+}

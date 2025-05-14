@@ -1,0 +1,16 @@
+{
+    "name": "trialconnect-api",
+    "version": "1.0.0",
+    "description": "A service to find collaborators for clinical trials based on research ideas.",
+    "license": "UNLICENSED",
+    
+    "private": true,
+    "main": "index.js",
+    "scripts": {
+        "prestart": "npm install --only=prod",
+        "start": "node index.js"    },
+    "dependencies": {
+        "express": "^4.18.0",
+        "@oas-tools/core": "^3.0.0"
+    }
+}
