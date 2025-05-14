@@ -40,17 +40,21 @@ Afterward, the **initiator handles the technical setup** required to support the
 
 ## Collaboration Diagram
 
+Collaboration diagram of the initiator
+
 ![BPMN Collaborator diagram](images/png/bpmn/collaborator_model.png)
 
 [pdf version](images/pdf/bpmn/collaborator_model.pdf)
 
 ## Petri Net
 
+Petri Net of the collaboration diagram above
+
 ![Petri Net of the Collaborator diagram](images/png/petri/petrinet.png)
 
 [pdf version](images/pdf/petri/petrinet.pdf)
 
-[subprocesses](processes/petri/subprocess)
+[Petri Nets of the subprocesses](processes/petri/subprocess)
 
 ## Third party services
 
