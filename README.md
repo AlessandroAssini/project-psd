@@ -46,6 +46,12 @@ Afterward, the **initiator handles the technical setup** required to support the
 
 ## Petri Net
 
+![Petri Net of the Collaborator diagram](images/png/petri/petrinet.png)
+
+[pdf version](images/pdf/petri/petrinet.pdf)
+
+[subprocesses](processes/petri/subprocess)
+
 ## Third party services
 
 ## Executable process

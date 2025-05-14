@@ -7,11 +7,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p10</text>
         <graphics>
-          <offset x="730" y="240"/>
+          <offset x="950" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="730" y="200"/>
+        <position x="950" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -19,11 +19,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p9</text>
         <graphics>
-          <offset x="410" y="510"/>
+          <offset x="800" y="320"/>
         </graphics>
       </name>
       <graphics>
-        <position x="400" y="460"/>
+        <position x="800" y="280"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -31,11 +31,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p22</text>
         <graphics>
-          <offset x="230" y="500"/>
+          <offset x="950" y="320"/>
         </graphics>
       </name>
       <graphics>
-        <position x="230" y="460"/>
+        <position x="950" y="280"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -43,11 +43,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p27</text>
         <graphics>
-          <offset x="1070" y="240"/>
+          <offset x="1250" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1070" y="200"/>
+        <position x="1250" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -55,11 +55,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p26</text>
         <graphics>
-          <offset x="910" y="240"/>
+          <offset x="1100" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="910" y="200"/>
+        <position x="1100" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -67,11 +67,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p29</text>
         <graphics>
-          <offset x="1250" y="240"/>
+          <offset x="1400" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1250" y="200"/>
+        <position x="1400" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -79,11 +79,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p1</text>
         <graphics>
-          <offset x="30" y="240"/>
+          <offset x="50" y="320"/>
         </graphics>
       </name>
       <graphics>
-        <position x="30" y="200"/>
+        <position x="50" y="280"/>
         <dimension x="40" y="40"/>
       </graphics>
       <initialMarking>
@@ -94,11 +94,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p2</text>
         <graphics>
-          <offset x="170" y="240"/>
+          <offset x="200" y="320"/>
         </graphics>
       </name>
       <graphics>
-        <position x="170" y="200"/>
+        <position x="200" y="280"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -106,23 +106,23 @@ Manual editing may break compatibility.-->
       <name>
         <text>p3</text>
         <graphics>
-          <offset x="330" y="240"/>
+          <offset x="350" y="320"/>
         </graphics>
       </name>
       <graphics>
-        <position x="330" y="200"/>
+        <position x="350" y="280"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
     <place id="p5">
       <name>
-        <text>xor-join</text>
+        <text>p5</text>
         <graphics>
-          <offset x="300" y="390"/>
+          <offset x="500" y="320"/>
         </graphics>
       </name>
       <graphics>
-        <position x="330" y="360"/>
+        <position x="500" y="280"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -130,23 +130,23 @@ Manual editing may break compatibility.-->
       <name>
         <text>p6</text>
         <graphics>
-          <offset x="1560" y="240"/>
+          <offset x="1700" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1560" y="200"/>
+        <position x="1700" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
     <place id="p7">
       <name>
-        <text>xor-split</text>
+        <text>p7</text>
         <graphics>
-          <offset x="470" y="400"/>
+          <offset x="650" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="470" y="360"/>
+        <position x="650" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -154,11 +154,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p9</text>
         <graphics>
-          <offset x="530" y="240"/>
+          <offset x="800" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="530" y="200"/>
+        <position x="800" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -166,11 +166,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p31</text>
         <graphics>
-          <offset x="1400" y="240"/>
+          <offset x="1550" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1400" y="200"/>
+        <position x="1550" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -178,11 +178,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p34</text>
         <graphics>
-          <offset x="1820" y="90"/>
+          <offset x="2000" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1820" y="50"/>
+        <position x="2000" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -190,11 +190,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p33</text>
         <graphics>
-          <offset x="1650" y="90"/>
+          <offset x="1850" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1650" y="50"/>
+        <position x="1850" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -202,11 +202,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p36</text>
         <graphics>
-          <offset x="1910" y="240"/>
+          <offset x="2000" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1914" y="196"/>
+        <position x="2000" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -214,11 +214,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p35</text>
         <graphics>
-          <offset x="1750" y="240"/>
+          <offset x="1850" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1751" y="196"/>
+        <position x="1850" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -226,23 +226,23 @@ Manual editing may break compatibility.-->
       <name>
         <text>p38</text>
         <graphics>
-          <offset x="1930" y="160"/>
+          <offset x="2150" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1934" y="120"/>
+        <position x="2150" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
     <place id="p39">
       <name>
-        <text>p39</text>
+        <text/>
         <graphics>
-          <offset x="2110" y="240"/>
+          <offset x="2300" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2110" y="196"/>
+        <position x="2300" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -250,11 +250,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p43</text>
         <graphics>
-          <offset x="2180" y="90"/>
+          <offset x="2300" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2180" y="50"/>
+        <position x="2300" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -262,11 +262,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p42</text>
         <graphics>
-          <offset x="2010" y="90"/>
+          <offset x="2150" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2010" y="50"/>
+        <position x="2150" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -274,11 +274,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p45</text>
         <graphics>
-          <offset x="2480" y="90"/>
+          <offset x="2600" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2481" y="50"/>
+        <position x="2600" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -286,11 +286,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p44</text>
         <graphics>
-          <offset x="2320" y="90"/>
+          <offset x="2450" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2320" y="50"/>
+        <position x="2450" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -298,11 +298,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p47</text>
         <graphics>
-          <offset x="2750" y="90"/>
+          <offset x="2900" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2751" y="50"/>
+        <position x="2900" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -310,11 +310,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p46</text>
         <graphics>
-          <offset x="2620" y="90"/>
+          <offset x="2750" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2621" y="50"/>
+        <position x="2750" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -322,11 +322,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>p48</text>
         <graphics>
-          <offset x="1250" y="390"/>
+          <offset x="2450" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1249" y="349"/>
+        <position x="2450" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
@@ -334,11 +334,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t50</text>
         <graphics>
-          <offset x="1250" y="320"/>
+          <offset x="2520" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1250" y="279"/>
+        <position x="2525" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -351,11 +351,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>prepare and find</text>
         <graphics>
-          <offset x="620" y="240"/>
+          <offset x="870" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="640" y="200"/>
+        <position x="875" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -368,11 +368,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>generate, analyze, revise</text>
         <graphics>
-          <offset x="270" y="510"/>
+          <offset x="830" y="330"/>
         </graphics>
       </name>
       <graphics>
-        <position x="320" y="460"/>
+        <position x="875" y="280"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -385,11 +385,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t21</text>
         <graphics>
-          <offset x="230" y="400"/>
+          <offset x="1020" y="320"/>
         </graphics>
       </name>
       <graphics>
-        <position x="230" y="360"/>
+        <position x="1025" y="280"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -402,11 +402,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>sottoprocesso</text>
         <graphics>
-          <offset x="810" y="240"/>
+          <offset x="1020" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="820" y="200"/>
+        <position x="1025" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -419,11 +419,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>draft protocol</text>
         <graphics>
-          <offset x="990" y="240"/>
+          <offset x="1170" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="990" y="200"/>
+        <position x="1175" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -436,11 +436,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t26</text>
         <graphics>
-          <offset x="1150" y="240"/>
+          <offset x="1320" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1150" y="200"/>
+        <position x="1325" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -453,11 +453,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>analyze</text>
         <graphics>
-          <offset x="1500" y="240"/>
+          <offset x="1620" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1500" y="200"/>
+        <position x="1625" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -470,11 +470,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t28</text>
         <graphics>
-          <offset x="1320" y="240"/>
+          <offset x="1470" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1320" y="200"/>
+        <position x="1475" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -487,11 +487,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>start</text>
         <graphics>
-          <offset x="100" y="240"/>
+          <offset x="120" y="320"/>
         </graphics>
       </name>
       <graphics>
-        <position x="100" y="200"/>
+        <position x="125" y="280"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -504,11 +504,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>propose</text>
         <graphics>
-          <offset x="240" y="240"/>
+          <offset x="270" y="320"/>
         </graphics>
       </name>
       <graphics>
-        <position x="240" y="200"/>
+        <position x="275" y="280"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -521,11 +521,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t5</text>
         <graphics>
-          <offset x="330" y="320"/>
+          <offset x="420" y="320"/>
         </graphics>
       </name>
       <graphics>
-        <position x="330" y="280"/>
+        <position x="425" y="280"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -538,11 +538,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>evaluate</text>
         <graphics>
-          <offset x="400" y="400"/>
+          <offset x="570" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="400" y="360"/>
+        <position x="575" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -555,11 +555,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t8</text>
         <graphics>
-          <offset x="530" y="400"/>
+          <offset x="720" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="530" y="360"/>
+        <position x="725" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -572,11 +572,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t9</text>
         <graphics>
-          <offset x="470" y="500"/>
+          <offset x="720" y="320"/>
         </graphics>
       </name>
       <graphics>
-        <position x="470" y="460"/>
+        <position x="725" y="280"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -589,11 +589,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t30</text>
         <graphics>
-          <offset x="1560" y="90"/>
+          <offset x="1770" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1563" y="52"/>
+        <position x="1775" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -606,11 +606,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>draft_protocol_subprocess</text>
         <graphics>
-          <offset x="1690" y="100"/>
+          <offset x="1890" y="120"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1730" y="50"/>
+        <position x="1925" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -623,11 +623,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t31</text>
         <graphics>
-          <offset x="1650" y="240"/>
+          <offset x="1770" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1649" y="196"/>
+        <position x="1775" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -640,11 +640,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t34</text>
         <graphics>
-          <offset x="2000" y="240"/>
+          <offset x="2070" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2005" y="196"/>
+        <position x="2075" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -657,11 +657,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>generate</text>
         <graphics>
-          <offset x="1830" y="240"/>
+          <offset x="1920" y="250"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1832" y="196"/>
+        <position x="1925" y="210"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -674,11 +674,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t36</text>
         <graphics>
-          <offset x="1820" y="160"/>
+          <offset x="2070" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1821" y="120"/>
+        <position x="2075" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -691,11 +691,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t35</text>
         <graphics>
-          <offset x="1930" y="90"/>
+          <offset x="2070" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1930" y="50"/>
+        <position x="2075" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -708,11 +708,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>t37</text>
         <graphics>
-          <offset x="2110" y="160"/>
+          <offset x="2220" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2110" y="120"/>
+        <position x="2225" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -725,11 +725,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>data sharing</text>
         <graphics>
-          <offset x="2110" y="90"/>
+          <offset x="2220" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2110" y="50"/>
+        <position x="2225" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -742,11 +742,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>technical setup</text>
         <graphics>
-          <offset x="2400" y="90"/>
+          <offset x="2510" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2400" y="50"/>
+        <position x="2525" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -759,11 +759,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>final_protocol_version_subprocess</text>
         <graphics>
-          <offset x="2200" y="110"/>
+          <offset x="2300" y="50"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2239" y="50"/>
+        <position x="2365" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -776,11 +776,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>end</text>
         <graphics>
-          <offset x="2680" y="90"/>
+          <offset x="2840" y="110"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2681" y="50"/>
+        <position x="2825" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -793,11 +793,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>sharing_agreement_&amp;_technical_setup_subprocess</text>
         <graphics>
-          <offset x="2460" y="110"/>
+          <offset x="2570" y="50"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2541" y="50"/>
+        <position x="2675" y="70"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -810,11 +810,11 @@ Manual editing may break compatibility.-->
       <name>
         <text>analyze and revise</text>
         <graphics>
-          <offset x="2110" y="390"/>
+          <offset x="2350" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="2110" y="350"/>
+        <position x="2375" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -872,7 +872,9 @@ Manual editing may break compatibility.-->
           <offset x="500.0" y="-12.0"/>
         </graphics>
       </inscription>
-      <graphics/>
+      <graphics>
+        <position x="2245" y="230"/>
+      </graphics>
       <toolspecific tool="WoPeD" version="1.0">
         <probability>1.0</probability>
         <displayProbabilityOn>false</displayProbabilityOn>
@@ -998,7 +1000,10 @@ Manual editing may break compatibility.-->
           <offset x="500.0" y="-12.0"/>
         </graphics>
       </inscription>
-      <graphics/>
+      <graphics>
+        <position x="970" y="370"/>
+        <position x="595" y="370"/>
+      </graphics>
       <toolspecific tool="WoPeD" version="1.0">
         <probability>1.0</probability>
         <displayProbabilityOn>false</displayProbabilityOn>
@@ -1306,7 +1311,12 @@ Manual editing may break compatibility.-->
           <offset x="500.0" y="-12.0"/>
         </graphics>
       </inscription>
-      <graphics/>
+      <graphics>
+        <position x="2470" y="230"/>
+        <position x="2320" y="230"/>
+        <position x="2245" y="300"/>
+        <position x="1495" y="300"/>
+      </graphics>
       <toolspecific tool="WoPeD" version="1.0">
         <probability>1.0</probability>
         <displayProbabilityOn>false</displayProbabilityOn>
@@ -1640,10 +1650,10 @@ Manual editing may break compatibility.-->
         <position x="11" y="33"/>
         <dimension x="1425" y="509"/>
       </bounds>
-      <scale>92</scale>
-      <treeWidthRight>1105</treeWidthRight>
-      <overviewPanelVisible>true</overviewPanelVisible>
-      <treeHeightOverview>100</treeHeightOverview>
+      <scale>108</scale>
+      <treeWidthRight>1413</treeWidthRight>
+      <overviewPanelVisible>false</overviewPanelVisible>
+      <treeHeightOverview>2</treeHeightOverview>
       <treePanelVisible>true</treePanelVisible>
       <verticalLayout>false</verticalLayout>
       <resources/>
