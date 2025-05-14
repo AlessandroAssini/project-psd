@@ -42,9 +42,9 @@ Afterward, the **initiator handles the technical setup** required to support the
 
 Collaboration diagram of the initiator
 
-![BPMN Collaborator diagram](images/png/bpmn/collaborator_model.png)
+![BPMN Collaborator diagram](images/png/bpmn/clinicaltrial_collaboration.png)
 
-[pdf version](images/pdf/bpmn/collaborator_model.pdf)
+[pdf version](images/pdf/bpmn/clinicaltrial_collaboration.pdf)
 
 ## Petri Net
 
@@ -61,7 +61,35 @@ Petri Net of the collaboration diagram above
 - **TrialConnect**
 - **Collaborator-server**
 
-This service defines the RESTful API exposed by a research Collaborator. It enables interactions with the Initiator (Research Lab) during the setup and negotiation phases of a clinical trial.
+### TrialConnect
+
+This service defines the RESTful API. It enables the initiator to search collaborator applyng filters.
+
+**🔧 Available Endpoints**
+
+**GET /collaborators**
+
+This endpoint allows users to search for clinical trial collaborators based on research criteria.
+- The request includes query parameters such as disease area, country, trial phase, institution, and general keywords.
+- The response is a JSON array of `Collaborator` objects matching the filters applied:
+    `{
+        "id": "collab_123",
+        "name": "Dr. Jane Smith",
+        "email": "jane.smith@example.org",
+        "affiliation": "University Hospital Zurich",
+        "expertise": ["Oncology", "Immunotherapy"],
+        "trial_experience": ["I", "II", "III"],
+        "location": "Switzerland"
+    }`
+- Response code: `200 OK` (successful), `400 Bad Request`, or `500 Internal Server Error`
+
+**📘 Interaction Flow**
+
+**Search Collaborators** – The Initiator uses this endpoint to find suitable collaborators based on expertise, location, and trial phase experience.
+
+### Collaborator-server
+
+This service defines the RESTful API exposed by a research Collaborators. It enables interactions with the Initiator (Research Lab) during the setup and negotiation phases of a clinical trial.
 
 **🔧 Available Endpoints**
 
