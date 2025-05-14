@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="UTF-8"?><definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC" xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI" xmlns:signavio="http://www.signavio.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" exporter="Signavio Process Editor, http://www.signavio.com" exporterVersion="19.0.0" expressionLanguage="http://www.w3.org/TR/XPath" id="sid-124e20de-fa35-47e8-98a0-91a0e2365c07" targetNamespace="http://www.signavio.com" typeLanguage="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL http://www.omg.org/spec/BPMN/2.0/20100501/BPMN20.xsd">
+   <collaboration id="sid-d6a4b734-ba47-4af6-8a36-b56ebfd97284">
+      <extensionElements>
+         <signavio:signavioDiagramMetaData metaKey="revisionid" metaValue="092fb243189f41d8a134ee0defc457ff"/>
+      </extensionElements>
+      <textAnnotation id="sid-0E6FE88B-C419-42BE-A233-165B689E7B69" signavio:alignment="left" textFormat="text/plain">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <text>collaborators that want to partecipate in the research idea</text>
+      </textAnnotation>
+   </collaboration>
+   <message id="sid-AE937D05-0C8D-4DB2-B8AA-F0F83B4BC62F" name="">
+      <extensionElements>
+         <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+         <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+      </extensionElements>
+   </message>
+   <message id="sid-F542861D-B915-443A-9515-D3F0A5B2BE25" name="">
+      <extensionElements>
+         <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+         <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+      </extensionElements>
+   </message>
+   <message id="sid-6F7E3F20-0A36-4113-85DE-223AE46F9AB8" name="">
+      <extensionElements>
+         <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+         <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+      </extensionElements>
+   </message>
+   <message id="sid-c29cb9fd-f148-440c-a25b-cc0be1dc7242"/>
+   <message id="sid-bf500e0c-bf6b-4c4a-9685-9eb36f14785c"/>
+   <choreography id="sid-b5e2142e-ae9b-4fa0-b0bd-5240d7dcb5e4" isClosed="false">
+      <participant id="sid-93B2733F-A1B3-44CB-B9D9-B06297157D16" name="initiator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-E08205CC-3687-4EF4-BB7E-BB541155D0B2" name="collaborators">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <participantMultiplicity id="sid-68bbf31d-5c08-4c51-bb58-07ae6073a553" maximum="2" minimum="2"/>
+      </participant>
+      <participant id="sid-B86F62C8-1902-4D12-8522-3199749C2695" name="initiator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-A8BEF4E4-4D31-4E95-83EF-91BFA4AF2015" name="collaborator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-73EDBC7D-2262-4A69-B52B-5B884AC87B68" name="collaborator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-AFAB3A89-9F8D-42A6-9CD9-C5BA215556A2" name="initiator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-1A601B9D-832A-48C5-9DBC-5FBE6E180CDB" name="initiator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-396C530B-0682-4B53-BB6D-9DC8137A5B71" name="collaborators">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <participantMultiplicity id="sid-957a2bf4-504d-46cf-816d-126169a986e3" maximum="2" minimum="2"/>
+      </participant>
+      <participant id="sid-2132E99D-D1D0-4271-A4C5-C6A9341A85A3" name="initiator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-F68187BD-B0E9-47A0-A6C9-721C39321E70" name="collaborator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-CBAA1BCE-70FD-40AE-80EE-DCFA85E9144F" name="collaborator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-E0BC71C2-9B9A-4224-921A-BE2F00EF18D6" name="initiator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-1653BAAD-2BB6-4D90-AD6B-6447D8CF289E" name="initiator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-25EBF0B0-7A38-4938-A186-A749F6051E5C" name="collaborators">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <participantMultiplicity id="sid-9e34fec1-0a13-479f-b7db-dfcd8424c2f3" maximum="2" minimum="2"/>
+      </participant>
+      <participant id="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1" name="initiator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-542E68DF-7B13-44DF-9B7F-70C6129129A3" name="collaborators">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <participantMultiplicity id="sid-1d4ceeba-de56-4c73-92da-ab7d951876dc" maximum="2" minimum="2"/>
+      </participant>
+      <participant id="sid-908F2E99-9D9C-4DD1-938D-0C4A161D0493" name="initiator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-863F9182-CBF9-4812-97B5-70D91F1356CE" name="collaborators">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <participantMultiplicity id="sid-74cb7a4d-a514-4911-86d0-4dfefcd4d34e" maximum="2" minimum="2"/>
+      </participant>
+      <messageFlow id="sid-d0237ff9-f6fd-4686-a75a-c45f3927f9ff" sourceRef="sid-B86F62C8-1902-4D12-8522-3199749C2695" targetRef="sid-A8BEF4E4-4D31-4E95-83EF-91BFA4AF2015"/>
+      <messageFlow id="sid-636fded0-faa3-461f-9b18-9cc39dc391c2" sourceRef="sid-73EDBC7D-2262-4A69-B52B-5B884AC87B68" targetRef="sid-AFAB3A89-9F8D-42A6-9CD9-C5BA215556A2"/>
+      <messageFlow id="sid-11dac16b-cf00-4a30-abd8-509f4b9d58df" sourceRef="sid-2132E99D-D1D0-4271-A4C5-C6A9341A85A3" targetRef="sid-F68187BD-B0E9-47A0-A6C9-721C39321E70"/>
+      <messageFlow id="sid-7f2aced8-0b9a-4a09-b5ea-def8f75aa20b" sourceRef="sid-CBAA1BCE-70FD-40AE-80EE-DCFA85E9144F" targetRef="sid-E0BC71C2-9B9A-4224-921A-BE2F00EF18D6"/>
+      <messageFlow id="sid-3edfe72d-44bd-4f90-b194-468b043fc86a" messageRef="sid-AE937D05-0C8D-4DB2-B8AA-F0F83B4BC62F" sourceRef="sid-1653BAAD-2BB6-4D90-AD6B-6447D8CF289E" targetRef="sid-25EBF0B0-7A38-4938-A186-A749F6051E5C"/>
+      <messageFlow id="sid-52592cf9-8e04-4daa-851a-54e6a55329fd" messageRef="sid-F542861D-B915-443A-9515-D3F0A5B2BE25" sourceRef="sid-25EBF0B0-7A38-4938-A186-A749F6051E5C" targetRef="sid-1653BAAD-2BB6-4D90-AD6B-6447D8CF289E"/>
+      <messageFlow id="sid-47f1cec0-2520-4301-b8aa-40bc3374745c" messageRef="sid-6F7E3F20-0A36-4113-85DE-223AE46F9AB8" sourceRef="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1" targetRef="sid-542E68DF-7B13-44DF-9B7F-70C6129129A3"/>
+      <messageFlow id="sid-7f8ee66b-98ee-44f1-8717-ebfd1ca3f427" messageRef="sid-c29cb9fd-f148-440c-a25b-cc0be1dc7242" sourceRef="sid-542E68DF-7B13-44DF-9B7F-70C6129129A3" targetRef="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1"/>
+      <messageFlow id="sid-4d94f567-3315-4b0c-9427-cfd9ac78aee0" messageRef="sid-bf500e0c-bf6b-4c4a-9685-9eb36f14785c" sourceRef="sid-908F2E99-9D9C-4DD1-938D-0C4A161D0493" targetRef="sid-863F9182-CBF9-4812-97B5-70D91F1356CE"/>
+      <textAnnotation id="sid-BFE84E89-2589-4F0D-B69C-DF08FA8C737C" signavio:alignment="left" textFormat="text/plain">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <text>the loop continue until  all the collaborators and the initiator agree on the trial protocol</text>
+      </textAnnotation>
+      <association associationDirection="None" id="sid-B9E2C3A4-DB32-4A41-9EEA-E13D272ECDFD" sourceRef="sid-901DFFFD-EDE3-41CC-9A1C-E3C385FF9FB5" targetRef="sid-BFE84E89-2589-4F0D-B69C-DF08FA8C737C">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </association>
+      <startEvent id="sid-3E244A27-4E0D-4387-8B48-F4E0001EBBD1" name="">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <outgoing>sid-BEA18D15-0F9A-40B9-BEAD-306F3938AA23</outgoing>
+      </startEvent>
+      <subChoreography id="sid-6284D450-9075-4BD4-9462-D9E6ECE1FD63" initiatingParticipantRef="sid-93B2733F-A1B3-44CB-B9D9-B06297157D16" loopType="None" name="">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <incoming>sid-BEA18D15-0F9A-40B9-BEAD-306F3938AA23</incoming>
+         <outgoing>sid-143E1D1B-2B70-4197-BB12-DB50CB00A25E</outgoing>
+         <participantRef>sid-93B2733F-A1B3-44CB-B9D9-B06297157D16</participantRef>
+         <participantRef>sid-E08205CC-3687-4EF4-BB7E-BB541155D0B2</participantRef>
+         <startEvent id="sid-812BE961-FF50-4497-8E65-0B94B39860D2" name="">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+            <outgoing>sid-A3A3EC7D-2058-4109-A7B3-694C8376C636</outgoing>
+         </startEvent>
+         <choreographyTask id="sid-DF83EDF9-EE78-4FA6-9900-65CED34597C3" initiatingParticipantRef="sid-B86F62C8-1902-4D12-8522-3199749C2695" loopType="None" name="propose &#10;research &#10;idea">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+            <incoming>sid-A3A3EC7D-2058-4109-A7B3-694C8376C636</incoming>
+            <outgoing>sid-3FB7597C-EDC8-4285-8DE2-3C79CB8A5735</outgoing>
+            <participantRef>sid-B86F62C8-1902-4D12-8522-3199749C2695</participantRef>
+            <participantRef>sid-A8BEF4E4-4D31-4E95-83EF-91BFA4AF2015</participantRef>
+            <messageFlowRef>sid-d0237ff9-f6fd-4686-a75a-c45f3927f9ff</messageFlowRef>
+         </choreographyTask>
+         <eventBasedGateway eventGatewayType="Exclusive" gatewayDirection="Diverging" id="sid-65B05CE8-62BB-4C23-96B5-8EB560F10892" instantiate="false" name="">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+            <incoming>sid-3FB7597C-EDC8-4285-8DE2-3C79CB8A5735</incoming>
+            <outgoing>sid-DEC89D76-7B0D-4218-AEAC-C962D05A242F</outgoing>
+            <outgoing>sid-F8955479-F9D8-45A7-8334-96600A8E9A0A</outgoing>
+         </eventBasedGateway>
+         <exclusiveGateway gatewayDirection="Converging" id="sid-E914CEBE-979A-4BBA-A2F9-ADB36DEAD0F9" name="">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+            <incoming>sid-B309CD0B-75AE-4EA9-BA99-B1562D2CBC6D</incoming>
+            <incoming>sid-E6F9F34F-4FD7-49F9-8EB0-9D01567F122D</incoming>
+            <outgoing>sid-46BA6EB0-E86C-41C5-B653-A3B2DFFD3E07</outgoing>
+         </exclusiveGateway>
+         <endEvent id="sid-6DD3EA30-D235-48F5-AC18-EA5D3FFF327D" name="">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+            <incoming>sid-46BA6EB0-E86C-41C5-B653-A3B2DFFD3E07</incoming>
+         </endEvent>
+         <intermediateCatchEvent id="sid-589AC3FD-D520-487A-B2A3-7254FB03B356" name="7 days">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+            <incoming>sid-DEC89D76-7B0D-4218-AEAC-C962D05A242F</incoming>
+            <outgoing>sid-B309CD0B-75AE-4EA9-BA99-B1562D2CBC6D</outgoing>
+            <timerEventDefinition id="sid-0cfd5172-251c-40d8-b95c-ae94c165a209"/>
+         </intermediateCatchEvent>
+         <choreographyTask id="sid-9C053CEB-1E23-4F96-813C-5967C9B47782" initiatingParticipantRef="sid-73EDBC7D-2262-4A69-B52B-5B884AC87B68" loopType="None" name="feasibility&#10;feedback">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+            <incoming>sid-F8955479-F9D8-45A7-8334-96600A8E9A0A</incoming>
+            <outgoing>sid-E6F9F34F-4FD7-49F9-8EB0-9D01567F122D</outgoing>
+            <participantRef>sid-73EDBC7D-2262-4A69-B52B-5B884AC87B68</participantRef>
+            <participantRef>sid-AFAB3A89-9F8D-42A6-9CD9-C5BA215556A2</participantRef>
+            <messageFlowRef>sid-636fded0-faa3-461f-9b18-9cc39dc391c2</messageFlowRef>
+         </choreographyTask>
+         <sequenceFlow id="sid-A3A3EC7D-2058-4109-A7B3-694C8376C636" name="" sourceRef="sid-812BE961-FF50-4497-8E65-0B94B39860D2" targetRef="sid-DF83EDF9-EE78-4FA6-9900-65CED34597C3">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+         <sequenceFlow id="sid-3FB7597C-EDC8-4285-8DE2-3C79CB8A5735" name="" sourceRef="sid-DF83EDF9-EE78-4FA6-9900-65CED34597C3" targetRef="sid-65B05CE8-62BB-4C23-96B5-8EB560F10892">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+         <sequenceFlow id="sid-DEC89D76-7B0D-4218-AEAC-C962D05A242F" name="" sourceRef="sid-65B05CE8-62BB-4C23-96B5-8EB560F10892" targetRef="sid-589AC3FD-D520-487A-B2A3-7254FB03B356">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+         <sequenceFlow id="sid-46BA6EB0-E86C-41C5-B653-A3B2DFFD3E07" name="" sourceRef="sid-E914CEBE-979A-4BBA-A2F9-ADB36DEAD0F9" targetRef="sid-6DD3EA30-D235-48F5-AC18-EA5D3FFF327D">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+         <sequenceFlow id="sid-B309CD0B-75AE-4EA9-BA99-B1562D2CBC6D" name="" sourceRef="sid-589AC3FD-D520-487A-B2A3-7254FB03B356" targetRef="sid-E914CEBE-979A-4BBA-A2F9-ADB36DEAD0F9">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+         <sequenceFlow id="sid-F8955479-F9D8-45A7-8334-96600A8E9A0A" name="" sourceRef="sid-65B05CE8-62BB-4C23-96B5-8EB560F10892" targetRef="sid-9C053CEB-1E23-4F96-813C-5967C9B47782">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+         <sequenceFlow id="sid-E6F9F34F-4FD7-49F9-8EB0-9D01567F122D" name="" sourceRef="sid-9C053CEB-1E23-4F96-813C-5967C9B47782" targetRef="sid-E914CEBE-979A-4BBA-A2F9-ADB36DEAD0F9">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+      </subChoreography>
+      <subChoreography id="sid-901DFFFD-EDE3-41CC-9A1C-E3C385FF9FB5" initiatingParticipantRef="sid-1A601B9D-832A-48C5-9DBC-5FBE6E180CDB" loopType="Standard" name="">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <incoming>sid-143E1D1B-2B70-4197-BB12-DB50CB00A25E</incoming>
+         <outgoing>sid-AE78217F-C723-4385-AC6F-BC43E838EEF0</outgoing>
+         <participantRef>sid-1A601B9D-832A-48C5-9DBC-5FBE6E180CDB</participantRef>
+         <participantRef>sid-396C530B-0682-4B53-BB6D-9DC8137A5B71</participantRef>
+         <startEvent id="sid-01EA89A0-C878-4597-8E61-13540136B613" name="">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+            <outgoing>sid-05033DC9-891A-41FB-8EBE-23F927B45B52</outgoing>
+         </startEvent>
+         <choreographyTask id="sid-D8C983DB-CF11-4B57-B6BE-52C256FCFC51" initiatingParticipantRef="sid-2132E99D-D1D0-4271-A4C5-C6A9341A85A3" loopType="None" name="send draft protocol">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+            <incoming>sid-05033DC9-891A-41FB-8EBE-23F927B45B52</incoming>
+            <outgoing>sid-FA8122F5-96EA-4EC6-94EA-012A8ACE52F6</outgoing>
+            <participantRef>sid-2132E99D-D1D0-4271-A4C5-C6A9341A85A3</participantRef>
+            <participantRef>sid-F68187BD-B0E9-47A0-A6C9-721C39321E70</participantRef>
+            <messageFlowRef>sid-11dac16b-cf00-4a30-abd8-509f4b9d58df</messageFlowRef>
+         </choreographyTask>
+         <choreographyTask id="sid-33DA2524-0F51-4673-831E-428432C51926" initiatingParticipantRef="sid-CBAA1BCE-70FD-40AE-80EE-DCFA85E9144F" loopType="None" name="protocol review &#10;and&#10;approval">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+            <incoming>sid-FA8122F5-96EA-4EC6-94EA-012A8ACE52F6</incoming>
+            <outgoing>sid-809C9042-D975-4635-A52C-4B4164A16180</outgoing>
+            <participantRef>sid-CBAA1BCE-70FD-40AE-80EE-DCFA85E9144F</participantRef>
+            <participantRef>sid-E0BC71C2-9B9A-4224-921A-BE2F00EF18D6</participantRef>
+            <messageFlowRef>sid-7f2aced8-0b9a-4a09-b5ea-def8f75aa20b</messageFlowRef>
+         </choreographyTask>
+         <endEvent id="sid-29F39BF2-8AA5-45B3-A05B-678EEBD434DF" name="">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+            <incoming>sid-809C9042-D975-4635-A52C-4B4164A16180</incoming>
+         </endEvent>
+         <sequenceFlow id="sid-05033DC9-891A-41FB-8EBE-23F927B45B52" name="" sourceRef="sid-01EA89A0-C878-4597-8E61-13540136B613" targetRef="sid-D8C983DB-CF11-4B57-B6BE-52C256FCFC51">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+         <sequenceFlow id="sid-FA8122F5-96EA-4EC6-94EA-012A8ACE52F6" name="" sourceRef="sid-D8C983DB-CF11-4B57-B6BE-52C256FCFC51" targetRef="sid-33DA2524-0F51-4673-831E-428432C51926">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+         <sequenceFlow id="sid-809C9042-D975-4635-A52C-4B4164A16180" name="" sourceRef="sid-33DA2524-0F51-4673-831E-428432C51926" targetRef="sid-29F39BF2-8AA5-45B3-A05B-678EEBD434DF">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+      </subChoreography>
+      <choreographyTask id="sid-8BB940EA-61BB-42E4-AF72-96283AEAEE73" initiatingParticipantRef="sid-1653BAAD-2BB6-4D90-AD6B-6447D8CF289E" loopType="None" name="sign data&#10;sharing &#10;agreement">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <incoming>sid-9A3D1A14-11EA-4797-9CEA-E3A7E0865012</incoming>
+         <outgoing>sid-DC5165F9-0C28-4F7B-B51D-D748667E3CF3</outgoing>
+         <participantRef>sid-1653BAAD-2BB6-4D90-AD6B-6447D8CF289E</participantRef>
+         <participantRef>sid-25EBF0B0-7A38-4938-A186-A749F6051E5C</participantRef>
+         <messageFlowRef>sid-3edfe72d-44bd-4f90-b194-468b043fc86a</messageFlowRef>
+         <messageFlowRef>sid-52592cf9-8e04-4daa-851a-54e6a55329fd</messageFlowRef>
+      </choreographyTask>
+      <choreographyTask id="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9" initiatingParticipantRef="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1" loopType="None" name="technical setup">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <incoming>sid-DC5165F9-0C28-4F7B-B51D-D748667E3CF3</incoming>
+         <outgoing>sid-72ABF1C8-423F-4FBC-B5A6-D4E34FB93E13</outgoing>
+         <participantRef>sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1</participantRef>
+         <participantRef>sid-542E68DF-7B13-44DF-9B7F-70C6129129A3</participantRef>
+         <messageFlowRef>sid-47f1cec0-2520-4301-b8aa-40bc3374745c</messageFlowRef>
+         <messageFlowRef>sid-7f8ee66b-98ee-44f1-8717-ebfd1ca3f427</messageFlowRef>
+      </choreographyTask>
+      <endEvent id="sid-F0FBEF46-EFCA-4ED7-9FD7-DF27DFC5F8BC" name="">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <incoming>sid-72ABF1C8-423F-4FBC-B5A6-D4E34FB93E13</incoming>
+      </endEvent>
+      <choreographyTask id="sid-7DBE0E45-816E-4EAE-8E21-13E78500133C" initiatingParticipantRef="sid-908F2E99-9D9C-4DD1-938D-0C4A161D0493" loopType="None" name="send final version of the clinical trial protocol">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+         <incoming>sid-AE78217F-C723-4385-AC6F-BC43E838EEF0</incoming>
+         <outgoing>sid-9A3D1A14-11EA-4797-9CEA-E3A7E0865012</outgoing>
+         <participantRef>sid-908F2E99-9D9C-4DD1-938D-0C4A161D0493</participantRef>
+         <participantRef>sid-863F9182-CBF9-4812-97B5-70D91F1356CE</participantRef>
+         <messageFlowRef>sid-4d94f567-3315-4b0c-9427-cfd9ac78aee0</messageFlowRef>
+      </choreographyTask>
+      <sequenceFlow id="sid-BEA18D15-0F9A-40B9-BEAD-306F3938AA23" name="" sourceRef="sid-3E244A27-4E0D-4387-8B48-F4E0001EBBD1" targetRef="sid-6284D450-9075-4BD4-9462-D9E6ECE1FD63">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="sid-143E1D1B-2B70-4197-BB12-DB50CB00A25E" name="" sourceRef="sid-6284D450-9075-4BD4-9462-D9E6ECE1FD63" targetRef="sid-901DFFFD-EDE3-41CC-9A1C-E3C385FF9FB5">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="sid-DC5165F9-0C28-4F7B-B51D-D748667E3CF3" name="" sourceRef="sid-8BB940EA-61BB-42E4-AF72-96283AEAEE73" targetRef="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="sid-72ABF1C8-423F-4FBC-B5A6-D4E34FB93E13" name="" sourceRef="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9" targetRef="sid-F0FBEF46-EFCA-4ED7-9FD7-DF27DFC5F8BC">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="sid-AE78217F-C723-4385-AC6F-BC43E838EEF0" name="" sourceRef="sid-901DFFFD-EDE3-41CC-9A1C-E3C385FF9FB5" targetRef="sid-7DBE0E45-816E-4EAE-8E21-13E78500133C">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+      <sequenceFlow id="sid-9A3D1A14-11EA-4797-9CEA-E3A7E0865012" name="" sourceRef="sid-7DBE0E45-816E-4EAE-8E21-13E78500133C" targetRef="sid-8BB940EA-61BB-42E4-AF72-96283AEAEE73">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
+   </choreography>
+   <bpmndi:BPMNDiagram id="sid-6fa2dbfa-e3e9-4e5e-be77-4a81d95f181f">
+      <bpmndi:BPMNPlane bpmnElement="sid-b5e2142e-ae9b-4fa0-b0bd-5240d7dcb5e4" id="sid-e8d91662-502b-49ff-9de6-d637815d505c">
+         <bpmndi:BPMNShape bpmnElement="sid-0E6FE88B-C419-42BE-A233-165B689E7B69" id="sid-0E6FE88B-C419-42BE-A233-165B689E7B69_gui">
+            <omgdc:Bounds height="50.0" width="207.4626870770362" x="2059.1236749667423" y="992.5430728309088"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-3E244A27-4E0D-4387-8B48-F4E0001EBBD1" id="sid-3E244A27-4E0D-4387-8B48-F4E0001EBBD1_gui">
+            <omgdc:Bounds height="30.0" width="30.0" x="241.37929248469754" y="695.79307283091"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-6284D450-9075-4BD4-9462-D9E6ECE1FD63" id="sid-6284D450-9075-4BD4-9462-D9E6ECE1FD63_gui" isExpanded="true">
+            <omgdc:Bounds height="578.7975815562603" width="862.8768342525492" x="371.8742426838595" y="421.7930728309092"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-93B2733F-A1B3-44CB-B9D9-B06297157D16" choreographyActivityShape="sid-6284D450-9075-4BD4-9462-D9E6ECE1FD63_gui" id="sid-93B2733F-A1B3-44CB-B9D9-B06297157D16_gui" isMessageVisible="false" participantBandKind="top_initiating">
+            <omgdc:Bounds height="20.0" width="862.8768342525492" x="371.8742426838595" y="421.7930728309092"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="40.885711669921875" x="782.8693751301486" y="423.7930728309092"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-E08205CC-3687-4EF4-BB7E-BB541155D0B2" choreographyActivityShape="sid-6284D450-9075-4BD4-9462-D9E6ECE1FD63_gui" id="sid-E08205CC-3687-4EF4-BB7E-BB541155D0B2_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
+            <omgdc:Bounds height="30.0" width="862.8768342525492" x="371.8742426838595" y="970.5906543871695"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="70.20001220703125" x="768.2122248615939" y="972.5906543871695"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-812BE961-FF50-4497-8E65-0B94B39860D2" id="sid-812BE961-FF50-4497-8E65-0B94B39860D2_gui">
+            <omgdc:Bounds height="30.0" width="30.0" x="409.9574261971924" y="673.7930728309085"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-DF83EDF9-EE78-4FA6-9900-65CED34597C3" id="sid-DF83EDF9-EE78-4FA6-9900-65CED34597C3_gui">
+            <omgdc:Bounds height="140.00000000000023" width="150.0" x="484.9574261971925" y="618.793072830909"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="36.0" width="46.28571319580078" x="536.8145695992921" y="668.793072830909"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-B86F62C8-1902-4D12-8522-3199749C2695" choreographyActivityShape="sid-DF83EDF9-EE78-4FA6-9900-65CED34597C3_gui" id="sid-B86F62C8-1902-4D12-8522-3199749C2695_gui" isMessageVisible="true" participantBandKind="top_initiating">
+            <omgdc:Bounds height="20.0" width="150.0" x="484.9574261971925" y="618.793072830909"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="40.885711669921875" x="539.5145703622316" y="620.793072830909"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-A8BEF4E4-4D31-4E95-83EF-91BFA4AF2015" choreographyActivityShape="sid-DF83EDF9-EE78-4FA6-9900-65CED34597C3_gui" id="sid-A8BEF4E4-4D31-4E95-83EF-91BFA4AF2015_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
+            <omgdc:Bounds height="20.0" width="150.0" x="484.9574261971925" y="738.7930728309092"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="64.028564453125" x="527.94314397063" y="740.7930728309092"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-65B05CE8-62BB-4C23-96B5-8EB560F10892" id="sid-65B05CE8-62BB-4C23-96B5-8EB560F10892_gui">
+            <omgdc:Bounds height="40.49999999999983" width="40.124775269999475" x="680.1029973455252" y="670.0430728309088"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-E914CEBE-979A-4BBA-A2F9-ADB36DEAD0F9" id="sid-E914CEBE-979A-4BBA-A2F9-ADB36DEAD0F9_gui" isMarkerVisible="true">
+            <omgdc:Bounds height="40.0" width="40.0" x="1090.9056251783043" y="668.7930728309084"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-6DD3EA30-D235-48F5-AC18-EA5D3FFF327D" id="sid-6DD3EA30-D235-48F5-AC18-EA5D3FFF327D_gui">
+            <omgdc:Bounds height="28.0" width="28.0" x="1175.9056251783043" y="676.0430728309088"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-589AC3FD-D520-487A-B2A3-7254FB03B356" id="sid-589AC3FD-D520-487A-B2A3-7254FB03B356_gui">
+            <omgdc:Bounds height="30.124999999999147" width="30.13989101342105" x="867.8742426838594" y="833.1293636090402"/>
+            <bpmndi:BPMNLabel labelStyle="sid-d672e5f1-ae97-4e18-b612-d33e0c05b804">
+               <omgdc:Bounds height="11.0" width="33.235713958740234" x="866.2563857044893" y="865.1293636090402"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-9C053CEB-1E23-4F96-813C-5967C9B47782" id="sid-9C053CEB-1E23-4F96-813C-5967C9B47782_gui">
+            <omgdc:Bounds height="140.0" width="150.0" x="851.2277726155246" y="524.9180728309093"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="24.0" width="49.371429443359375" x="901.5420578938449" y="580.9180728309093"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-73EDBC7D-2262-4A69-B52B-5B884AC87B68" choreographyActivityShape="sid-9C053CEB-1E23-4F96-813C-5967C9B47782_gui" id="sid-73EDBC7D-2262-4A69-B52B-5B884AC87B68_gui" isMessageVisible="true" participantBandKind="top_initiating">
+            <omgdc:Bounds height="20.0" width="150.0" x="851.2277726155246" y="524.9180728309093"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="64.028564453125" x="894.2134903889621" y="526.9180728309093"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-AFAB3A89-9F8D-42A6-9CD9-C5BA215556A2" choreographyActivityShape="sid-9C053CEB-1E23-4F96-813C-5967C9B47782_gui" id="sid-AFAB3A89-9F8D-42A6-9CD9-C5BA215556A2_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
+            <omgdc:Bounds height="20.0" width="150.0" x="851.2277726155246" y="644.9180728309093"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="40.885711669921875" x="905.7849167805637" y="646.9180728309093"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-901DFFFD-EDE3-41CC-9A1C-E3C385FF9FB5" id="sid-901DFFFD-EDE3-41CC-9A1C-E3C385FF9FB5_gui" isExpanded="true">
+            <omgdc:Bounds height="433.5294054948747" width="602.9411665708553" x="1378.583477741084" y="493.7930728309093"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-1A601B9D-832A-48C5-9DBC-5FBE6E180CDB" choreographyActivityShape="sid-901DFFFD-EDE3-41CC-9A1C-E3C385FF9FB5_gui" id="sid-1A601B9D-832A-48C5-9DBC-5FBE6E180CDB_gui" isMessageVisible="false" participantBandKind="top_initiating">
+            <omgdc:Bounds height="20.0" width="602.9411665708553" x="1378.583477741084" y="493.7930728309093"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="40.885711669921875" x="1659.6116302069042" y="495.7930728309093"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-396C530B-0682-4B53-BB6D-9DC8137A5B71" choreographyActivityShape="sid-901DFFFD-EDE3-41CC-9A1C-E3C385FF9FB5_gui" id="sid-396C530B-0682-4B53-BB6D-9DC8137A5B71_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
+            <omgdc:Bounds height="30.0" width="602.9411665708553" x="1378.583477741084" y="897.322478325784"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="70.20001220703125" x="1644.9544799383496" y="899.322478325784"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-01EA89A0-C878-4597-8E61-13540136B613" id="sid-01EA89A0-C878-4597-8E61-13540136B613_gui">
+            <omgdc:Bounds height="30.0" width="30.0" x="1430.732040101839" y="695.7930728309086"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-D8C983DB-CF11-4B57-B6BE-52C256FCFC51" id="sid-D8C983DB-CF11-4B57-B6BE-52C256FCFC51_gui">
+            <omgdc:Bounds height="140.0" width="150.0" x="1505.732040101839" y="640.7930728309086"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="104.91427612304688" x="1528.2749020403155" y="702.7930728309086"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-2132E99D-D1D0-4271-A4C5-C6A9341A85A3" choreographyActivityShape="sid-D8C983DB-CF11-4B57-B6BE-52C256FCFC51_gui" id="sid-2132E99D-D1D0-4271-A4C5-C6A9341A85A3_gui" isMessageVisible="true" participantBandKind="top_initiating">
+            <omgdc:Bounds height="20.0" width="150.0" x="1505.732040101839" y="640.7930728309086"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="40.885711669921875" x="1560.289184266878" y="642.7930728309086"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-F68187BD-B0E9-47A0-A6C9-721C39321E70" choreographyActivityShape="sid-D8C983DB-CF11-4B57-B6BE-52C256FCFC51_gui" id="sid-F68187BD-B0E9-47A0-A6C9-721C39321E70_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
+            <omgdc:Bounds height="20.0" width="150.0" x="1505.732040101839" y="760.7930728309086"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="64.028564453125" x="1548.7177578752764" y="762.7930728309086"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-33DA2524-0F51-4673-831E-428432C51926" id="sid-33DA2524-0F51-4673-831E-428432C51926_gui">
+            <omgdc:Bounds height="140.0" width="150.0" x="1700.732040101839" y="640.7930728309086"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="36.0" width="82.5428466796875" x="1734.4606167619952" y="690.7930728309086"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-CBAA1BCE-70FD-40AE-80EE-DCFA85E9144F" choreographyActivityShape="sid-33DA2524-0F51-4673-831E-428432C51926_gui" id="sid-CBAA1BCE-70FD-40AE-80EE-DCFA85E9144F_gui" isMessageVisible="true" participantBandKind="top_initiating">
+            <omgdc:Bounds height="20.0" width="150.0" x="1700.732040101839" y="640.7930728309086"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="64.028564453125" x="1743.7177578752764" y="642.7930728309086"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-E0BC71C2-9B9A-4224-921A-BE2F00EF18D6" choreographyActivityShape="sid-33DA2524-0F51-4673-831E-428432C51926_gui" id="sid-E0BC71C2-9B9A-4224-921A-BE2F00EF18D6_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
+            <omgdc:Bounds height="20.0" width="150.0" x="1700.732040101839" y="760.7930728309086"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="40.885711669921875" x="1755.289184266878" y="762.7930728309086"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-29F39BF2-8AA5-45B3-A05B-678EEBD434DF" id="sid-29F39BF2-8AA5-45B3-A05B-678EEBD434DF_gui">
+            <omgdc:Bounds height="28.0" width="28.0" x="1895.732040101839" y="696.7930728309086"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-8BB940EA-61BB-42E4-AF72-96283AEAEE73" id="sid-8BB940EA-61BB-42E4-AF72-96283AEAEE73_gui">
+            <omgdc:Bounds height="150.0" width="150.0" x="2269.5595693606865" y="618.7930728309084"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="36.0" width="57.857147216796875" x="2315.630995752288" y="668.7930728309084"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-1653BAAD-2BB6-4D90-AD6B-6447D8CF289E" choreographyActivityShape="sid-8BB940EA-61BB-42E4-AF72-96283AEAEE73_gui" id="sid-1653BAAD-2BB6-4D90-AD6B-6447D8CF289E_gui" isMessageVisible="true" participantBandKind="top_initiating">
+            <omgdc:Bounds height="20.0" width="150.0" x="2269.5595693606865" y="618.7930728309084"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="40.885711669921875" x="2324.1167135257256" y="620.7930728309084"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-25EBF0B0-7A38-4938-A186-A749F6051E5C" choreographyActivityShape="sid-8BB940EA-61BB-42E4-AF72-96283AEAEE73_gui" id="sid-25EBF0B0-7A38-4938-A186-A749F6051E5C_gui" isMessageVisible="true" participantBandKind="bottom_non_initiating">
+            <omgdc:Bounds height="30.0" width="150.0" x="2269.5595693606865" y="738.7930728309084"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="70.19999694824219" x="2309.4595708865654" y="740.7930728309084"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9" id="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9_gui">
+            <omgdc:Bounds height="150.0" width="150.0" x="2497.9954637546316" y="618.7930728309084"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="81.0" x="2532.4954637546316" y="680.7930728309084"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1" choreographyActivityShape="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9_gui" id="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1_gui" isMessageVisible="true" participantBandKind="top_initiating">
+            <omgdc:Bounds height="20.0" width="150.0" x="2497.9954637546316" y="618.7930728309084"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="40.885711669921875" x="2552.5526079196707" y="620.7930728309084"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-542E68DF-7B13-44DF-9B7F-70C6129129A3" choreographyActivityShape="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9_gui" id="sid-542E68DF-7B13-44DF-9B7F-70C6129129A3_gui" isMessageVisible="true" participantBandKind="bottom_non_initiating">
+            <omgdc:Bounds height="30.0" width="150.0" x="2497.9954637546316" y="738.7930728309084"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="70.19999694824219" x="2537.8954652805105" y="740.7930728309084"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-F0FBEF46-EFCA-4ED7-9FD7-DF27DFC5F8BC" id="sid-F0FBEF46-EFCA-4ED7-9FD7-DF27DFC5F8BC_gui">
+            <omgdc:Bounds height="28.0" width="28.0" x="2692.9954637546316" y="674.7930728309084"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-7DBE0E45-816E-4EAE-8E21-13E78500133C" id="sid-7DBE0E45-816E-4EAE-8E21-13E78500133C_gui">
+            <omgdc:Bounds height="150.0" width="150.00000000000023" x="2027.5246443119393" y="623.7930728309084"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="24.0" width="131.14285278320335" x="2036.9532179203377" y="679.7930728309084"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-908F2E99-9D9C-4DD1-938D-0C4A161D0493" choreographyActivityShape="sid-7DBE0E45-816E-4EAE-8E21-13E78500133C_gui" id="sid-908F2E99-9D9C-4DD1-938D-0C4A161D0493_gui" isMessageVisible="true" participantBandKind="top_initiating">
+            <omgdc:Bounds height="20.0" width="150.00000000000023" x="2027.5246443119393" y="623.7930728309084"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="40.885711669921875" x="2082.0817884769785" y="625.7930728309084"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-863F9182-CBF9-4812-97B5-70D91F1356CE" choreographyActivityShape="sid-7DBE0E45-816E-4EAE-8E21-13E78500133C_gui" id="sid-863F9182-CBF9-4812-97B5-70D91F1356CE_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
+            <omgdc:Bounds height="30.0" width="150.00000000000023" x="2027.5246443119393" y="743.7930728309084"/>
+            <bpmndi:BPMNLabel labelStyle="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+               <omgdc:Bounds height="12.0" width="70.19999694824219" x="2067.4246458378184" y="745.7930728309084"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-BFE84E89-2589-4F0D-B69C-DF08FA8C737C" id="sid-BFE84E89-2589-4F0D-B69C-DF08FA8C737C_gui">
+            <omgdc:Bounds height="50.0" width="247.4358943939444" x="2038.123674966742" y="413.7930728309101"/>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNEdge bpmnElement="sid-BEA18D15-0F9A-40B9-BEAD-306F3938AA23" id="sid-BEA18D15-0F9A-40B9-BEAD-306F3938AA23_gui">
+            <omgdi:waypoint x="271.37929248469754" y="710.8040099249498"/>
+            <omgdi:waypoint x="371.8742426838595" y="710.8772847730066"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-A3A3EC7D-2058-4109-A7B3-694C8376C636" id="sid-A3A3EC7D-2058-4109-A7B3-694C8376C636_gui">
+            <omgdi:waypoint x="439.9574261971924" y="688.7930728309086"/>
+            <omgdi:waypoint x="484.9574261971925" y="688.7930728309088"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-3FB7597C-EDC8-4285-8DE2-3C79CB8A5735" id="sid-3FB7597C-EDC8-4285-8DE2-3C79CB8A5735_gui">
+            <omgdi:waypoint x="634.9574261971925" y="690.288598221019"/>
+            <omgdi:waypoint x="680.1029973455252" y="691.1888161930636"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-DEC89D76-7B0D-4218-AEAC-C962D05A242F" id="sid-DEC89D76-7B0D-4218-AEAC-C962D05A242F_gui">
+            <omgdi:waypoint x="700.6669446714" y="710.5430728309087"/>
+            <omgdi:waypoint x="700.6669446714" y="848.64272054499"/>
+            <omgdi:waypoint x="867.8742426838594" y="848.6427205449901"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-46BA6EB0-E86C-41C5-B653-A3B2DFFD3E07" id="sid-46BA6EB0-E86C-41C5-B653-A3B2DFFD3E07_gui">
+            <omgdi:waypoint x="1130.9056251783043" y="689.4793785633926"/>
+            <omgdi:waypoint x="1175.9056251783043" y="689.9093148691253"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-B309CD0B-75AE-4EA9-BA99-B1562D2CBC6D" id="sid-B309CD0B-75AE-4EA9-BA99-B1562D2CBC6D_gui">
+            <omgdi:waypoint x="898.0141336972805" y="848.6427205449901"/>
+            <omgdi:waypoint x="1111.4056251783043" y="848.64272054499"/>
+            <omgdi:waypoint x="1111.4056251783043" y="708.7930728309084"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-143E1D1B-2B70-4197-BB12-DB50CB00A25E" id="sid-143E1D1B-2B70-4197-BB12-DB50CB00A25E_gui">
+            <omgdi:waypoint x="1234.7510769364087" y="699.7195404409752"/>
+            <omgdi:waypoint x="1378.583477741084" y="699.719540440975"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-B9E2C3A4-DB32-4A41-9EEA-E13D272ECDFD" id="sid-B9E2C3A4-DB32-4A41-9EEA-E13D272ECDFD_gui">
+            <omgdi:waypoint x="1963.5135656408647" y="493.7930728309093"/>
+            <omgdi:waypoint x="2038.123674966742" y="439.5906346999963"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-DC5165F9-0C28-4F7B-B51D-D748667E3CF3" id="sid-DC5165F9-0C28-4F7B-B51D-D748667E3CF3_gui">
+            <omgdi:waypoint x="2419.5595693606865" y="693.7930728309084"/>
+            <omgdi:waypoint x="2497.9954637546316" y="693.7930728309084"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-F8955479-F9D8-45A7-8334-96600A8E9A0A" id="sid-F8955479-F9D8-45A7-8334-96600A8E9A0A_gui">
+            <omgdi:waypoint x="700.1653849805249" y="670.0430728309088"/>
+            <omgdi:waypoint x="700.1653849805249" y="594.9180728309093"/>
+            <omgdi:waypoint x="851.2277726155246" y="594.9180728309093"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-E6F9F34F-4FD7-49F9-8EB0-9D01567F122D" id="sid-E6F9F34F-4FD7-49F9-8EB0-9D01567F122D_gui">
+            <omgdi:waypoint x="1001.2277726155246" y="594.9180728309093"/>
+            <omgdi:waypoint x="1111.4056251783043" y="594.9180728309093"/>
+            <omgdi:waypoint x="1111.4056251783043" y="668.7930728309084"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-72ABF1C8-423F-4FBC-B5A6-D4E34FB93E13" id="sid-72ABF1C8-423F-4FBC-B5A6-D4E34FB93E13_gui">
+            <omgdi:waypoint x="2647.9954637546316" y="688.7930728309084"/>
+            <omgdi:waypoint x="2692.9954637546316" y="688.7930728309084"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-05033DC9-891A-41FB-8EBE-23F927B45B52" id="sid-05033DC9-891A-41FB-8EBE-23F927B45B52_gui">
+            <omgdi:waypoint x="1460.732040101839" y="710.7930728309086"/>
+            <omgdi:waypoint x="1505.732040101839" y="710.7930728309086"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-FA8122F5-96EA-4EC6-94EA-012A8ACE52F6" id="sid-FA8122F5-96EA-4EC6-94EA-012A8ACE52F6_gui">
+            <omgdi:waypoint x="1655.732040101839" y="710.7930728309086"/>
+            <omgdi:waypoint x="1700.732040101839" y="710.7930728309086"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-809C9042-D975-4635-A52C-4B4164A16180" id="sid-809C9042-D975-4635-A52C-4B4164A16180_gui">
+            <omgdi:waypoint x="1850.732040101839" y="710.7930728309086"/>
+            <omgdi:waypoint x="1895.732040101839" y="710.7930728309086"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-AE78217F-C723-4385-AC6F-BC43E838EEF0" id="sid-AE78217F-C723-4385-AC6F-BC43E838EEF0_gui">
+            <omgdi:waypoint x="1981.5246443119393" y="693.7930728309084"/>
+            <omgdi:waypoint x="2027.5246443119393" y="693.7930728309084"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-9A3D1A14-11EA-4797-9CEA-E3A7E0865012" id="sid-9A3D1A14-11EA-4797-9CEA-E3A7E0865012_gui">
+            <omgdi:waypoint x="2177.5246443119395" y="693.7930728309084"/>
+            <omgdi:waypoint x="2269.5595693606865" y="693.7930728309084"/>
+         </bpmndi:BPMNEdge>
+      </bpmndi:BPMNPlane>
+      <bpmndi:BPMNLabelStyle id="sid-d672e5f1-ae97-4e18-b612-d33e0c05b804">
+         <omgdc:Font isBold="false" isItalic="false" isStrikeThrough="false" isUnderline="false" name="Arial" size="11.0"/>
+      </bpmndi:BPMNLabelStyle>
+      <bpmndi:BPMNLabelStyle id="sid-8f80845f-39ff-4037-9a1f-af75eb9a1dd7">
+         <omgdc:Font isBold="false" isItalic="false" isStrikeThrough="false" isUnderline="false" name="Arial" size="12.0"/>
+      </bpmndi:BPMNLabelStyle>
+   </bpmndi:BPMNDiagram>
+</definitions>
