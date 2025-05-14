@@ -58,6 +58,8 @@ Petri Net of the collaboration diagram above
 
 ## Third party services
 
+- **TrialConnect**: service used to retrieve collaborators
+
 ## Executable process
 
 place here an image of the BPMN diagram corresponding to the executable model of the ClinicalTrial process

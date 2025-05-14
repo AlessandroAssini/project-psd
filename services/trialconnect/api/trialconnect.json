@@ -1,0 +1,144 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "TrialConnect API",
+    "description": "A service to find collaborators for clinical trials based on research ideas.",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://trialconnect.example.com/v1 ",
+      "description": "Production server"
+    }
+  ],
+  "paths": {
+    "/collaborators": {
+      "get": {
+        "summary": "Search for clinical trial collaborators",
+        "description": "Retrieve a list of potential collaborators based on filters like disease area, location, experience, etc.",
+        "operationId": "searchCollaborators",
+        "parameters": [
+          {
+            "name": "disease_area",
+            "in": "query",
+            "description": "Disease area or therapeutic focus (e.g., oncology, cardiology).",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "description": "ISO country code or name (e.g., US, United States).",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "trial_phase",
+            "in": "query",
+            "description": "Phase of clinical trial experience (e.g., I, II, III, IV).",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "institution",
+            "in": "query",
+            "description": "Institution or organization name.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "keyword",
+            "in": "query",
+            "description": "General keyword filter (e.g., 'immunotherapy', 'diabetes').",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful response with a list of collaborators.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Collaborator"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad request (invalid or missing parameters)."
+          },
+          "500": {
+            "description": "Internal server error."
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Collaborator": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique identifier of the collaborator."
+          },
+          "name": {
+            "type": "string",
+            "description": "Full name of the collaborator."
+          },
+          "email": {
+            "type": "string",
+            "format": "email",
+            "description": "Email address of the collaborator."
+          },
+          "affiliation": {
+            "type": "string",
+            "description": "Institution or organization they belong to."
+          },
+          "expertise": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Areas of medical or research expertise."
+          },
+          "trial_experience": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Phases of clinical trials they've worked on."
+          },
+          "location": {
+            "type": "string",
+            "description": "Geographic location or country."
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "email",
+          "affiliation",
+          "expertise",
+          "trial_experience",
+          "location"
+        ]
+      }
+    }
+  }
+}
