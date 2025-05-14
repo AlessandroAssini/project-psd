@@ -61,11 +61,9 @@ Petri Net of the collaboration diagram above
 - **TrialConnect**
 - **Collaborator-server**
 
-# Collaborator Service
-
 This service defines the RESTful API exposed by a research Collaborator. It enables interactions with the Initiator (Research Lab) during the setup and negotiation phases of a clinical trial.
 
-## 🔧 Available Endpoints
+**🔧 Available Endpoints**
 
 **1. POST /feasibility-check**  
 This endpoint allows the Initiator to send a Research Idea and ask whether the Collaborator is available and able to participate.  
@@ -102,18 +100,13 @@ The Collaborator receives configuration details (e.g., VPN, access credentials, 
   `{ "ready": true or false, "checklist": { "dbAccess": true, "vpn": true, ... } }`  
 - Response code: `200 OK`
 
-## 📘 Interaction Flow
+**📘 Interaction Flow**
 
 1. **Feasibility Check** – The Initiator sends the Research Idea and asks each Collaborator if they are able to join.
 2. **Protocol Review** – Collaborators review the protocol draft and request modifications if necessary.
 3. **Protocol Final** – The final version of the protocol is sent for confirmation and formal agreement.
 4. **Data Agreement** – The Collaborator signs the data agreement, establishing roles and responsibilities for data processing.
 5. **Technical Setup** – The Collaborator receives IT configuration details and confirms technical readiness.
-
----
-
-> This service assumes that each Collaborator is externally managed as a black-box system, exposing only the endpoints listed above.
-- **service 2**
 
 ## Executable process
 
