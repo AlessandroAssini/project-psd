@@ -59,7 +59,60 @@ Petri Net of the collaboration diagram above
 ## Third party services
 
 - **TrialConnect**
-- **service 1**
+- **Collaborator-server**
+
+# Collaborator Service
+
+This service defines the RESTful API exposed by a research Collaborator. It enables interactions with the Initiator (Research Lab) during the setup and negotiation phases of a clinical trial.
+
+## 🔧 Available Endpoints
+
+**1. POST /feasibility-check**  
+This endpoint allows the Initiator to send a Research Idea and ask whether the Collaborator is available and able to participate.  
+- The request body contains a `ResearchIdea` object with the following fields: title, clinical area, estimated duration, and required resources.  
+- The response is a JSON object:  
+  `{ "feasible": true or false, "notes": "optional notes from the Collaborator" }`  
+- Response code: `200 OK`
+
+**2. POST /protocol-review**  
+This endpoint allows the Collaborator to review a draft version of the research protocol.  
+- The request body contains a `ProtocolDraft` object, including: version, objectives, methods, schedule, and inclusion criteria.  
+- The response is a JSON object:  
+  `{ "approved": true or false, "requestedChanges": [ list of change requests ] }`  
+- Response code: `200 OK`
+
+**3. POST /protocol-final**  
+After all feedback and approvals are collected, the Initiator sends the final protocol version. The Collaborator uses this endpoint to confirm participation.  
+- The request body includes a `FinalProtocol` object: id of the draft, version number, and attachments.  
+- The response is a JSON object:  
+  `{ "accepted": true or false, "notes": "optional notes from the Collaborator" }`  
+- Response code: `200 OK`
+
+**4. POST /data-agreements**  
+This endpoint is used to send the Data Sharing Agreement for digital signature.  
+- The request body contains a `DataSharingAgreement` object: base64-encoded PDF, its hash, and validity dates.  
+- The response is a JSON object:  
+  `{ "signed": true or false, "signatureId": "unique ID if signed" }`  
+- Response code: `201 Created`
+
+**5. POST /technical-setup**  
+The Collaborator receives configuration details (e.g., VPN, access credentials, endpoints) and reports readiness.  
+- The request body contains a `TechnicalSetup` object: list of endpoints, access credentials, and optional test dataset.  
+- The response is a JSON object:  
+  `{ "ready": true or false, "checklist": { "dbAccess": true, "vpn": true, ... } }`  
+- Response code: `200 OK`
+
+## 📘 Interaction Flow
+
+1. **Feasibility Check** – The Initiator sends the Research Idea and asks each Collaborator if they are able to join.
+2. **Protocol Review** – Collaborators review the protocol draft and request modifications if necessary.
+3. **Protocol Final** – The final version of the protocol is sent for confirmation and formal agreement.
+4. **Data Agreement** – The Collaborator signs the data agreement, establishing roles and responsibilities for data processing.
+5. **Technical Setup** – The Collaborator receives IT configuration details and confirms technical readiness.
+
+---
+
+> This service assumes that each Collaborator is externally managed as a black-box system, exposing only the endpoints listed above.
 - **service 2**
 
 ## Executable process
