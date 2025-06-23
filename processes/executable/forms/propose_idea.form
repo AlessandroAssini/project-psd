@@ -1,0 +1,91 @@
+{
+  "components": [
+    {
+      "label": "Title",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0ggwi09",
+        "columns": null
+      },
+      "id": "Field_0glyfiv",
+      "key": "title"
+    },
+    {
+      "label": "Propose your research idea",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_0ggwi09",
+        "columns": 16
+      },
+      "id": "Field_0mrmw0n",
+      "key": "propose_idea_area"
+    },
+    {
+      "label": "Research Area",
+      "values": [
+        {
+          "label": "Oncology",
+          "value": "oncology"
+        },
+        {
+          "label": "Cardiology",
+          "value": "cardiology"
+        },
+        {
+          "label": "Neurology",
+          "value": "neurology"
+        },
+        {
+          "label": "Genetics",
+          "value": "genetics"
+        },
+        {
+          "label": "Endocrinology",
+          "value": "endocrinology"
+        },
+        {
+          "label": "Infectious Diseases",
+          "value": "infectious_diseases"
+        },
+        {
+          "label": "Psychiatry",
+          "value": "psychiatry"
+        },
+        {
+          "label": "Other",
+          "value": "other"
+        }
+      ],
+      "type": "checklist",
+      "layout": {
+        "row": "Row_1nwlpyo",
+        "columns": null
+      },
+      "id": "Field_12efjvw",
+      "key": "diseases_area"
+    },
+    {
+      "label": "Critical changes",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_0wwpxlh",
+        "columns": null
+      },
+      "id": "Field_054orvd",
+      "key": "changes_area",
+      "readonly": "on",
+      "conditional": {
+        "hide": "=changes_area = \"\""
+      }
+    }
+  ],
+  "type": "default",
+  "id": "propose_idea",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.36.1"
+  },
+  "schemaVersion": 18
+}

@@ -1,0 +1,23 @@
+{
+  "components": [
+    {
+      "label": "Critical changes",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_096g8ir",
+        "columns": null
+      },
+      "id": "Field_04o720g",
+      "key": "changes_area"
+    }
+  ],
+  "type": "default",
+  "id": "changes",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.36.1"
+  },
+  "schemaVersion": 18
+}

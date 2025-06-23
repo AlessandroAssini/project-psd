@@ -1,0 +1,66 @@
+{
+  "components": [
+    {
+      "label": "Proposed Title",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1w2rypg",
+        "columns": null
+      },
+      "id": "Field_1j9467z",
+      "key": "title"
+    },
+    {
+      "label": "Proposed Idea",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1n8ioyz",
+        "columns": null
+      },
+      "id": "Field_0d4tn96",
+      "key": "propose_idea_area",
+      "disabled": false,
+      "readonly": "on"
+    },
+    {
+      "label": "Evaluation",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_0u9mo8u",
+        "columns": 15
+      },
+      "id": "Field_1bee0uy",
+      "key": "evaluation"
+    },
+    {
+      "label": "Approve",
+      "values": [
+        {
+          "label": "Yes",
+          "value": "true"
+        },
+        {
+          "label": "No",
+          "value": "false"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_1h72cbx",
+        "columns": null
+      },
+      "id": "Field_0lrop3p",
+      "key": "approve",
+      "defaultValue": "true"
+    }
+  ],
+  "type": "default",
+  "id": "evaluation_of_research",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.36.1"
+  },
+  "schemaVersion": 18
+}
