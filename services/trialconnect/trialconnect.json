@@ -2,71 +2,40 @@
   "openapi": "3.0.3",
   "info": {
     "title": "TrialConnect API",
-    "description": "A service to find collaborators for clinical trials based on research ideas.",
+    "description": "API for discovering research lab collaborators for clinical trials",
     "version": "1.0.0"
   },
   "servers": [
     {
-      "url": "https://trialconnect.example.com/v1 ",
+      "url": "https://trialconnect.psd.polimi.it/v1",
       "description": "Production server"
+    },
+    {
+      "url": "https://localhost:8080/v1",
+      "description": "Test server"
     }
   ],
   "paths": {
     "/collaborators": {
       "get": {
-        "summary": "Search for clinical trial collaborators",
-        "description": "Retrieve a list of potential collaborators based on filters like disease area, location, experience, etc.",
-        "operationId": "searchCollaborators",
+        "summary": "Find research lab collaborators",
+        "operationId": "getCollaborators",
         "parameters": [
           {
             "name": "disease_area",
             "in": "query",
-            "description": "Disease area or therapeutic focus (e.g., oncology, cardiology).",
+            "description": "Disease area specialization to filter labs (e.g., oncology, neurology)",
             "required": false,
             "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "country",
-            "in": "query",
-            "description": "ISO country code or name (e.g., US, United States).",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "trial_phase",
-            "in": "query",
-            "description": "Phase of clinical trial experience (e.g., I, II, III, IV).",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "institution",
-            "in": "query",
-            "description": "Institution or organization name.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "keyword",
-            "in": "query",
-            "description": "General keyword filter (e.g., 'immunotherapy', 'diabetes').",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
+              "type": "string",
+              "maxLength": 50
+            },
+            "example": "oncology"
           }
         ],
         "responses": {
           "200": {
-            "description": "Successful response with a list of collaborators.",
+            "description": "Successful response with matching labs",
             "content": {
               "application/json": {
                 "schema": {
@@ -79,10 +48,23 @@
             }
           },
           "400": {
-            "description": "Bad request (invalid or missing parameters)."
+            "description": "Invalid filter parameter"
           },
-          "500": {
-            "description": "Internal server error."
+          "404": {
+            "description": "No collaborators found for the specified filter",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "message": {
+                      "type": "string",
+                      "example": "No collaborators found for disease area: oncology"
+                    }
+                  }
+                }
+              }
+            }
           }
         }
       }
@@ -92,52 +74,58 @@
     "schemas": {
       "Collaborator": {
         "type": "object",
+        "required": ["lab_id", "lab_name", "institution", "contact_email"],
         "properties": {
-          "id": {
+          "lab_id": {
             "type": "string",
-            "description": "Unique identifier of the collaborator."
+            "description": "Unique identifier for the research lab",
+            "maxLength": 20,
+            "example": "lab-7890"
           },
-          "name": {
+          "lab_name": {
             "type": "string",
-            "description": "Full name of the collaborator."
+            "description": "Name of the research laboratory",
+            "maxLength": 100,
+            "example": "Genomics Research Center"
           },
-          "email": {
+          "institution": {
             "type": "string",
-            "format": "email",
-            "description": "Email address of the collaborator."
+            "description": "Affiliated academic or research institution",
+            "maxLength": 100,
+            "example": "Stanford University"
           },
-          "affiliation": {
-            "type": "string",
-            "description": "Institution or organization they belong to."
-          },
-          "expertise": {
+          "disease_specialties": {
             "type": "array",
+            "description": "List of disease areas the lab specializes in",
             "items": {
-              "type": "string"
+              "type": "string",
+              "maxLength": 50
             },
-            "description": "Areas of medical or research expertise."
-          },
-          "trial_experience": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            },
-            "description": "Phases of clinical trials they've worked on."
+            "example": ["oncology", "immunology"]
           },
           "location": {
             "type": "string",
-            "description": "Geographic location or country."
+            "description": "Geographic location of the lab",
+            "maxLength": 50,
+            "example": "Palo Alto, CA"
+          },
+          "contact_email": {
+            "type": "string",
+            "format": "email",
+            "description": "Primary contact email",
+            "maxLength": 100,
+            "example": "research@genomics.stanford.edu"
+          },
+          "certifications": {
+            "type": "array",
+            "description": "Relevant lab certifications",
+            "items": {
+              "type": "string",
+              "maxLength": 20
+            },
+            "example": ["CLIA", "CAP"]
           }
-        },
-        "required": [
-          "id",
-          "name",
-          "email",
-          "affiliation",
-          "expertise",
-          "trial_experience",
-          "location"
-        ]
+        }
       }
     }
   }

@@ -1,6 +1,34 @@
-module.exports.searchCollaborators = function searchCollaborators(req, res) {
-    res.send({
-        message: 'This is the mockup controller for searchCollaborators'
-    });
-}
+module.exports.getCollaborators = function getCollaborators(req, res) {
+    // Get query parameter
+    const diseaseFilter = req.query.disease_area;
+    
+    // Support comma-separated or repeated disease_area values
+    let filters = [];
+    if (diseaseFilter) {
+        if (Array.isArray(diseaseFilter)) {
+            filters = diseaseFilter.map(f => f.toLowerCase());
+        } else {
+            filters = diseaseFilter.split(',').map(f => f.trim().toLowerCase());
+        }
+    }
 
+    let results = collaborators;
+    if (filters.length > 0) {
+        // Select labs having at least one matching filter
+        results = collaborators.filter(lab =>
+            lab.disease_specialties.some(specialty =>
+                filters.some(filter => specialty.toLowerCase().includes(filter))
+            )
+        );
+    }
+
+    res.set('Content-Type', 'application/json');
+    if (results.length === 0) {
+        const message = filters.length > 0
+            ? `No collaborators found for disease area(s): ${filters.join(', ')}`
+            : 'No collaborators available';
+        res.status(404).send({ message });
+    } else {
+        res.status(200).send(results);
+    }
+};

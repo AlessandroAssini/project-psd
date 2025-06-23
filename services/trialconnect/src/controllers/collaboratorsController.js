@@ -1,6 +1,6 @@
 const service = require('../services/collaboratorsService.js');
 
-module.exports.searchCollaborators = function searchCollaborators(req, res) {
-    service.searchCollaborators(req, res);
+module.exports.getCollaborators = function getCollaborators(req, res) {
+    service.getCollaborators(req, res);
 }
 

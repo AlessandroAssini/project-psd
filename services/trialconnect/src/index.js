@@ -9,6 +9,7 @@ app.use(express.json({limit: '50mb'}));
 
 const config = {}
 
+global.collaborators = require("./datamodel/collaborators.js").collaborators;
 
 initialize(app, config).then(() => {
     http.createServer(app).listen(serverPort, () => {
