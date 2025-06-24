@@ -1,25 +1,21 @@
 {
   "openapi": "3.0.3",
   "info": {
-    "title": "Research Collaboration External API",
-    "description": "RESTful endpoints exposed by each Collaborator in the research‑trial negotiation workflow (Ethical Committee interactions are handled on another host).",
-    "version": "1.0.0"
+    "title": "Clinical Research API",
+    "description": "Extended API for clinical research feasibility checks",
+    "version": "1.1.0"
   },
   "servers": [
     {
-      "url": "https://collaborator.psd.polimi.it/v1",
-      "description": "Production server (individual Collaborator)"
-    },
-    {
-      "url": "https://localhost:8080/v1",
-      "description": "Local test server"
+      "url": "https://clinical.example.com/v1",
+      "description": "Clinical research server"
     }
   ],
   "paths": {
-    "/feasibility-check": {
+    "/collaborator": {
       "post": {
-        "summary": "Evaluate feasibility of participating in the study",
-        "operationId": "evaluateFeasibility",
+        "summary": "Check feasibility of a research idea",
+        "operationId": "checkFeasibility",
         "requestBody": {
           "required": true,
           "content": {
@@ -32,126 +28,33 @@
         },
         "responses": {
           "200": {
-            "description": "Feasibility response",
+            "description": "Feasibility result",
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/FeasibilityResponse"
+                  "type": "object",
+                  "properties": {
+                    "feasible": {
+                      "type": "boolean",
+                      "description": "Feasibility verdict"
+                    },
+                    "reasons": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      },
+                      "description": "Supporting reasons"
+                    }
+                  },
+                  "required": [
+                    "feasible"
+                  ]
                 }
               }
             }
-          }
-        }
-      }
-    },
-    "/protocol-review": {
-      "post": {
-        "summary": "Review protocol draft",
-        "operationId": "reviewProtocolDraft",
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/ProtocolDraft"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "Draft review outcome",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/DraftReviewResponse"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/protocol-final": {
-      "post": {
-        "summary": "Acknowledge final protocol version",
-        "operationId": "ackFinalProtocol",
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/FinalProtocol"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "Acknowledgement response",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/AckResponse"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/data-agreements": {
-      "post": {
-        "summary": "Sign data‑sharing agreement",
-        "operationId": "signDataAgreement",
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/DataSharingAgreement"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "Data‑sharing agreement signature outcome",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/DsaResponse"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/technical-setup": {
-      "post": {
-        "summary": "Confirm readiness of technical setup",
-        "operationId": "confirmTechnicalSetup",
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/TechnicalSetup"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "Technical setup confirmation",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/SetupResponse"
-                }
-              }
-            }
+          },
+          "400": {
+            "description": "Invalid input"
           }
         }
       }
@@ -162,185 +65,23 @@
       "ResearchIdea": {
         "type": "object",
         "required": [
-          "id",
-          "title",
-          "summary"
+          "title"
         ],
         "properties": {
-          "id": {
-            "type": "string",
-            "example": "idea-123"
-          },
           "title": {
             "type": "string",
-            "example": "Novel biomarker study"
+            "example": "Effects of caffeine on cognitive function in elderly patients"
           },
-          "summary": {
-            "type": "string",
-            "example": "Investigating X as a predictive biomarker."
-          },
-          "principalInvestigator": {
-            "type": "string",
-            "example": "Dr. Smith"
-          }
-        }
-      },
-      "ProtocolDraft": {
-        "type": "object",
-        "required": [
-          "id",
-          "version",
-          "documentUrl"
-        ],
-        "properties": {
-          "id": {
-            "type": "string",
-            "example": "proto-234"
-          },
-          "version": {
-            "type": "string",
-            "example": "v0.3"
-          },
-          "documentUrl": {
-            "type": "string",
-            "format": "uri",
-            "example": "https://example.com/drafts/proto-234-v0.3.pdf"
-          }
-        }
-      },
-      "FinalProtocol": {
-        "type": "object",
-        "required": [
-          "id",
-          "version",
-          "documentUrl"
-        ],
-        "properties": {
-          "id": {
-            "type": "string",
-            "example": "proto-234"
-          },
-          "version": {
-            "type": "string",
-            "example": "v1.0"
-          },
-          "documentUrl": {
-            "type": "string",
-            "format": "uri",
-            "example": "https://example.com/protocols/proto-234-v1.0.pdf"
-          }
-        }
-      },
-      "DataSharingAgreement": {
-        "type": "object",
-        "required": [
-          "id",
-          "documentUrl"
-        ],
-        "properties": {
-          "id": {
-            "type": "string",
-            "example": "dsa-789"
-          },
-          "documentUrl": {
-            "type": "string",
-            "format": "uri",
-            "example": "https://example.com/agreements/dsa-789.pdf"
-          }
-        }
-      },
-      "TechnicalSetup": {
-        "type": "object",
-        "required": [
-          "id",
-          "vpnEndpoint"
-        ],
-        "properties": {
-          "id": {
-            "type": "string",
-            "example": "setup-456"
-          },
-          "vpnEndpoint": {
-            "type": "string",
-            "example": "vpn.collaborator.it"
-          },
-          "credentials": {
-            "type": "string",
-            "example": "username:password"
-          }
-        }
-      },
-      "FeasibilityResponse": {
-        "type": "object",
-        "required": [
-          "feasible"
-        ],
-        "properties": {
-          "feasible": {
-            "type": "boolean",
-            "example": true
-          },
-          "notes": {
-            "type": "string",
-            "example": "Requires access to additional imaging equipment"
-          }
-        }
-      },
-      "DraftReviewResponse": {
-        "type": "object",
-        "required": [
-          "approved"
-        ],
-        "properties": {
-          "approved": {
-            "type": "boolean",
-            "example": false
-          },
-          "requestedChanges": {
+          "keywords": {
             "type": "array",
             "items": {
               "type": "string"
             },
             "example": [
-              "Clarify inclusion criteria",
-              "Adjust sample size"
+              "caffeine",
+              "cognitive decline",
+              "geriatrics"
             ]
-          }
-        }
-      },
-      "AckResponse": {
-        "type": "object",
-        "required": [
-          "accepted"
-        ],
-        "properties": {
-          "accepted": {
-            "type": "boolean",
-            "example": true
-          }
-        }
-      },
-      "DsaResponse": {
-        "type": "object",
-        "required": [
-          "signed"
-        ],
-        "properties": {
-          "signed": {
-            "type": "boolean",
-            "example": true
-          }
-        }
-      },
-      "SetupResponse": {
-        "type": "object",
-        "required": [
-          "ready"
-        ],
-        "properties": {
-          "ready": {
-            "type": "boolean",
-            "example": true
           }
         }
       }

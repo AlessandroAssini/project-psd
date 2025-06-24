@@ -1,7 +1,7 @@
 {
-    "name": "research-collaboration-external-api",
-    "version": "1.0.0",
-    "description": "RESTful endpoints exposed by each Collaborator in the research‑trial negotiation workflow (Ethical Committee interactions are handled on another host).",
+    "name": "clinical-research-api",
+    "version": "1.1.0",
+    "description": "Extended API for clinical research feasibility checks",
     "license": "UNLICENSED",
     
     "private": true,

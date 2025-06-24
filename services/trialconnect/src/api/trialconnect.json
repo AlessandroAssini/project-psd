@@ -135,6 +135,12 @@
               "CLIA",
               "CAP"
             ]
+          },
+          "endpoint": {
+            "type": "string",
+            "description": "The endpoint URL for this collaborator resource.",
+            "maxLength": 200,
+            "example": "https://trialconnect.psd.polimi.it/v1/collaborators/lab-7890"
           }
         }
       }

@@ -6,7 +6,8 @@ var collaborators = [
             "disease_specialties": ["oncology", "cancer genomics"],
             "location": "New York, NY",
             "contact_email": "oncology@mskcc.org",
-            "certifications": ["CLIA", "CAP", "GMP"]
+            "certifications": ["CLIA", "CAP", "GMP"],
+            "endpoint": "http://172.27.66.88:9091/v1"
         },
         {
             "lab_id": "neuro-101",
@@ -15,7 +16,8 @@ var collaborators = [
             "disease_specialties": ["neurology", "alzheimers", "parkinsons"],
             "location": "Boston, MA",
             "contact_email": "neuro@hms.harvard.edu",
-            "certifications": ["CAP", "ISO15189"]
+            "certifications": ["CAP", "ISO15189"],
+            "endpoint": "http://172.27.66.88:9092/v1"
         },
         {
             "lab_id": "cardio-205",
@@ -24,7 +26,8 @@ var collaborators = [
             "disease_specialties": ["cardiology", "genetics"],
             "location": "Cleveland, OH",
             "contact_email": "cvgi@ccf.org",
-            "certifications": ["CLIA", "CAP"]
+            "certifications": ["CLIA", "CAP"],
+            "endpoint": "http://172.27.66.88:9093/v1"
         },
         {
             "lab_id": "immuno-077",
@@ -33,7 +36,8 @@ var collaborators = [
             "disease_specialties": ["immunology", "autoimmune disorders"],
             "location": "Stanford, CA",
             "contact_email": "immuno.research@stanford.edu",
-            "certifications": ["CLIA", "ISO17025"]
+            "certifications": ["CLIA", "ISO17025"],
+            "endpoint": "http://172.27.66.88:9094/v1"
         },
         {
             "lab_id": "gene-330",
@@ -42,7 +46,8 @@ var collaborators = [
             "disease_specialties": ["genetics", "rare diseases"],
             "location": "Baltimore, MD",
             "contact_email": "rare.diseases@jhu.edu",
-            "certifications": ["CAP", "CLIA"]
+            "certifications": ["CAP", "CLIA"],
+            "endpoint": "http://172.27.66.88:9095/v1"
         },
         {
             "lab_id": "peds-422",
@@ -51,7 +56,8 @@ var collaborators = [
             "disease_specialties": ["pediatric oncology", "hematology"],
             "location": "Memphis, TN",
             "contact_email": "pedsonc@stjude.org",
-            "certifications": ["CLIA", "CAP", "JCI"]
+            "certifications": ["CLIA", "CAP", "JCI"],
+            "endpoint": "http://172.27.66.88:9096/v1"
         },
         {
             "lab_id": "infec-555",
@@ -60,7 +66,8 @@ var collaborators = [
             "disease_specialties": ["infectious diseases", "virology"],
             "location": "Gainesville, FL",
             "contact_email": "pathogens@ufl.edu",
-            "certifications": ["BSL-4", "ISO15189"]
+            "certifications": ["BSL-4", "ISO15189"],
+            "endpoint": "http://172.27.66.88:9097/v1"
         },
         {
             "lab_id": "derm-619",
@@ -69,7 +76,8 @@ var collaborators = [
             "disease_specialties": ["dermatology", "oncology"],
             "location": "Houston, TX",
             "contact_email": "skincancer@mdanderson.org",
-            "certifications": ["CLIA", "CAP"]
+            "certifications": ["CLIA", "CAP"],
+            "endpoint": "http://172.27.66.88:9098/v1"
         },
         {
             "lab_id": "metab-888",
@@ -78,7 +86,8 @@ var collaborators = [
             "disease_specialties": ["metabolism", "endocrinology"],
             "location": "Rochester, MN",
             "contact_email": "metabolic.research@mayo.edu",
-            "certifications": ["CLIA", "CAP", "ISO13485"]
+            "certifications": ["CLIA", "CAP", "ISO13485"],
+            "endpoint": "http://172.27.66.88:9099/v1"
         },
         {
             "lab_id": "psych-246",
@@ -87,7 +96,8 @@ var collaborators = [
             "disease_specialties": ["psychiatry", "neurology"],
             "location": "Los Angeles, CA",
             "contact_email": "neuropsych@mednet.ucla.edu",
-            "certifications": ["CAP", "CLIA"]
+            "certifications": ["CAP", "CLIA"],
+            "endpoint": "http://172.27.66.88:9100/v1"
         },
         {
             "lab_id": "gero-150",
@@ -96,7 +106,8 @@ var collaborators = [
             "disease_specialties": ["gerontology", "age-related diseases"],
             "location": "Novato, CA",
             "contact_email": "aging.research@buckinstitute.org",
-            "certifications": ["CLIA", "ISO9001"]
+            "certifications": ["CLIA", "ISO9001"],
+            "endpoint": "http://172.27.66.88:9101/v1"
         },
         {
             "lab_id": "ortho-789",
@@ -105,7 +116,8 @@ var collaborators = [
             "disease_specialties": ["orthopedics", "rheumatology"],
             "location": "New York, NY",
             "contact_email": "msk.research@hss.edu",
-            "certifications": ["CAP", "AABB"]
+            "certifications": ["CAP", "AABB"],
+            "endpoint": "http://172.27.66.88:9102/v1"
         }
     ]
 
