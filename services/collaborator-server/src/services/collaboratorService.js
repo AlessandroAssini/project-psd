@@ -8,7 +8,7 @@ module.exports.checkFeasibility = function checkFeasibility(req, res) {
     
     setTimeout(() => {
         // Random feasibility result (60% true, 40% false)
-        const feasible = Math.random() > 0.2;
+        const feasible = Math.random() < 0.6;
         
         // Enhanced reason pools with more clinical trial-specific responses
         const positiveReasons = [

@@ -1,0 +1,284 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Clinical Research API",
+    "description": "Extended API for clinical research workflow including DSA processing",
+    "version": "1.2.0"
+  },
+  "servers": [
+    {
+      "url": "https://clinical.example.com/v1",
+      "description": "Clinical research server"
+    }
+  ],
+  "paths": {
+    "/collaborator": {
+      "post": {
+        "summary": "Check feasibility of a research idea",
+        "operationId": "checkFeasibility",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ResearchIdea"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Feasibility result",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "feasible": {
+                      "type": "boolean",
+                      "description": "Feasibility verdict"
+                    },
+                    "reasons": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      },
+                      "description": "Supporting reasons"
+                    }
+                  },
+                  "required": ["feasible"]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input"
+          }
+        }
+      }
+    },
+    "/dataagreement": {
+      "post": {
+        "summary": "Process Data Sharing Agreement (DSA)",
+        "description": "Receives a DSA document, processes it, and returns it with signature status updated to SIGNED",
+        "operationId": "processDSA",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "description": "Unique agreement identifier"
+                  },
+                  "dsaDocument": {
+                    "$ref": "#/components/schemas/DsaDocument"
+                  }
+                },
+                "required": ["id", "dsaDocument"]
+              },
+              "example": {
+                "id": "DSA-2023-06-25-ABC123",
+                "dsaDocument": {
+                  "agreement_id": "DSA-2023-06-25-ABC123",
+                  "study_title": "COVID-19 Vaccine Efficacy Study",
+                  "initiator_org": "Research Institute of Health",
+                  "collaborators": ["collab-001", "collab-002"],
+                  "data_types": ["deidentified_patient_data", "clinical_outcomes"],
+                  "validity_period": {
+                    "start": "2023-06-25",
+                    "end": "2026-06-25"
+                  },
+                  "security_profile": "Level2_EncryptedAtRest",
+                  "signature_status": "PENDING",
+                  "generated_at": "2023-06-25T14:30:00.000Z",
+                  "clauses": [
+                    "Data shall be used exclusively for the approved research protocol",
+                    "All data transfers must use AES-256 encryption",
+                    "Data retention period: 3 years post-study completion"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "DSA processed successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "description": "Unique agreement identifier"
+                    },
+                    "dsaDocument": {
+                      "$ref": "#/components/schemas/DsaDocumentSigned"
+                    }
+                  }
+                },
+                "example": {
+                  "id": "DSA-2023-06-25-ABC123",
+                  "dsaDocument": {
+                    "agreement_id": "DSA-2023-06-25-ABC123",
+                    "study_title": "COVID-19 Vaccine Efficacy Study",
+                    "initiator_org": "Research Institute of Health",
+                    "collaborators": ["collab-001", "collab-002"],
+                    "data_types": ["deidentified_patient_data", "clinical_outcomes"],
+                    "validity_period": {
+                      "start": "2023-06-25",
+                      "end": "2026-06-25"
+                    },
+                    "security_profile": "Level2_EncryptedAtRest",
+                    "signature_status": "SIGNED",
+                    "generated_at": "2023-06-25T14:30:00.000Z",
+                    "signed_at": "2023-06-25T14:32:15.000Z",
+                    "clauses": [
+                      "Data shall be used exclusively for the approved research protocol",
+                      "All data transfers must use AES-256 encryption",
+                      "Data retention period: 3 years post-study completion"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid DSA input"
+          },
+          "409": {
+            "description": "Signature conflict (already signed)"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ResearchIdea": {
+        "type": "object",
+        "required": ["title"],
+        "properties": {
+          "title": {
+            "type": "string",
+            "example": "Effects of caffeine on cognitive function in elderly patients"
+          },
+          "keywords": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "example": ["caffeine", "cognitive decline", "geriatrics"]
+          }
+        }
+      },
+      "DsaDocument": {
+        "type": "object",
+        "required": [
+          "agreement_id",
+          "study_title",
+          "initiator_org",
+          "collaborators",
+          "data_types",
+          "validity_period",
+          "security_profile",
+          "signature_status"
+        ],
+        "properties": {
+          "agreement_id": {
+            "type": "string",
+            "description": "Unique DSA identifier"
+          },
+          "study_title": {
+            "type": "string",
+            "description": "Title of the research study"
+          },
+          "initiator_org": {
+            "type": "string",
+            "description": "Organization initiating the research"
+          },
+          "collaborators": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "List of collaborator IDs"
+          },
+          "data_types": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Types of data being shared",
+            "example": ["deidentified_patient_data", "clinical_outcomes"]
+          },
+          "validity_period": {
+            "type": "object",
+            "required": ["start", "end"],
+            "properties": {
+              "start": {
+                "type": "string",
+                "format": "date",
+                "description": "Agreement start date"
+              },
+              "end": {
+                "type": "string",
+                "format": "date",
+                "description": "Agreement end date"
+              }
+            }
+          },
+          "security_profile": {
+            "type": "string",
+            "enum": ["Level1_Basic", "Level2_EncryptedAtRest", "Level3_FullEncryption"],
+            "description": "Data security level"
+          },
+          "signature_status": {
+            "type": "string",
+            "enum": ["PENDING", "SIGNED", "REVOKED"],
+            "description": "Current signature status"
+          },
+          "generated_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Timestamp of document creation"
+          },
+          "clauses": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Legal clauses of the agreement"
+          }
+        }
+      },
+      "DsaDocumentSigned": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/DsaDocument"
+          },
+          {
+            "type": "object",
+            "properties": {
+              "signature_status": {
+                "type": "string",
+                "enum": ["SIGNED"],
+                "description": "Must be SIGNED in response"
+              },
+              "signed_at": {
+                "type": "string",
+                "format": "date-time",
+                "description": "Timestamp of signing"
+              }
+            },
+            "required": ["signed_at"]
+          }
+        ]
+      }
+    }
+  }
+} 
