@@ -2,16 +2,72 @@
   "openapi": "3.0.3",
   "info": {
     "title": "Clinical Research API",
-    "description": "Extended API for clinical research workflow including DSA processing",
+    "description": "Comprehensive API for clinical research workflows including feasibility checks, protocol reviews, technical setup, and data sharing agreements",
     "version": "1.2.0"
   },
   "servers": [
     {
+      "url": "http://localhost:8080/v1",
+      "description": "Local development server"
+    },
+    {
       "url": "https://clinical.example.com/v1",
-      "description": "Clinical research server"
+      "description": "Production server"
     }
   ],
   "paths": {
+    "/technical-setup": {
+      "get": {
+        "summary": "Verify technical setup configuration",
+        "operationId": "checkTechnicalSetup",
+        "parameters": [
+          {
+            "name": "endpoint",
+            "in": "query",
+            "required": true,
+            "schema": { "type": "string" },
+            "example": "https://research-initiator.example.com/api"
+          },
+          {
+            "name": "checklist",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "style": "form",
+            "explode": true,
+            "example": ["vpn", "dbAccess", "apiCredentials"]
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Technical setup verification result",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TechnicalSetupResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": { "type": "string" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/collaborator": {
       "post": {
         "summary": "Check feasibility of a research idea",
@@ -40,9 +96,7 @@
                     },
                     "reasons": {
                       "type": "array",
-                      "items": {
-                        "type": "string"
-                      },
+                      "items": { "type": "string" },
                       "description": "Supporting reasons"
                     }
                   },
@@ -53,6 +107,96 @@
           },
           "400": {
             "description": "Invalid input"
+          }
+        }
+      }
+    },
+    "/protocol-review": {
+      "post": {
+        "summary": "Submit a protocol draft for review",
+        "operationId": "submitProtocolForReview",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProtocolDraft"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Review outcome",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReviewOutcome"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid protocol format"
+          }
+        }
+      }
+    },
+    "/finalprotocol": {
+      "post": {
+        "summary": "Submit the final approved protocol",
+        "description": "Accepts the finalized protocol document after approval",
+        "operationId": "submitFinalProtocol",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProtocolDraft"
+              },
+              "example": {
+                "protocolId": "prot-2025-001",
+                "title": "Final Protocol: Double-blind trial on Drug X",
+                "content": "Final approved protocol content including all revisions..."
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Final protocol submission confirmation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "protocolId": {
+                      "type": "string",
+                      "description": "ID of the submitted protocol"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": ["ACCEPTED"],
+                      "description": "Submission status"
+                    },
+                    "submittedAt": {
+                      "type": "string",
+                      "format": "date-time",
+                      "description": "Timestamp of submission"
+                    }
+                  },
+                  "required": ["protocolId", "status"]
+                },
+                "example": {
+                  "protocolId": "prot-2025-001",
+                  "status": "ACCEPTED",
+                  "submittedAt": "2025-03-15T10:30:45Z"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid protocol format"
           }
         }
       }
@@ -159,6 +303,17 @@
   },
   "components": {
     "schemas": {
+      "TechnicalSetupResponse": {
+        "type": "object",
+        "required": ["ready", "checklist"],
+        "properties": {
+          "ready": { "type": "boolean" },
+          "checklist": {
+            "type": "object",
+            "additionalProperties": { "type": "boolean" }
+          }
+        }
+      },
       "ResearchIdea": {
         "type": "object",
         "required": ["title"],
@@ -169,10 +324,42 @@
           },
           "keywords": {
             "type": "array",
-            "items": {
-              "type": "string"
-            },
+            "items": { "type": "string" },
             "example": ["caffeine", "cognitive decline", "geriatrics"]
+          }
+        }
+      },
+      "ProtocolDraft": {
+        "type": "object",
+        "required": ["protocolId", "title", "content"],
+        "properties": {
+          "protocolId": {
+            "type": "string",
+            "example": "prot-2025-001"
+          },
+          "title": {
+            "type": "string",
+            "example": "Double-blind trial on Drug X"
+          },
+          "content": {
+            "type": "string",
+            "description": "Full protocol content",
+            "example": "This trial aims to evaluate the efficacy of Drug X in reducing blood pressure..."
+          }
+        }
+      },
+      "ReviewOutcome": {
+        "type": "object",
+        "required": ["approved", "modificationRequests"],
+        "properties": {
+          "approved": {
+            "type": "boolean",
+            "description": "true if the protocol is approved, false otherwise"
+          },
+          "modificationRequests": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "List of required changes (if not approved)"
           }
         }
       },
@@ -203,16 +390,12 @@
           },
           "collaborators": {
             "type": "array",
-            "items": {
-              "type": "string"
-            },
+            "items": { "type": "string" },
             "description": "List of collaborator IDs"
           },
           "data_types": {
             "type": "array",
-            "items": {
-              "type": "string"
-            },
+            "items": { "type": "string" },
             "description": "Types of data being shared",
             "example": ["deidentified_patient_data", "clinical_outcomes"]
           },
@@ -249,18 +432,14 @@
           },
           "clauses": {
             "type": "array",
-            "items": {
-              "type": "string"
-            },
+            "items": { "type": "string" },
             "description": "Legal clauses of the agreement"
           }
         }
       },
       "DsaDocumentSigned": {
         "allOf": [
-          {
-            "$ref": "#/components/schemas/DsaDocument"
-          },
+          { "$ref": "#/components/schemas/DsaDocument" },
           {
             "type": "object",
             "properties": {
@@ -281,4 +460,4 @@
       }
     }
   }
-} 
+}

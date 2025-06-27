@@ -1,7 +1,7 @@
 {
     "name": "clinical-research-api",
     "version": "1.2.0",
-    "description": "Extended API for clinical research workflow including DSA processing",
+    "description": "Comprehensive API for clinical research workflows including feasibility checks, protocol reviews, technical setup, and data sharing agreements",
     "license": "UNLICENSED",
     
     "private": true,

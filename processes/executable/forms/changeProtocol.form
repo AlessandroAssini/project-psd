@@ -1,0 +1,65 @@
+{
+  "components": [
+    {
+      "label": "Protocol ID",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0v0vrad",
+        "columns": null
+      },
+      "id": "Field_1qksgr0",
+      "key": "protocolID"
+    },
+    {
+      "label": "Protocol Title",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0o9750l",
+        "columns": null
+      },
+      "id": "Field_1ohz94d",
+      "key": "protocolTitle"
+    },
+    {
+      "label": "Protocol Content",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_0v0etmo",
+        "columns": null
+      },
+      "id": "Field_113jl8x",
+      "key": "protocolContent"
+    },
+    {
+      "label": "Critical aspect from ethical committe",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_0omqcsj",
+        "columns": null
+      },
+      "id": "Field_0uqtq7j",
+      "key": "criticalAspect",
+      "readonly": true
+    },
+    {
+      "label": "Critical aspect from collaborators",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_03w5gj6",
+        "columns": null
+      },
+      "id": "Field_10c73j5",
+      "key": "criticalAspectCollaborators",
+      "readonly": "on"
+    }
+  ],
+  "type": "default",
+  "id": "changeProtocol",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.36.1"
+  },
+  "schemaVersion": 18
+}

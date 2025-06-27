@@ -1,0 +1,65 @@
+{
+  "components": [
+    {
+      "text": "Technical Setup",
+      "type": "text",
+      "layout": {
+        "row": "Row_1m37j1j",
+        "columns": null
+      },
+      "id": "Field_1yj6f1i"
+    },
+    {
+      "label": "Insert Endpoint",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_097lssn",
+        "columns": null
+      },
+      "id": "Field_1ox5ahx",
+      "key": "endpoint",
+      "defaultValue": "http://initiator_trial/"
+    },
+    {
+      "label": "Items needed",
+      "values": [
+        {
+          "label": "VPN Access",
+          "value": "vpn_access"
+        },
+        {
+          "label": "EHR Integration",
+          "value": "ehr_integration"
+        },
+        {
+          "label": "Data Anonymization",
+          "value": "data_anonymization"
+        },
+        {
+          "label": "API Access",
+          "value": "api_access"
+        },
+        {
+          "label": "Standard Protocols",
+          "value": "standard protocols"
+        }
+      ],
+      "type": "checklist",
+      "layout": {
+        "row": "Row_08fzoxk",
+        "columns": null
+      },
+      "id": "Field_0mvuz88",
+      "key": "checklist"
+    }
+  ],
+  "type": "default",
+  "id": "technical_form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.36.1"
+  },
+  "schemaVersion": 18
+}

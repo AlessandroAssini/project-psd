@@ -1,0 +1,67 @@
+{
+  "components": [
+    {
+      "label": "Protocol ID",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0pyd3u0",
+        "columns": null
+      },
+      "id": "Field_0cfhxkf",
+      "key": "protocolID",
+      "readonly": "on"
+    },
+    {
+      "label": "Protocol Title",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1ue9esl",
+        "columns": null
+      },
+      "id": "Field_1ebw1jx",
+      "key": "protocolTitle",
+      "readonly": "on"
+    },
+    {
+      "label": "Protocol Content",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_0nsmyj2",
+        "columns": null
+      },
+      "id": "Field_1h7mnua",
+      "key": "protocolContent",
+      "readonly": true
+    },
+    {
+      "label": "Approved",
+      "values": [
+        {
+          "label": "Yes",
+          "value": "true"
+        },
+        {
+          "label": "No",
+          "value": "false"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_0s5kc1b",
+        "columns": null
+      },
+      "id": "Field_0x5omv0",
+      "key": "approvedFromRadioGoup",
+      "defaultValue": "true"
+    }
+  ],
+  "type": "default",
+  "id": "analyzeTheProtocol",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.36.1"
+  },
+  "schemaVersion": 18
+}
