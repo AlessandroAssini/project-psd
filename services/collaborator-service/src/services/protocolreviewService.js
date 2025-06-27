@@ -1,52 +1,63 @@
-module.exports.submitProtocolForReview = function submitProtocolForReview(protocol) {
-  // Log function invocation and input
-  console.log('submitProtocolForReview called with:', JSON.stringify(protocol, null, 2));
-  // Minimal input validation
-  if (!protocol || typeof protocol !== 'object' || !protocol.protocolId || !protocol.title || !protocol.content) {
-    // Instead of throwing, always resolve with a valid ReviewOutcome object
-    return Promise.resolve({
-      approved: false,
-      modificationRequests: ['Invalid protocol format: missing protocolId, title, or content.']
-    });
-  }
-
-  // Return a Promise to handle async response
-  return new Promise((resolve) => {
-    let responseSent = false;
-    setTimeout(() => {
-      if (!responseSent) {
-        console.log('processDSA: 30 seconds passed, no response sent. Exiting function.');
-      }
+module.exports.submitProtocolForReview = function (req, res) {
+    // Timer di 30 secondi per forzare l'uscita se non si risponde
+    let responded = false;
+    const timeout = setTimeout(() => {
+        if (!responded) {
+            responded = true;
+            console.log('submitProtocolForReview: 30 seconds passed, no response sent. Exiting function.');
+        }
     }, 30000);
 
-    // Random delay between 10s and 60s for sending the response
-    const randomDelay = Math.floor(Math.random() * (60000 - 10000 + 1)) + 10000;
+    // Validazione immediata dell'input
+    const protocol = req.body;
+    if (!protocol || typeof protocol !== 'object' || !protocol.protocolId || !protocol.title || !protocol.content) {
+        if (!responded) {
+            responded = true;
+            clearTimeout(timeout);
+            console.log('submitProtocolForReview: Sending 400 response for invalid input');
+            return res.status(400).send({
+                error: 'Invalid protocol format: missing protocolId, title, or content.'
+            });
+        }
+        return;
+    }
+
+    // Delay casuale tra 10 e 60 secondi
+    const randomDelay = Math.floor(Math.random() * (50000 - 10000 + 1)) + 10000;
     console.log('Random delay for protocol review response (ms):', randomDelay);
 
     setTimeout(() => {
-      // Random approval: 60% true, 40% false
-      const approved = Math.random() < 0.6;
-      responseSent = true;
-      if (approved) {
-        console.log('Protocol approved:', JSON.stringify(protocol, null, 2));
-        console.log('No modification requests needed.');
-        resolve({
-          approved: true,
-          modificationRequests: [] // Always included to match schema
-        });
-      } else {
-        console.log('Protocol not approved:', JSON.stringify(protocol, null, 2));
-        const requests = [
-          'Provide detailed methodology',
-          'Include patient eligibility criteria',
-          'Clarify data collection procedures'
-        ];
-        console.log('Modification requests needed:', JSON.stringify(requests, null, 2));
-        resolve({
-          approved: false,
-          modificationRequests: requests
-        });
-      }
+        if (responded) return;
+        
+        // Simulazione esito revisione
+        const approved = Math.random() < 0.6;
+        let responsePayload;
+
+        if (approved) {
+            console.log('Protocol approved:', JSON.stringify(protocol, null, 2));
+            responsePayload = {
+                approved: true,
+                modificationRequests: []
+            };
+        } else {
+            console.log('Protocol not approved:', JSON.stringify(protocol, null, 2));
+            const requests = [
+                'Provide detailed methodology',
+                'Include patient eligibility criteria',
+                'Clarify data collection procedures'
+            ];
+            console.log('Modification requests needed:', JSON.stringify(requests, null, 2));
+            responsePayload = {
+                approved: false,
+                modificationRequests: requests
+            };
+        }
+
+        // Invia la risposta correttamente formattata
+        responded = true;
+        clearTimeout(timeout);
+        console.log('submitProtocolForReview: Sending 200 response');
+        res.set('Content-Type', 'application/json; charset=utf-8');
+        res.status(200).send(responsePayload);
     }, randomDelay);
-  });
 };
