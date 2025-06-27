@@ -32,7 +32,6 @@
         <bpmn:flowNodeRef>sid-8F093EED-CE3F-42E3-A41B-C7D306FAC6A5</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>Event_0lwo5kd</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>Activity_07w8kip</bpmn:flowNodeRef>
-        <bpmn:flowNodeRef>Activity_07alzrq</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>Activity_17qwf3z</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>Activity_1cpbn62</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>Activity_1gdrojq</bpmn:flowNodeRef>
@@ -409,14 +408,13 @@
     <bpmn:sequenceFlow id="Flow_0nuvaml" name="yes" sourceRef="Gateway_0yu584s" targetRef="sid-8F093EED-CE3F-42E3-A41B-C7D306FAC6A5">
       <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">=approvedFromRadioGoup = "true"</bpmn:conditionExpression>
     </bpmn:sequenceFlow>
-    <bpmn:sequenceFlow id="Flow_0pk220s" sourceRef="Activity_0frm08i" targetRef="Activity_07alzrq" />
+    <bpmn:sequenceFlow id="Flow_0pk220s" sourceRef="Activity_0frm08i" targetRef="Activity_07w8kip" />
     <bpmn:sequenceFlow id="Flow_1qi3bjt" sourceRef="Activity_07w8kip" targetRef="Event_0lwo5kd" />
-    <bpmn:sequenceFlow id="Flow_1gr0akb" sourceRef="Activity_07alzrq" targetRef="Activity_07w8kip" />
     <bpmn:endEvent id="Event_0lwo5kd">
       <bpmn:incoming>Flow_1qi3bjt</bpmn:incoming>
     </bpmn:endEvent>
     <bpmn:subProcess id="Activity_07w8kip" name="check technical setup of each collaborator">
-      <bpmn:incoming>Flow_1gr0akb</bpmn:incoming>
+      <bpmn:incoming>Flow_0pk220s</bpmn:incoming>
       <bpmn:outgoing>Flow_1qi3bjt</bpmn:outgoing>
       <bpmn:multiInstanceLoopCharacteristics>
         <bpmn:extensionElements>
@@ -435,13 +433,14 @@
           <zeebe:taskDefinition type="io.camunda:http-json:1" retries="1" />
           <zeebe:ioMapping>
             <zeebe:input source="noAuth" target="authentication.type" />
-            <zeebe:input source="GET" target="method" />
+            <zeebe:input source="POST" target="method" />
             <zeebe:input source="=collaborator.endpoint + &#34;/technical-setup&#34;" target="url" />
-            <zeebe:input source="={&#10;    endpoint: endpoint,&#10;    checklist: checklist&#10;}" target="queryParameters" />
+            <zeebe:input source="=application/json" target="headers" />
             <zeebe:input source="=false" target="storeResponse" />
-            <zeebe:input source="=90" target="connectionTimeoutInSeconds" />
-            <zeebe:input source="=90" target="readTimeoutInSeconds" />
-            <zeebe:input source="=false" target="ignoreNullValues" />
+            <zeebe:input source="=30" target="connectionTimeoutInSeconds" />
+            <zeebe:input source="=30" target="readTimeoutInSeconds" />
+            <zeebe:input source="={&#10;    endpoint: endpoint,&#10;    checklist: checklist&#10;}" target="body" />
+            <zeebe:input source="=true" target="ignoreNullValues" />
           </zeebe:ioMapping>
           <zeebe:taskHeaders>
             <zeebe:header key="elementTemplateVersion" value="11" />
@@ -464,13 +463,6 @@
       <bpmn:sequenceFlow id="Flow_1hd91ah" sourceRef="Activity_0h0p4ty" targetRef="Event_0nzxxud" />
       <bpmn:sequenceFlow id="Flow_111f0v4" sourceRef="Event_0swpywh" targetRef="Event_0nzxxud" />
     </bpmn:subProcess>
-    <bpmn:scriptTask id="Activity_07alzrq" name="convert checklist">
-      <bpmn:extensionElements>
-        <zeebe:script expression="={&#10;  &#34;values&#34;: checklist,&#10;  &#34;uniqueValues&#34;: distinct values(values),&#10;  &#34;result&#34;: string join(uniqueValues, &#34;,&#34;)&#10;}.result" resultVariable="checklist" />
-      </bpmn:extensionElements>
-      <bpmn:incoming>Flow_0pk220s</bpmn:incoming>
-      <bpmn:outgoing>Flow_1gr0akb</bpmn:outgoing>
-    </bpmn:scriptTask>
     <bpmn:sequenceFlow id="Flow_1rlvn4v" sourceRef="Activity_17qwf3z" targetRef="Activity_1cpbn62" />
     <bpmn:serviceTask id="Activity_17qwf3z" name="send final trial protocol" zeebe:modelerTemplate="io.camunda.connectors.HttpJson.v2" zeebe:modelerTemplateVersion="11" zeebe:modelerTemplateIcon="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAxOCAxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE3LjAzMzUgOC45OTk5N0MxNy4wMzM1IDEzLjQ0NzUgMTMuNDI4MSAxNy4wNTI5IDguOTgwNjUgMTcuMDUyOUM0LjUzMzE2IDE3LjA1MjkgMC45Mjc3NjUgMTMuNDQ3NSAwLjkyNzc2NSA4Ljk5OTk3QzAuOTI3NzY1IDQuNTUyNDggNC41MzMxNiAwLjk0NzA4MyA4Ljk4MDY1IDAuOTQ3MDgzQzEzLjQyODEgMC45NDcwODMgMTcuMDMzNSA0LjU1MjQ4IDE3LjAzMzUgOC45OTk5N1oiIGZpbGw9IiM1MDU1NjIiLz4KPHBhdGggZD0iTTQuOTMxMjYgMTQuMTU3MUw2Ljc4MTA2IDMuNzE0NzFIMTAuMTM3NUMxMS4xOTE3IDMuNzE0NzEgMTEuOTgyNCAzLjk4MzIzIDEyLjUwOTUgNC41MjAyN0MxMy4wNDY1IDUuMDQ3MzYgMTMuMzE1IDUuNzMzNTggMTMuMzE1IDYuNTc4OTJDMTMuMzE1IDcuNDQ0MTQgMTMuMDcxNCA4LjE1NTIyIDEyLjU4NDEgOC43MTIxNUMxMi4xMDY3IDkuMjU5MTMgMTEuNDU1MyA5LjYzNzA1IDEwLjYyOTggOS44NDU5TDEyLjA2MTkgMTQuMTU3MUgxMC4zMzE1TDkuMDMzNjQgMTAuMDI0OUg3LjI0MzUxTDYuNTEyNTQgMTQuMTU3MUg0LjkzMTI2Wk03LjQ5NzExIDguNTkyODFIOS4yNDI0OEM5Ljk5ODMyIDguNTkyODEgMTAuNTkwMSA4LjQyMzc0IDExLjAxNzcgOC4wODU2MUMxMS40NTUzIDcuNzM3NTMgMTEuNjc0MSA3LjI2NTEzIDExLjY3NDEgNi42Njg0MkMxMS42NzQxIDYuMTkxMDYgMTEuNTI0OSA1LjgxODExIDExLjIyNjUgNS41NDk1OUMxMC45MjgyIDUuMjcxMTMgMTAuNDU1OCA1LjEzMTkgOS44MDkzNiA1LjEzMTlIOC4xMDg3NEw3LjQ5NzExIDguNTkyODFaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K">
       <bpmn:extensionElements>
@@ -681,10 +673,6 @@
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Event_0lwo5kd_di" bpmnElement="Event_0lwo5kd">
         <dc:Bounds x="6692" y="347" width="36" height="36" />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Activity_089pr6e_di" bpmnElement="Activity_07alzrq">
-        <dc:Bounds x="5850" y="325" width="100" height="80" />
-        <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Activity_07uzd2r_di" bpmnElement="Activity_17qwf3z">
         <dc:Bounds x="4560" y="318" width="100" height="80" />
@@ -1118,15 +1106,11 @@
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_0pk220s_di" bpmnElement="Flow_0pk220s">
         <di:waypoint x="5780" y="365" />
-        <di:waypoint x="5850" y="365" />
+        <di:waypoint x="6030" y="365" />
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_1qi3bjt_di" bpmnElement="Flow_1qi3bjt">
         <di:waypoint x="6530" y="365" />
         <di:waypoint x="6692" y="365" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="Flow_1gr0akb_di" bpmnElement="Flow_1gr0akb">
-        <di:waypoint x="5950" y="365" />
-        <di:waypoint x="6030" y="365" />
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_1rlvn4v_di" bpmnElement="Flow_1rlvn4v">
         <di:waypoint x="4660" y="358" />

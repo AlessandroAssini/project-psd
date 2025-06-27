@@ -1,6 +1,5 @@
 module.exports.processDSA = function processDSA(req, res) {
-    // Random delay between 5 and 50 seconds (5000 to 50000 ms)
-    const delay = Math.floor(Math.random() * (50000 - 5000 + 1)) + 5000;
+
 
     let responded = false;
     // Timer to force exit after 30 seconds
@@ -12,6 +11,10 @@ module.exports.processDSA = function processDSA(req, res) {
         }
     }, 30000);
 
+
+    // Random delay between 5 and 40 seconds
+    const delay = Math.floor(Math.random() * (40000 - 5000 + 1)) + 5000;
+    console.log(`Reply will be sent after a delay of ${Math.round(delay / 1000)} seconds.`);
     setTimeout(() => {
         if (responded) return;
         const { id, dsaDocument } = req.body || {};
@@ -48,5 +51,6 @@ module.exports.processDSA = function processDSA(req, res) {
         });
     }, delay);
 }
+
 
 

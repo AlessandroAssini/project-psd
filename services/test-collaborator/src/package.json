@@ -1,7 +1,7 @@
 {
-    "name": "trialconnect-api",
-    "version": "1.0.0",
-    "description": "A service to find collaborators for clinical trials based on research ideas.",
+    "name": "clinical-research-api",
+    "version": "1.2.0",
+    "description": "Comprehensive API for clinical research workflows including feasibility checks, protocol reviews, technical setup, and data sharing agreements",
     "license": "UNLICENSED",
     
     "private": true,

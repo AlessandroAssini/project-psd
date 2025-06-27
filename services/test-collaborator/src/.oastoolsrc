@@ -1,6 +1,6 @@
 {
     "packageJSON": "package.json",
-    "oasFile": "api/trialconnect.json",
+    "oasFile": "api/collaborator.json",
     "useAnnotations": false,
     "logger": {
         "customLogger": null,

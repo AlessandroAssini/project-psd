@@ -61,80 +61,173 @@ Petri Net of the collaboration diagram above
 - **TrialConnect**
 - **Collaborator-server**
 
-### TrialConnect
+### 1. TrialConnect API
 
-This service defines the RESTful API. It enables the initiator to search collaborator applyng filters.
+**Description**: API for discovering research lab collaborators for clinical trials  
+**Version**: 1.0.0  
+**Base URL**:
+- Production: `https://trialconnect.psd.polimi.it/v1`
+- Test: `https://localhost:8080/v1`
 
-**🔧 Available Endpoints**
+#### Endpoints
 
-**GET /collaborators**
+##### GET `/collaborators`
+Finds research lab collaborators matching criteria.
 
-This endpoint allows users to search for clinical trial collaborators based on research criteria.
-- The request includes query parameters such as disease area, country, trial phase, institution, and general keywords.
-- The response is a JSON array of `Collaborator` objects matching the filters applied:
-    `{
-        "id": "collab_123",
-        "name": "Dr. Jane Smith",
-        "email": "jane.smith@example.org",
-        "affiliation": "University Hospital Zurich",
-        "expertise": ["Oncology", "Immunotherapy"],
-        "trial_experience": ["I", "II", "III"],
-        "location": "Switzerland"
-    }`
-- Response code: `200 OK` (successful), `400 Bad Request`, or `500 Internal Server Error`
+**Parameters**:
+| Name | Type | Location | Required | Description | Example |
+|------|------|----------|----------|-------------|---------|
+| `disease_area` | string | query | No | Disease specialization filter | `oncology` |
 
-**📘 Interaction Flow**
+**Response**:
+**200 OK**: Returns array of collaborators
+  ```json
+    {
+      "lab_id": "lab-7890",
+      "lab_name": "Genomics Research Center",
+      "institution": "Stanford University",
+      "disease_specialties": ["oncology", "immunology"],
+      "location": "Palo Alto, CA",
+      "contact_email": "research@genomics.stanford.edu",
+      "certifications": ["CLIA", "CAP"],
+      "endpoint": "https://trialconnect.psd.polimi.it/v1/collaborators/lab-7890"
+    }
+  ```
 
-**Search Collaborators** – The Initiator uses this endpoint to find suitable collaborators based on expertise, location, and trial phase experience.
-
-### Collaborator-server
+### 2. Clinical Research API
 
 This service defines the RESTful API exposed by a research Collaborators. It enables interactions with the Initiator (Research Lab) during the setup and negotiation phases of a clinical trial.
 
-**🔧 Available Endpoints**
+**Description**: Comprehensive API for clinical research workflows
+**Version**: 1.2.0
+**Base URL**:
+- Production: `https://clinical.example.com/v1`
+- Development: `http://localhost:8080/v1`
 
-**1. POST /feasibility-check**  
-This endpoint allows the Initiator to send a Research Idea and ask whether the Collaborator is available and able to participate.  
-- The request body contains a `ResearchIdea` object with the following fields: title, clinical area, estimated duration, and required resources.  
-- The response is a JSON object:  
-  `{ "feasible": true or false, "notes": "optional notes from the Collaborator" }`  
-- Response code: `200 OK`
+#### Endpoints
 
-**2. POST /protocol-review**  
-This endpoint allows the Collaborator to review a draft version of the research protocol.  
-- The request body contains a `ProtocolDraft` object, including: version, objectives, methods, schedule, and inclusion criteria.  
-- The response is a JSON object:  
-  `{ "approved": true or false, "requestedChanges": [ list of change requests ] }`  
-- Response code: `200 OK`
+##### POST `/collaborator`
+Checks feasibility of a research idea.
 
-**3. POST /protocol-final**  
-After all feedback and approvals are collected, the Initiator sends the final protocol version. The Collaborator uses this endpoint to confirm participation.  
-- The request body includes a `FinalProtocol` object: id of the draft, version number, and attachments.  
-- The response is a JSON object:  
-  `{ "accepted": true or false, "notes": "optional notes from the Collaborator" }`  
-- Response code: `200 OK`
+**Request Body**:
+  ```json
+    {
+      "title": "Effects of caffeine on cognitive function",
+      "keywords": ["caffeine", "cognitive decline", "geriatrics"]
+    }
+  ```
 
-**4. POST /data-agreements**  
-This endpoint is used to send the Data Sharing Agreement for digital signature.  
-- The request body contains a `DataSharingAgreement` object: base64-encoded PDF, its hash, and validity dates.  
-- The response is a JSON object:  
-  `{ "signed": true or false, "signatureId": "unique ID if signed" }`  
-- Response code: `201 Created`
+**Response**:
+  ```json
+    {
+      "feasible": true,
+      "reasons": [
+        "Adequate sample size available",
+        "Required equipment accessible"
+      ]
+    }
+  ```
 
-**5. POST /technical-setup**  
-The Collaborator receives configuration details (e.g., VPN, access credentials, endpoints) and reports readiness.  
-- The request body contains a `TechnicalSetup` object: list of endpoints, access credentials, and optional test dataset.  
-- The response is a JSON object:  
-  `{ "ready": true or false, "checklist": { "dbAccess": true, "vpn": true, ... } }`  
-- Response code: `200 OK`
+##### POST `/protocol-review`
+Submits protocol draft for review.
 
-**📘 Interaction Flow**
+**Request Body**:
+  ```json
+    {
+      "protocolId": "prot-2025-001",
+      "title": "Double-blind trial on Drug X",
+      "content": "Trial aims to evaluate Drug X efficacy..."
+    }
+  ```
 
-1. **Feasibility Check** – The Initiator sends the Research Idea and asks each Collaborator if they are able to join.
-2. **Protocol Review** – Collaborators review the protocol draft and request modifications if necessary.
-3. **Protocol Final** – The final version of the protocol is sent for confirmation and formal agreement.
-4. **Data Agreement** – The Collaborator signs the data agreement, establishing roles and responsibilities for data processing.
-5. **Technical Setup** – The Collaborator receives IT configuration details and confirms technical readiness.
+**Response**:
+  ```json
+    {
+      "approved": false,
+      "modificationRequests": [
+        "Increase sample size to 200 participants",
+        "Add control group"
+      ]
+    }
+  ```
+
+##### POST `/finalprotocol`
+Submits final approved protocol.
+
+**Request Body**:
+  ```json
+    {
+      "protocolId": "prot-2025-001",
+      "title": "Final Protocol: Drug X Trial",
+      "content": "Final approved content..."
+    }
+  ```
+
+**Response**:
+  ```json
+    {
+      "protocolId": "prot-2025-001",
+      "status": "ACCEPTED",
+      "submittedAt": "2025-03-15T10:30:45Z"
+    }
+  ```
+
+##### POST `/dataagreement`
+Processes Data Sharing Agreement (DSA).
+
+**Request Body**:
+  ```json
+    {
+      "id": "DSA-2023-06-25-ABC123",
+      "dsaDocument": {
+        "agreement_id": "DSA-2023-06-25-ABC123",
+        "study_title": "COVID-19 Vaccine Study",
+        "initiator_org": "Research Institute",
+        "collaborators": ["collab-001", "collab-002"],
+        "data_types": ["deidentified_patient_data"],
+        "validity_period": {"start": "2023-06-25", "end": "2026-06-25"},
+        "security_profile": "Level2_EncryptedAtRest",
+        "signature_status": "PENDING",
+        "generated_at": "2023-06-25T14:30:00.000Z",
+        "clauses": ["Data usage restricted to approved research"]
+      }
+    }
+  ```
+
+**Response**:
+  ```json
+    {
+      "id": "DSA-2023-06-25-ABC123",
+      "dsaDocument": {
+        ...,
+        "signature_status": "SIGNED",
+        "signed_at": "2023-06-25T14:32:15.000Z"
+      }
+    }
+  ```
+
+##### POST `/technical-setup`
+Verifies technical configuration readiness.
+
+**Request Body**:
+  ```json
+    {
+      "endpoint": "https://research-initiator.example.com/api",
+      "checklist": ["vpn", "dbAccess", "apiCredentials"]
+    }
+  ```
+
+**Response**:
+  ```json
+    {
+      "ready": true,
+      "checklist": {
+        "vpn": true,
+        "dbAccess": false,
+        "apiCredentials": true
+      }
+    }
+  ```
 
 ## Executable process
 

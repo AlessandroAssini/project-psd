@@ -2,9 +2,6 @@ module.exports.checkFeasibility = function checkFeasibility(req, res) {
     // Log the received research idea with timestamp
     const startTime = new Date();
     console.log(`[${startTime.toISOString()}] Received feasibility check for: "${req.body.title}"`);
-    
-    // Generate random delay between 10-60 seconds (10000-60000 ms)
-    const delay = Math.floor(Math.random() * 50000) + 10000; 
 
     let responded = false;
     // Timer to force exit after 30 seconds
@@ -16,6 +13,9 @@ module.exports.checkFeasibility = function checkFeasibility(req, res) {
         }
     }, 30000);
     
+    // Random delay between 5 and 40 seconds
+    const delay = Math.floor(Math.random() * (40000 - 5000 + 1)) + 5000;
+        console.log(`Reply will be sent after a delay of ${Math.round(delay / 1000)} seconds.`);
     setTimeout(() => {
         if (responded) return;
         // Random feasibility result (60% true, 40% false)
@@ -87,3 +87,5 @@ function shuffleArray(array) {
     }
     return arr;
 }
+
+

@@ -1,14 +1,6 @@
-const protocolreviewService = require('../services/protocolreviewService');
+const service = require('../services/protocolreviewService.js');
 
-module.exports.submitProtocolForReview = function (req, res) {
-  try {
-    
-    const result = protocolreviewService.submitProtocolForReview(req.body);
+module.exports.submitProtocolForReview = function submitProtocolForReview(req, res) {
+    service.submitProtocolForReview(req, res);
+}
 
-    res.setHeader('Content-Type', 'application/json');
-    return res.status(200).send(result);
-  } catch (err) {
-    // console.error("❌ ERRORE:", err.message);
-    return res.status(400).json({ error: err.message });
-  }
-};

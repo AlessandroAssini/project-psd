@@ -7,36 +7,41 @@
   },
   "servers": [
     {
+      "url": "http://localhost:8080/v1",
+      "description": "Local development server"
+    },
+    {
       "url": "https://clinical.example.com/v1",
       "description": "Production server"
     }
   ],
   "paths": {
     "/technical-setup": {
-      "get": {
+      "post": {
         "summary": "Verify technical setup configuration",
         "operationId": "checkTechnicalSetup",
-        "parameters": [
-          {
-            "name": "endpoint",
-            "in": "query",
-            "required": true,
-            "schema": { "type": "string" },
-            "example": "https://research-initiator.example.com/api"
-          },
-          {
-            "name": "checklist",
-            "in": "query",
-            "required": true,
-            "schema": {
-              "type": "array",
-              "items": { "type": "string" }
-            },
-            "style": "form",
-            "explode": true,
-            "example": ["vpn", "dbAccess", "apiCredentials"]
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "endpoint": { 
+                    "type": "string",
+                    "example": "https://research-initiator.example.com/api"
+                  },
+                  "checklist": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "example": ["vpn", "dbAccess", "apiCredentials"]
+                  }
+                },
+                "required": ["endpoint", "checklist"]
+              }
+            }
           }
-        ],
+        },
         "responses": {
           "200": {
             "description": "Technical setup verification result",
@@ -44,6 +49,14 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/TechnicalSetupResponse"
+                },
+                "example": {
+                  "ready": true,
+                  "checklist": {
+                    "vpn": true,
+                    "dbAccess": false,
+                    "apiCredentials": true
+                  }
                 }
               }
             }
@@ -57,6 +70,9 @@
                   "properties": {
                     "error": { "type": "string" }
                   }
+                },
+                "example": {
+                  "error": "Missing required parameters: endpoint and checklist"
                 }
               }
             }
@@ -97,12 +113,32 @@
                     }
                   },
                   "required": ["feasible"]
+                },
+                "example": {
+                  "feasible": true,
+                  "reasons": [
+                    "Adequate sample size available",
+                    "Required equipment accessible"
+                  ]
                 }
               }
             }
           },
           "400": {
-            "description": "Invalid input"
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": { "type": "string" }
+                  }
+                },
+                "example": {
+                  "error": "Missing required field: title"
+                }
+              }
+            }
           }
         }
       }
@@ -128,12 +164,104 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/ReviewOutcome"
+                },
+                "example": {
+                  "approved": false,
+                  "modificationRequests": [
+                    "Increase sample size to 200 participants",
+                    "Add control group for placebo effect"
+                  ]
                 }
               }
             }
           },
           "400": {
-            "description": "Invalid protocol format"
+            "description": "Invalid protocol format",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": { "type": "string" }
+                  }
+                },
+                "example": {
+                  "error": "Missing required fields: protocolId, title, or content"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/finalprotocol": {
+      "post": {
+        "summary": "Submit the final approved protocol",
+        "description": "Accepts the finalized protocol document after approval",
+        "operationId": "submitFinalProtocol",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProtocolDraft"
+              },
+              "example": {
+                "protocolId": "prot-2025-001",
+                "title": "Final Protocol: Double-blind trial on Drug X",
+                "content": "Final approved protocol content including all revisions..."
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Final protocol submission confirmation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "protocolId": {
+                      "type": "string",
+                      "description": "ID of the submitted protocol"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": ["ACCEPTED"],
+                      "description": "Submission status"
+                    },
+                    "submittedAt": {
+                      "type": "string",
+                      "format": "date-time",
+                      "description": "Timestamp of submission"
+                    }
+                  },
+                  "required": ["protocolId", "status"]
+                },
+                "example": {
+                  "protocolId": "prot-2025-001",
+                  "status": "ACCEPTED",
+                  "submittedAt": "2025-03-15T10:30:45Z"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid protocol format",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": { "type": "string" }
+                  }
+                },
+                "example": {
+                  "error": "Invalid protocol format"
+                }
+              }
+            }
           }
         }
       }
@@ -229,10 +357,36 @@
             }
           },
           "400": {
-            "description": "Invalid DSA input"
+            "description": "Invalid DSA input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": { "type": "string" }
+                  }
+                },
+                "example": {
+                  "error": "Missing required DSA fields"
+                }
+              }
+            }
           },
           "409": {
-            "description": "Signature conflict (already signed)"
+            "description": "Signature conflict (already signed)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": { "type": "string" }
+                  }
+                },
+                "example": {
+                  "error": "DSA already signed"
+                }
+              }
+            }
           }
         }
       }
