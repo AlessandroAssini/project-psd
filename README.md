@@ -199,9 +199,17 @@ Processes Data Sharing Agreement (DSA).
     {
       "id": "DSA-2023-06-25-ABC123",
       "dsaDocument": {
-        ...,
+        "agreement_id": "DSA-2023-06-25-ABC123",
+        "study_title": "COVID-19 Vaccine Study",
+        "initiator_org": "Research Institute",
+        "collaborators": ["collab-001", "collab-002"],
+        "data_types": ["deidentified_patient_data"],
+        "validity_period": {"start": "2023-06-25", "end": "2026-06-25"},
+        "security_profile": "Level2_EncryptedAtRest",
         "signature_status": "SIGNED",
-        "signed_at": "2023-06-25T14:32:15.000Z"
+        "signed_at": "2023-06-25T14:32:15.000Z",
+        "generated_at": "2023-06-25T14:30:00.000Z",
+        "clauses": ["Data usage restricted to approved research"]
       }
     }
   ```
