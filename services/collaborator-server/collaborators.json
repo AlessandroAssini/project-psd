@@ -54,7 +54,7 @@
                   "ready": true,
                   "checklist": {
                     "vpn": true,
-                    "dbAccess": false,
+                    "dbAccess": true,
                     "apiCredentials": true
                   }
                 }

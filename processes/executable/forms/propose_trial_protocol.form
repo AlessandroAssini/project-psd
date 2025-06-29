@@ -1,0 +1,63 @@
+{
+  "components": [
+    {
+      "label": "Protocol ID",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1739tfd",
+        "columns": null
+      },
+      "id": "Field_1ntksmq",
+      "key": "protocolID",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Protocol Title",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1m7eey6",
+        "columns": null
+      },
+      "id": "Field_1iikq6x",
+      "key": "protocolTitle",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Protocol Content",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_1donhep",
+        "columns": null
+      },
+      "id": "Field_108hg83",
+      "key": "protocolContent",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Collaborators",
+      "type": "checklist",
+      "layout": {
+        "row": "Row_07sz0ik",
+        "columns": null
+      },
+      "id": "Field_03u19u2",
+      "key": "collaborators_id",
+      "valuesKey": "collaborators_id"
+    }
+  ],
+  "type": "default",
+  "id": "propose_trial_protocol",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.35.0"
+  },
+  "schemaVersion": 18
+}

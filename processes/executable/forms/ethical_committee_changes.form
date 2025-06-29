@@ -1,52 +1,48 @@
 {
   "components": [
     {
-      "label": "Protocol ID",
+      "label": "Proposed Title",
       "type": "textfield",
       "layout": {
-        "row": "Row_1739tfd",
+        "row": "Row_0m4y1ij",
         "columns": null
       },
-      "id": "Field_1ntksmq",
-      "key": "protocolID",
-      "validate": {
-        "required": true
-      }
+      "id": "Field_1d1aiun",
+      "key": "title",
+      "readonly": true
     },
     {
-      "label": "Protocol Title",
+      "label": "Propose your research idea",
       "type": "textfield",
       "layout": {
-        "row": "Row_1m7eey6",
+        "row": "Row_0fn7xbk",
         "columns": null
       },
-      "id": "Field_1iikq6x",
-      "key": "protocolTitle",
-      "validate": {
-        "required": true
-      }
+      "id": "Field_0v7zcye",
+      "key": "propose_idea_area",
+      "readonly": "on"
     },
     {
-      "label": "Protocol Content",
+      "label": "Critical changes",
       "type": "textarea",
       "layout": {
-        "row": "Row_1donhep",
+        "row": "Row_1ng1fqp",
         "columns": null
       },
-      "id": "Field_108hg83",
-      "key": "protocolContent",
+      "id": "Field_04o720g",
+      "key": "changes_area",
       "validate": {
         "required": true
       }
     }
   ],
   "type": "default",
-  "id": "proposeProtocol",
+  "id": "ethical_committee_changes",
   "executionPlatform": "Camunda Cloud",
   "executionPlatformVersion": "8.7.0",
   "exporter": {
     "name": "Camunda Modeler",
-    "version": "5.36.1"
+    "version": "5.35.0"
   },
   "schemaVersion": 18
 }

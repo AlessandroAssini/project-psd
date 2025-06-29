@@ -18,7 +18,10 @@
       },
       "id": "Field_1ox5ahx",
       "key": "endpoint",
-      "defaultValue": "http://initiator_trial/"
+      "defaultValue": "http://initiator_trial/",
+      "validate": {
+        "required": true
+      }
     },
     {
       "label": "Items needed",
@@ -50,7 +53,10 @@
         "columns": null
       },
       "id": "Field_0mvuz88",
-      "key": "checklist"
+      "key": "checklist",
+      "validate": {
+        "required": true
+      }
     }
   ],
   "type": "default",
@@ -59,7 +65,7 @@
   "executionPlatformVersion": "8.7.0",
   "exporter": {
     "name": "Camunda Modeler",
-    "version": "5.36.1"
+    "version": "5.35.0"
   },
   "schemaVersion": 18
 }

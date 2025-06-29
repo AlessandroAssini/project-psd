@@ -231,12 +231,15 @@ Verifies technical configuration readiness.
       "ready": true,
       "checklist": {
         "vpn": true,
-        "dbAccess": false,
+        "dbAccess": true,
         "apiCredentials": true
       }
     }
   ```
 
 ## Executable process
+Executable BPMN model of the initiator process:
 
-place here an image of the BPMN diagram corresponding to the executable model of the ClinicalTrial process
+![Camunda Executable](images/png/executable/initiator-executable.png)
+
+[pdf version](images/pdf/executable/initiator-executable.pdf)

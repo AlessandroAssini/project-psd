@@ -42,16 +42,19 @@
       },
       "id": "Field_0gk7nbi",
       "key": "criticalAspect",
-      "properties": {}
+      "properties": {},
+      "validate": {
+        "required": true
+      }
     }
   ],
   "type": "default",
-  "id": "addCriticalAspect",
+  "id": "add_critical_aspect",
   "executionPlatform": "Camunda Cloud",
   "executionPlatformVersion": "8.7.0",
   "exporter": {
     "name": "Camunda Modeler",
-    "version": "5.36.1"
+    "version": "5.35.0"
   },
   "schemaVersion": 18
 }

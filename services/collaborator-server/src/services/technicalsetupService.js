@@ -19,7 +19,7 @@ module.exports.checkTechnicalSetup = function(req, res) {
         if (!status) allReady = false;
     }
 
-    console.log('Technical setup check result:', { ready: allReady, checklist: result });
+    // console.log('Technical setup check result:', { ready: allReady, checklist: result });
 
     let responded = false;
     // Timer 1: 30s timeout

@@ -7,7 +7,7 @@ var collaborators = [
             "location": "New York, NY",
             "contact_email": "oncology@mskcc.org",
             "certifications": ["CLIA", "CAP", "GMP"],
-            "endpoint": "http://172.27.79.106:9091/v1"
+            "endpoint": "http://192.168.1.61:9091/v1"
         },
         {
             "lab_id": "neuro-101",
@@ -17,7 +17,7 @@ var collaborators = [
             "location": "Boston, MA",
             "contact_email": "neuro@hms.harvard.edu",
             "certifications": ["CAP", "ISO15189"],
-            "endpoint": "http://172.27.79.106:9092/v1"
+            "endpoint": "http://192.168.1.61:9092/v1"
         },
         {
             "lab_id": "cardio-205",
@@ -27,7 +27,7 @@ var collaborators = [
             "location": "Cleveland, OH",
             "contact_email": "cvgi@ccf.org",
             "certifications": ["CLIA", "CAP"],
-            "endpoint": "http://172.27.79.106:9093/v1"
+            "endpoint": "http://192.168.1.61:9093/v1"
         },
         {
             "lab_id": "immuno-077",
@@ -37,7 +37,7 @@ var collaborators = [
             "location": "Stanford, CA",
             "contact_email": "immuno.research@stanford.edu",
             "certifications": ["CLIA", "ISO17025"],
-            "endpoint": "http://172.27.79.106:9094/v1"
+            "endpoint": "http://192.168.1.61:9094/v1"
         },
         {
             "lab_id": "gene-330",
@@ -47,7 +47,7 @@ var collaborators = [
             "location": "Baltimore, MD",
             "contact_email": "rare.diseases@jhu.edu",
             "certifications": ["CAP", "CLIA"],
-            "endpoint": "http://172.27.79.106:9095/v1"
+            "endpoint": "http://192.168.1.61:9095/v1"
         },
         {
             "lab_id": "peds-422",
@@ -57,7 +57,7 @@ var collaborators = [
             "location": "Memphis, TN",
             "contact_email": "pedsonc@stjude.org",
             "certifications": ["CLIA", "CAP", "JCI"],
-            "endpoint": "http://172.27.79.106:9096/v1"
+            "endpoint": "http://192.168.1.61:9096/v1"
         },
         {
             "lab_id": "infec-555",
@@ -67,7 +67,7 @@ var collaborators = [
             "location": "Gainesville, FL",
             "contact_email": "pathogens@ufl.edu",
             "certifications": ["BSL-4", "ISO15189"],
-            "endpoint": "http://172.27.79.106:9097/v1"
+            "endpoint": "http://192.168.1.61:9097/v1"
         },
         {
             "lab_id": "derm-619",
@@ -77,7 +77,7 @@ var collaborators = [
             "location": "Houston, TX",
             "contact_email": "skincancer@mdanderson.org",
             "certifications": ["CLIA", "CAP"],
-            "endpoint": "http://172.27.79.106:9098/v1"
+            "endpoint": "http://192.168.1.61:9098/v1"
         },
         {
             "lab_id": "metab-888",
@@ -87,7 +87,7 @@ var collaborators = [
             "location": "Rochester, MN",
             "contact_email": "metabolic.research@mayo.edu",
             "certifications": ["CLIA", "CAP", "ISO13485"],
-            "endpoint": "http://172.27.79.106:9099/v1"
+            "endpoint": "http://192.168.1.61:9099/v1"
         },
         {
             "lab_id": "psych-246",
@@ -97,7 +97,7 @@ var collaborators = [
             "location": "Los Angeles, CA",
             "contact_email": "neuropsych@mednet.ucla.edu",
             "certifications": ["CAP", "CLIA"],
-            "endpoint": "http://172.27.79.106:9100/v1"
+            "endpoint": "http://192.168.1.61:9100/v1"
         },
         {
             "lab_id": "gero-150",
@@ -107,7 +107,7 @@ var collaborators = [
             "location": "Novato, CA",
             "contact_email": "aging.research@buckinstitute.org",
             "certifications": ["CLIA", "ISO9001"],
-            "endpoint": "http://172.27.79.106:9101/v1"
+            "endpoint": "http://192.168.1.61:9101/v1"
         },
         {
             "lab_id": "ortho-789",
@@ -117,7 +117,7 @@ var collaborators = [
             "location": "New York, NY",
             "contact_email": "msk.research@hss.edu",
             "certifications": ["CAP", "AABB"],
-            "endpoint": "http://172.27.79.106:9102/v1"
+            "endpoint": "http://192.168.1.61:9102/v1"
         }
     ]
 

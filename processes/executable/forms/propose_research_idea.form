@@ -8,7 +8,10 @@
         "columns": null
       },
       "id": "Field_0glyfiv",
-      "key": "title"
+      "key": "title",
+      "validate": {
+        "required": true
+      }
     },
     {
       "label": "Propose your research idea",
@@ -18,7 +21,10 @@
         "columns": 16
       },
       "id": "Field_0mrmw0n",
-      "key": "propose_idea_area"
+      "key": "propose_idea_area",
+      "validate": {
+        "required": true
+      }
     },
     {
       "label": "Research Area",
@@ -50,10 +56,6 @@
         {
           "label": "Psychiatry",
           "value": "psychiatry"
-        },
-        {
-          "label": "Other",
-          "value": "other"
         }
       ],
       "type": "checklist",
@@ -62,7 +64,10 @@
         "columns": null
       },
       "id": "Field_12efjvw",
-      "key": "diseases_area"
+      "key": "diseases_area",
+      "validate": {
+        "required": true
+      }
     },
     {
       "label": "Critical changes",
@@ -80,12 +85,12 @@
     }
   ],
   "type": "default",
-  "id": "propose_idea",
+  "id": "propose_research_idea",
   "executionPlatform": "Camunda Cloud",
   "executionPlatformVersion": "8.7.0",
   "exporter": {
     "name": "Camunda Modeler",
-    "version": "5.36.1"
+    "version": "5.35.0"
   },
   "schemaVersion": 18
 }
