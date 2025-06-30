@@ -438,7 +438,7 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t11">
       <name>
-        <text>t (T5, M2)</text>
+        <text>t (M2, T5)</text>
         <graphics>
           <offset x="870" y="120"/>
         </graphics>
@@ -778,7 +778,7 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t6">
       <name>
-        <text>t ( D1, T3)</text>
+        <text>t (D1, T3)</text>
         <graphics>
           <offset x="640" y="590"/>
         </graphics>
@@ -2028,7 +2028,7 @@ Manual editing may break compatibility.-->
         <dimension x="1425" y="509"/>
       </bounds>
       <scale>100</scale>
-      <treeWidthRight>1130</treeWidthRight>
+      <treeWidthRight>1105</treeWidthRight>
       <overviewPanelVisible>true</overviewPanelVisible>
       <treeHeightOverview>100</treeHeightOverview>
       <treePanelVisible>true</treePanelVisible>
