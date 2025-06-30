@@ -50,11 +50,11 @@ Collaboration diagram of the initiator
 
 Petri Net of the collaboration diagram above
 
-![Petri Net of the Collaborator diagram](images/png/petri/petrinet.png)
+![Petri Net of the Collaborator diagram](images/png/petri/initiator_petri.png)
 
-[pdf version](images/pdf/petri/petrinet.pdf)
+[pdf version](images/pdf/petri/initiator_petri.pdf)
 
-[Petri Nets of the subprocesses](processes/petri/subprocess)
+[Petri Nets of the subprocesses](processes/petri/sub-processes)
 
 ## Third party services
 

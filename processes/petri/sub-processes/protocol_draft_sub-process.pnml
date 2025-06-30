@@ -5,13 +5,13 @@ Manual editing may break compatibility.-->
   <net type="http://www.informatik.hu-berlin.de/top/pntd/ptNetb" id="noID">
     <place id="p1">
       <name>
-        <text>p1</text>
+        <text>P s</text>
         <graphics>
-          <offset x="20" y="230"/>
+          <offset x="30" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="20" y="190"/>
+        <position x="30" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
       <initialMarking>
@@ -20,121 +20,133 @@ Manual editing may break compatibility.-->
     </place>
     <place id="p2">
       <name>
-        <text>p2</text>
+        <text>P (s, M1)</text>
         <graphics>
-          <offset x="140" y="230"/>
+          <offset x="170" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="140" y="190"/>
+        <position x="170" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
     <place id="p3">
       <name>
-        <text>p3</text>
+        <text>P (M1, T1)</text>
         <graphics>
-          <offset x="290" y="230"/>
+          <offset x="340" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="290" y="190"/>
+        <position x="340" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
     <place id="p4">
       <name>
-        <text>p4</text>
+        <text>P (Ex, M1)</text>
         <graphics>
-          <offset x="430" y="230"/>
+          <offset x="260" y="370"/>
         </graphics>
       </name>
       <graphics>
-        <position x="430" y="190"/>
+        <position x="260" y="330"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
     <place id="p5">
       <name>
-        <text>p5</text>
+        <text>P (T1, T2)</text>
         <graphics>
-          <offset x="540" y="230"/>
+          <offset x="500" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="540" y="190"/>
-        <dimension x="40" y="40"/>
-      </graphics>
-    </place>
-    <place id="p6">
-      <name>
-        <text>p6</text>
-        <graphics>
-          <offset x="680" y="230"/>
-        </graphics>
-      </name>
-      <graphics>
-        <position x="680" y="190"/>
+        <position x="500" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
     <place id="p7">
       <name>
-        <text>p7</text>
+        <text>P (T2, D1)</text>
         <graphics>
-          <offset x="670" y="310"/>
+          <offset x="680" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="670" y="270"/>
+        <position x="680" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
     <place id="p8">
       <name>
-        <text>p8</text>
+        <text>P (D1, M2)</text>
         <graphics>
-          <offset x="800" y="310"/>
+          <offset x="840" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="800" y="270"/>
+        <position x="840" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
     <place id="p9">
       <name>
-        <text>p9</text>
+        <text>P (M2, e)</text>
         <graphics>
-          <offset x="910" y="230"/>
+          <offset x="990" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="910" y="190"/>
+        <position x="990" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
     <place id="p10">
       <name>
-        <text>p10</text>
+        <text>P ( D1, T3)</text>
         <graphics>
-          <offset x="1040" y="230"/>
+          <offset x="760" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="1040" y="190"/>
+        <position x="760" y="140"/>
+        <dimension x="40" y="40"/>
+      </graphics>
+    </place>
+    <place id="p12">
+      <name>
+        <text>P e</text>
+        <graphics>
+          <offset x="1130" y="260"/>
+        </graphics>
+      </name>
+      <graphics>
+        <position x="1130" y="220"/>
+        <dimension x="40" y="40"/>
+      </graphics>
+    </place>
+    <place id="p11">
+      <name>
+        <text>P (T3, M2)</text>
+        <graphics>
+          <offset x="910" y="180"/>
+        </graphics>
+      </name>
+      <graphics>
+        <position x="910" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
     </place>
     <transition id="t4">
       <name>
-        <text>t4</text>
+        <text>t (M1,Ex)</text>
         <graphics>
-          <offset x="480" y="230"/>
+          <offset x="180" y="370"/>
         </graphics>
       </name>
       <graphics>
-        <position x="480" y="190"/>
+        <position x="180" y="330"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -145,13 +157,13 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t5">
       <name>
-        <text>t5</text>
+        <text>T1</text>
         <graphics>
-          <offset x="610" y="230"/>
+          <offset x="420" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="610" y="190"/>
+        <position x="420" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -162,13 +174,13 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t6">
       <name>
-        <text>t6</text>
+        <text>T2</text>
         <graphics>
-          <offset x="600" y="310"/>
+          <offset x="590" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="600" y="270"/>
+        <position x="590" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -179,13 +191,13 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t7">
       <name>
-        <text>t7</text>
+        <text>t (D1, M2)</text>
         <graphics>
-          <offset x="780" y="230"/>
+          <offset x="760" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="780" y="190"/>
+        <position x="760" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -196,13 +208,13 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t8">
       <name>
-        <text>t8</text>
+        <text>t (M2, D1)</text>
         <graphics>
-          <offset x="740" y="310"/>
+          <offset x="910" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="740" y="270"/>
+        <position x="910" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -213,13 +225,13 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t9">
       <name>
-        <text>t9</text>
+        <text>t (D1, T3)</text>
         <graphics>
-          <offset x="870" y="310"/>
+          <offset x="680" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="870" y="270"/>
+        <position x="680" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -230,13 +242,47 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t10">
       <name>
-        <text>t10</text>
+        <text>T3</text>
         <graphics>
-          <offset x="980" y="230"/>
+          <offset x="840" y="180"/>
         </graphics>
       </name>
       <graphics>
-        <position x="980" y="190"/>
+        <position x="840" y="140"/>
+        <dimension x="40" y="40"/>
+      </graphics>
+      <toolspecific tool="WoPeD" version="1.0">
+        <time>0</time>
+        <timeUnit>1</timeUnit>
+        <orientation>1</orientation>
+      </toolspecific>
+    </transition>
+    <transition id="t12">
+      <name>
+        <text>t e</text>
+        <graphics>
+          <offset x="1060" y="260"/>
+        </graphics>
+      </name>
+      <graphics>
+        <position x="1060" y="220"/>
+        <dimension x="40" y="40"/>
+      </graphics>
+      <toolspecific tool="WoPeD" version="1.0">
+        <time>0</time>
+        <timeUnit>1</timeUnit>
+        <orientation>1</orientation>
+      </toolspecific>
+    </transition>
+    <transition id="t11">
+      <name>
+        <text>t (M2, T3)</text>
+        <graphics>
+          <offset x="990" y="180"/>
+        </graphics>
+      </name>
+      <graphics>
+        <position x="990" y="140"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -247,13 +293,13 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t1">
       <name>
-        <text>t1</text>
+        <text>t s</text>
         <graphics>
-          <offset x="80" y="230"/>
+          <offset x="100" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="80" y="190"/>
+        <position x="100" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -264,13 +310,13 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t2">
       <name>
-        <text>t2</text>
+        <text>t (M1, s)</text>
         <graphics>
-          <offset x="210" y="230"/>
+          <offset x="250" y="260"/>
         </graphics>
       </name>
       <graphics>
-        <position x="210" y="190"/>
+        <position x="250" y="220"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -281,13 +327,13 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t3">
       <name>
-        <text>t3</text>
+        <text>Ex timer</text>
         <graphics>
-          <offset x="370" y="230"/>
+          <offset x="340" y="370"/>
         </graphics>
       </name>
       <graphics>
-        <position x="370" y="190"/>
+        <position x="340" y="330"/>
         <dimension x="40" y="40"/>
       </graphics>
       <toolspecific tool="WoPeD" version="1.0">
@@ -296,7 +342,7 @@ Manual editing may break compatibility.-->
         <orientation>1</orientation>
       </toolspecific>
     </transition>
-    <arc id="a11" source="t5" target="p6">
+    <arc id="a11" source="p5" target="t6">
       <inscription>
         <text>1</text>
         <graphics>
@@ -310,7 +356,35 @@ Manual editing may break compatibility.-->
         <displayProbabilityPosition x="500.0" y="12.0"/>
       </toolspecific>
     </arc>
-    <arc id="a10" source="p5" target="t6">
+    <arc id="a22" source="p11" target="t11">
+      <inscription>
+        <text>1</text>
+        <graphics>
+          <offset x="500.0" y="-12.0"/>
+        </graphics>
+      </inscription>
+      <graphics/>
+      <toolspecific tool="WoPeD" version="1.0">
+        <probability>1.0</probability>
+        <displayProbabilityOn>false</displayProbabilityOn>
+        <displayProbabilityPosition x="500.0" y="12.0"/>
+      </toolspecific>
+    </arc>
+    <arc id="a10" source="t5" target="p5">
+      <inscription>
+        <text>1</text>
+        <graphics>
+          <offset x="500.0" y="-12.0"/>
+        </graphics>
+      </inscription>
+      <graphics/>
+      <toolspecific tool="WoPeD" version="1.0">
+        <probability>1.0</probability>
+        <displayProbabilityOn>false</displayProbabilityOn>
+        <displayProbabilityPosition x="500.0" y="12.0"/>
+      </toolspecific>
+    </arc>
+    <arc id="a21" source="t10" target="p11">
       <inscription>
         <text>1</text>
         <graphics>
@@ -338,7 +412,7 @@ Manual editing may break compatibility.-->
         <displayProbabilityPosition x="500.0" y="12.0"/>
       </toolspecific>
     </arc>
-    <arc id="a12" source="p6" target="t7">
+    <arc id="a24" source="p9" target="t12">
       <inscription>
         <text>1</text>
         <graphics>
@@ -352,7 +426,7 @@ Manual editing may break compatibility.-->
         <displayProbabilityPosition x="500.0" y="12.0"/>
       </toolspecific>
     </arc>
-    <arc id="a15" source="t8" target="p8">
+    <arc id="a23" source="t11" target="p9">
       <inscription>
         <text>1</text>
         <graphics>
@@ -366,7 +440,7 @@ Manual editing may break compatibility.-->
         <displayProbabilityPosition x="500.0" y="12.0"/>
       </toolspecific>
     </arc>
-    <arc id="a14" source="p7" target="t8">
+    <arc id="a15" source="t7" target="p8">
       <inscription>
         <text>1</text>
         <graphics>
@@ -380,7 +454,7 @@ Manual editing may break compatibility.-->
         <displayProbabilityPosition x="500.0" y="12.0"/>
       </toolspecific>
     </arc>
-    <arc id="a17" source="t7" target="p9">
+    <arc id="a14" source="p7" target="t7">
       <inscription>
         <text>1</text>
         <graphics>
@@ -394,7 +468,7 @@ Manual editing may break compatibility.-->
         <displayProbabilityPosition x="500.0" y="12.0"/>
       </toolspecific>
     </arc>
-    <arc id="a16" source="p8" target="t9">
+    <arc id="a25" source="t12" target="p12">
       <inscription>
         <text>1</text>
         <graphics>
@@ -408,7 +482,7 @@ Manual editing may break compatibility.-->
         <displayProbabilityPosition x="500.0" y="12.0"/>
       </toolspecific>
     </arc>
-    <arc id="a19" source="p9" target="t10">
+    <arc id="a17" source="t8" target="p9">
       <inscription>
         <text>1</text>
         <graphics>
@@ -422,7 +496,35 @@ Manual editing may break compatibility.-->
         <displayProbabilityPosition x="500.0" y="12.0"/>
       </toolspecific>
     </arc>
-    <arc id="a18" source="t9" target="p9">
+    <arc id="a16" source="p8" target="t8">
+      <inscription>
+        <text>1</text>
+        <graphics>
+          <offset x="500.0" y="-12.0"/>
+        </graphics>
+      </inscription>
+      <graphics/>
+      <toolspecific tool="WoPeD" version="1.0">
+        <probability>1.0</probability>
+        <displayProbabilityOn>false</displayProbabilityOn>
+        <displayProbabilityPosition x="500.0" y="12.0"/>
+      </toolspecific>
+    </arc>
+    <arc id="a19" source="t9" target="p10">
+      <inscription>
+        <text>1</text>
+        <graphics>
+          <offset x="500.0" y="-12.0"/>
+        </graphics>
+      </inscription>
+      <graphics/>
+      <toolspecific tool="WoPeD" version="1.0">
+        <probability>1.0</probability>
+        <displayProbabilityOn>false</displayProbabilityOn>
+        <displayProbabilityPosition x="500.0" y="12.0"/>
+      </toolspecific>
+    </arc>
+    <arc id="a18" source="p7" target="t9">
       <inscription>
         <text>1</text>
         <graphics>
@@ -534,7 +636,7 @@ Manual editing may break compatibility.-->
         <displayProbabilityPosition x="500.0" y="12.0"/>
       </toolspecific>
     </arc>
-    <arc id="a8" source="t4" target="p5">
+    <arc id="a8" source="t4" target="p3">
       <inscription>
         <text>1</text>
         <graphics>
@@ -548,7 +650,7 @@ Manual editing may break compatibility.-->
         <displayProbabilityPosition x="500.0" y="12.0"/>
       </toolspecific>
     </arc>
-    <arc id="a9" source="p5" target="t5">
+    <arc id="a9" source="p3" target="t5">
       <inscription>
         <text>1</text>
         <graphics>
@@ -562,7 +664,7 @@ Manual editing may break compatibility.-->
         <displayProbabilityPosition x="500.0" y="12.0"/>
       </toolspecific>
     </arc>
-    <arc id="a20" source="t10" target="p10">
+    <arc id="a20" source="p10" target="t10">
       <inscription>
         <text>1</text>
         <graphics>
