@@ -240,6 +240,6 @@ Verifies technical configuration readiness.
 ## Executable process
 Executable BPMN model of the initiator process:
 
-![Camunda Executable](images/png/executable/initiator-executable.png)
+![Camunda Executable](images/png/executable/initiator_executable.png)
 
-[pdf version](images/pdf/executable/initiator-executable.pdf)
+[pdf version](images/pdf/executable/initiator_executable.pdf)
