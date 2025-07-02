@@ -64,10 +64,8 @@ Petri Net of the collaboration diagram above
 ### 1. TrialConnect API
 
 **Description**: API for discovering research lab collaborators for clinical trials  
+
 **Version**: 1.0.0  
-**Base URL**:
-- Production: `https://trialconnect.psd.polimi.it/v1`
-- Test: `https://localhost:8080/v1`
 
 #### Endpoints
 
@@ -99,10 +97,8 @@ Finds research lab collaborators matching criteria.
 This service defines the RESTful API exposed by a research Collaborators. It enables interactions with the Initiator (Research Lab) during the setup and negotiation phases of a clinical trial.
 
 **Description**: Comprehensive API for clinical research workflows
+
 **Version**: 1.2.0
-**Base URL**:
-- Production: `https://clinical.example.com/v1`
-- Development: `http://localhost:8080/v1`
 
 #### Endpoints
 
