@@ -1,0 +1,48 @@
+{
+  "components": [
+    {
+      "label": "Proposed Title",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0m4y1ij",
+        "columns": null
+      },
+      "id": "Field_1d1aiun",
+      "key": "title",
+      "readonly": true
+    },
+    {
+      "label": "Propose your research idea",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0fn7xbk",
+        "columns": null
+      },
+      "id": "Field_0v7zcye",
+      "key": "propose_idea_area",
+      "readonly": "on"
+    },
+    {
+      "label": "Critical changes",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_1ng1fqp",
+        "columns": null
+      },
+      "id": "Field_04o720g",
+      "key": "changes_area",
+      "validate": {
+        "required": true
+      }
+    }
+  ],
+  "type": "default",
+  "id": "ethical_committee_changes",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.35.0"
+  },
+  "schemaVersion": 18
+}

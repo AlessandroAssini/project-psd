@@ -2,13 +2,24 @@ module.exports.checkFeasibility = function checkFeasibility(req, res) {
     // Log the received research idea with timestamp
     const startTime = new Date();
     console.log(`[${startTime.toISOString()}] Received feasibility check for: "${req.body.title}"`);
+
+    let responded = false;
+    // Timer to force exit after 30 seconds
+    const timeout = setTimeout(() => {
+        if (!responded) {
+            responded = true;
+            console.log(`[${new Date().toISOString()}] checkFeasibility: 30 seconds passed, no response sent. Exiting function for "${req.body.title}".`);
+            // Do not send a response if already sent or if time exceeded
+        }
+    }, 30000);
     
-    // Generate random delay between 10-60 seconds (10000-60000 ms)
-    const delay = Math.floor(Math.random() * 50000) + 10000; 
-    
+    // Random delay between 5 and 40 seconds
+    const delay = Math.floor(Math.random() * (40000 - 5000 + 1)) + 5000;
+        console.log(`Reply will be sent after a delay of ${Math.round(delay / 1000)} seconds.`);
     setTimeout(() => {
+        if (responded) return;
         // Random feasibility result (60% true, 40% false)
-        const feasible = Math.random() > 0.2;
+        const feasible = Math.random() < 0.6;
         
         // Enhanced reason pools with more clinical trial-specific responses
         const positiveReasons = [
@@ -59,9 +70,10 @@ module.exports.checkFeasibility = function checkFeasibility(req, res) {
         
         const endTime = new Date();
         const totalTime = (endTime - startTime)/1000;
+        responded = true;
+        clearTimeout(timeout);
         console.log(`[${endTime.toISOString()}] Completed in ${totalTime}s for "${req.body.title}":`, 
             `${feasible ? 'FEASIBLE' : 'NOT FEASIBLE'} - ${reasons.join('; ')}`);
-        
         res.type('application/json').send(response);
     }, delay);
 };
@@ -75,3 +87,5 @@ function shuffleArray(array) {
     }
     return arr;
 }
+
+
