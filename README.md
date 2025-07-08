@@ -34,7 +34,7 @@ Afterward, the **initiator handles the technical setup** required to support the
 
 ### Image
 
-![BPMN Choreography diagram](images/png/bpmn/choreography_model.png)
+![BPMN Choreography diagram](images/svg/bpmn/choreography_model.svg)
 
 [pdf version](images/pdf/bpmn/choreography_model.pdf)
 
@@ -42,7 +42,7 @@ Afterward, the **initiator handles the technical setup** required to support the
 
 Collaboration diagram of the initiator
 
-![BPMN Collaborator diagram](images/png/bpmn/clinicaltrial_collaboration.png)
+![BPMN Collaborator diagram](images/svg/bpmn/clinicaltrial_collaboration.svg)
 
 [pdf version](images/pdf/bpmn/clinicaltrial_collaboration.pdf)
 
@@ -50,7 +50,7 @@ Collaboration diagram of the initiator
 
 Petri Net of the collaboration diagram above
 
-![Petri Net of the Collaborator diagram](images/png/petri/initiator_petri.png)
+![Petri Net of the Collaborator diagram](images/svg/petri/initiator_petri.svg)
 
 [pdf version](images/pdf/petri/initiator_petri.pdf)
 
@@ -236,6 +236,6 @@ Verifies technical configuration readiness.
 ## Executable process
 Executable BPMN model of the initiator process:
 
-![Camunda Executable](images/png/executable/initiator_executable.png)
+![Camunda Executable](images/svg/executable/initiator_executable.svg)
 
 [pdf version](images/pdf/executable/initiator_executable.pdf)
