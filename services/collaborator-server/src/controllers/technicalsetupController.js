@@ -1,6 +1,10 @@
 const service = require('../services/technicalsetupService.js');
 
-module.exports.checkTechnicalSetup = function checkTechnicalSetup(req, res) {
-    service.checkTechnicalSetup(req, res);
+module.exports.submitTechnicalSetup = function submitTechnicalSetup(req, res) {
+    service.submitTechnicalSetup(req, res);
+}
+
+module.exports.checkTechnicalSetupStatus = function checkTechnicalSetupStatus(req, res) {
+    service.checkTechnicalSetupStatus(req, res);
 }
 

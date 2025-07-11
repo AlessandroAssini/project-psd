@@ -1,5 +1,5 @@
-module.exports.submitProtocolForReview = function (req, res) {
-    // Timer di 30 secondi per forzare l'uscita se non si risponde
+module.exports.submitProtocolForReview = function submitProtocolForReview(req, res) {
+    // 30-second timer to force exit if no response is sent
     let responded = false;
     const timeout = setTimeout(() => {
         if (!responded) {
@@ -8,7 +8,7 @@ module.exports.submitProtocolForReview = function (req, res) {
         }
     }, 30000);
 
-    // Validazione immediata dell'input
+    // Immediate validation of input
     const protocol = req.body;
     if (!protocol || typeof protocol !== 'object' || !protocol.protocolId || !protocol.title || !protocol.content) {
         if (!responded) {
@@ -22,14 +22,14 @@ module.exports.submitProtocolForReview = function (req, res) {
         return;
     }
 
-    // Delay casuale tra 10 e 60 secondi
+    // Random delay between 10 and 60 seconds
     const randomDelay = Math.floor(Math.random() * (50000 - 10000 + 1)) + 10000;
     console.log(`Reply will be sent after a delay of ${Math.round(randomDelay / 1000)} seconds.`);
 
     setTimeout(() => {
         if (responded) return;
         
-        // Simulazione esito revisione
+        // Simulate review outcome
         const approved = Math.random() < 0.6;
         let responsePayload;
 
@@ -53,7 +53,7 @@ module.exports.submitProtocolForReview = function (req, res) {
             };
         }
 
-        // Invia la risposta correttamente formattata
+        // Send properly formatted response
         responded = true;
         clearTimeout(timeout);
         console.log('submitProtocolForReview: Sending 200 response');

@@ -1,51 +1,96 @@
-module.exports.checkTechnicalSetup = function(req, res) {
+// In-memory store for submitted setups
+const setups = new Map();
 
-    const { endpoint, checklist } = req.body;
-    // Log only relevant fields to avoid circular structure errors
-    // console.log('checkTechnicalSetup called with:', {
-    //   endpoint: endpoint,
-    //   checklist: checklist 
-    // });
-    
-    if (!endpoint || !checklist) {
-        throw new Error("Missing required parameters: 'endpoint' and 'checklist'");
-    }
+module.exports.submitTechnicalSetup = function submitTechnicalSetup(req, res) {
+    const { endpoint, requirements } = req.body;
+    const setupId = `setup-${Date.now()}`;
+    // store endpoint and requirements array
+    setups.set(setupId, { endpoint, requirements });
+    res.set('Content-Type', 'application/json; charset=utf-8');
+    res.status(200).send({
+        setupId,
+        status: 'SUBMITTED',
+        submittedAt: new Date().toISOString()
+    });
+};
 
-    const result = {};
-    let allReady = true;
-    for (const item of checklist) {
-        const status = Math.random() < 0.8;
-        result[item.trim()] = status;
-        if (!status) allReady = false;
-    }
+module.exports.checkTechnicalSetupStatus = async function checkTechnicalSetupStatus(req, res) {
+     res.set('Content-Type', 'application/json; charset=utf-8');
 
-    // console.log('Technical setup check result:', { ready: allReady, checklist: result });
+     const { setupId } = req.query;
+     // Validate setupId
+     
+     if (!setupId || !setups.has(setupId)) {
+         return res.status(400).send({ error: 'Invalid or missing setupId parameter' });
+     }
+     const setupData = setups.get(setupId);
+     const requirements = setupData.requirements || [];
+     
+     // Ensure requirements is an array
+     if (!Array.isArray(requirements)) {
+         return res.status(400).send({ error: 'Invalid requirements data' });
+     }
 
-    let responded = false;
-    // Timer 1: 30s timeout
-    const timeoutId = setTimeout(() => {
-        if (!responded) {
-            responded = true;
-            console.log('submitProtocolForReview: 30 seconds passed. Sending timeout response.');
-        }
-    }, 30000);
+     // extract only the names from requirements
+     const requirementNames = requirements.map(r => r.name);
 
-    // Timer 2: random delay (5-40s)
-    const randomDelay = Math.floor(Math.random() * (40000 - 5000 + 1)) + 5000;
-    console.log(`Reply will be sent after a delay of ${Math.round(randomDelay / 1000)} seconds.`);
-    setTimeout(() => {
-        if (!responded) {
-            responded = true;
-            clearTimeout(timeoutId);
-            res.set('Content-Type', 'application/json; charset=utf-8');
-            console.log('Sending response:', { 
-                ready: allReady,
-                checklist: result
-            });
-            res.send({ 
-                ready: allReady,
-                checklist: result
-            });
-        }
-    }, randomDelay);
+     const result = {};
+     let allReady = true;
+     
+     // Get previous checklist status if it exists
+     const previousStatus = setupData.checklistStatus || {};
+     
+     for (const itemName of requirementNames) {
+         const itemKey = itemName;
+         // If the item was previously true, keep it true
+         // If it was false or doesn't exist, randomly assign true/false
+         if (previousStatus[itemKey] === true) {
+             result[itemKey] = true;
+         } else {
+             const status = Math.random() < 0.8;
+             result[itemKey] = status;
+         }
+         
+         if (!result[itemKey]) allReady = false;
+     }
+
+     // console.log('Technical setup check result:', { ready: allReady, checklist: result });
+
+     let responded = false;
+     // Timer 1: 30s timeout
+     const timeoutId = setTimeout(() => {
+         if (!responded) {
+             responded = true;
+             console.log('submitProtocolForReview: 30 seconds passed. Sending timeout response.');
+         }
+     }, 30000);
+
+     // Timer 2: random delay (5-40s)
+     const randomDelay = Math.floor(Math.random() * (40000 - 5000 + 1)) + 5000;
+     console.log(`Reply will be sent after a delay of ${Math.round(randomDelay / 1000)} seconds.`);
+     setTimeout(() => {
+         if (!responded) {
+             responded = true;
+             clearTimeout(timeoutId);
+             
+             // Update the setups with the new checklist status
+             const currentSetup = setups.get(setupId);
+             setups.set(setupId, {
+                 ...currentSetup,
+                 ready: allReady,
+                 checklistStatus: result,
+                 lastChecked: new Date().toISOString()
+             });
+             
+             res.set('Content-Type', 'application/json; charset=utf-8');
+             console.log('Sending response:', { 
+                 ready: allReady,
+                 checklist: result
+             });
+             res.send({ 
+                 ready: allReady,
+                 checklist: result
+             });
+         }
+     }, randomDelay);
 }

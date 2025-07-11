@@ -11,87 +11,12 @@
       "description": "Local development server"
     },
     {
-      "url": "https://clinical.example.com/v1",
+      "url": "https://clinicaltrial.psd.polimi.it/v1",
       "description": "Production server"
     }
   ],
   "paths": {
-    "/technical-setup": {
-      "post": {
-        "summary": "Verify technical setup configuration",
-        "operationId": "checkTechnicalSetup",
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "type": "object",
-                "properties": {
-                  "endpoint": {
-                    "type": "string",
-                    "example": "https://research-initiator.example.com/api"
-                  },
-                  "checklist": {
-                    "type": "array",
-                    "items": {
-                      "type": "string"
-                    },
-                    "example": [
-                      "vpn",
-                      "dbAccess",
-                      "apiCredentials"
-                    ]
-                  }
-                },
-                "required": [
-                  "endpoint",
-                  "checklist"
-                ]
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "Technical setup verification result",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/TechnicalSetupResponse"
-                },
-                "example": {
-                  "ready": true,
-                  "checklist": {
-                    "vpn": true,
-                    "dbAccess": true,
-                    "apiCredentials": true
-                  }
-                }
-              }
-            }
-          },
-          "400": {
-            "description": "Invalid input",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object",
-                  "properties": {
-                    "error": {
-                      "type": "string"
-                    }
-                  }
-                },
-                "example": {
-                  "error": "Missing required parameters: endpoint and checklist"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/collaborator": {
+    "/feasibility": {
       "post": {
         "summary": "Check feasibility of a research idea",
         "operationId": "checkFeasibility",
@@ -429,6 +354,251 @@
                 },
                 "example": {
                   "error": "DSA already signed"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/technical-setup": {
+      "post": {
+        "summary": "Submit technical setup configuration",
+        "description": "Submits the technical setup configuration for processing",
+        "operationId": "submitTechnicalSetup",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "endpoint": {
+                    "type": "string",
+                    "example": "https://research-initiator.example.com/api"
+                  },
+                  "requirements": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "name": {
+                          "type": "string",
+                          "description": "Name of the requirement"
+                        },
+                        "detail": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "description": "Additional technical details"
+                        }
+                      },
+                      "required": [
+                        "name",
+                        "detail"
+                      ]
+                    },
+                    "example": [
+                      {
+                        "name": "Secure Network Access",
+                        "detail": [
+                          "Pipeline: Site Network → [VPN Client] → [IPsec Tunnel] → Trial Systems",
+                          "Config: Tunnel: site-to-site",
+                          "Encryption: AES-256",
+                          "Subnet: 10.8.0.0/24"
+                        ]
+                      },
+                      {
+                        "name": "Clinical Data Repository",
+                        "detail": [
+                          "Pipeline: EHR Data → [FHIR Converter] → [Research DB] → API",
+                          "Config: Server: Azure FHIR",
+                          "Profile: ResearchSubject",
+                          "Auth: SMART-on-FHIR"
+                        ]
+                      },
+                      {
+                        "name": "Data De-identification",
+                        "detail": [
+                          "Pipeline: Raw Data → [PHI Scanner] → [Tokenizer] → Safe Dataset",
+                          "Config: Engine: HIPAA Safe Harbor",
+                          "Rules: dates→year-only",
+                          "IDs→pseudonyms"
+                        ]
+                      },
+                      {
+                        "name": "Regulatory API Gateway",
+                        "detail": [
+                          "Pipeline: Client → [OAuth Check] → [Audit Logger] → FHIR Server",
+                          "Config: Auth: OAuth2 MTLS",
+                          "Audit: 21 CFR Part 11",
+                          "Rate: 500 req/sec"
+                        ]
+                      },
+                      {
+                        "name": "EDC Integration",
+                        "detail": [
+                          "Pipeline: Site Data → [ODM Converter] → [REST Adapter] → Central DB",
+                          "Config: System: Medidata Rave",
+                          "Map: CDISC ODM→FHIR",
+                          "Freq: nightly"
+                        ]
+                      },
+                      {
+                        "name": "Participant Identity",
+                        "detail": [
+                          "Pipeline: Patient ID → [Pseudonymizer] → [MPI Store] → Research ID",
+                          "Config: Method: SHA-256",
+                          "Salt: trial-specific",
+                          "Re-ID: dual-custodian"
+                        ]
+                      },
+                      {
+                        "name": "Safety Monitoring",
+                        "detail": [
+                          "Pipeline: AE Reports → [MedDRA Coder] → [Alert Engine] → Safety Team",
+                          "Config: Codes: MedDRA v25",
+                          "Threshold: ≥Grade 3",
+                          "Alerts: SMS+email"
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "endpoint",
+                  "requirements"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Technical setup submitted successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "setupId": {
+                      "type": "string",
+                      "description": "Unique identifier for the technical setup"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "SUBMITTED"
+                      ],
+                      "description": "Setup submission status"
+                    },
+                    "submittedAt": {
+                      "type": "string",
+                      "format": "date-time",
+                      "description": "Timestamp of submission"
+                    }
+                  },
+                  "required": [
+                    "setupId",
+                    "status"
+                  ]
+                },
+                "example": {
+                  "setupId": "setup-2025-001",
+                  "status": "SUBMITTED",
+                  "submittedAt": "2025-07-11T10:30:45Z"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "example": {
+                  "error": "Missing required parameters: endpoint and requirements"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "summary": "Check technical setup readiness",
+        "description": "Retrieves the current status of the technical setup configuration",
+        "operationId": "checkTechnicalSetupStatus",
+        "parameters": [
+          {
+            "name": "setupId",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Unique identifier for the technical setup",
+            "example": "setup-2025-001"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Technical setup verification result",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TechnicalSetupResponse"
+                },
+                "example": {
+                  "ready": true,
+                  "checklist": {
+                    "vpn": true,
+                    "dbAccess": true,
+                    "apiCredentials": true
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid setup ID",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "example": {
+                  "error": "Invalid or missing setupId parameter"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Setup not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "example": {
+                  "error": "Technical setup not found"
                 }
               }
             }

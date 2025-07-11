@@ -1,6 +1,4 @@
 module.exports.processDSA = function processDSA(req, res) {
-
-
     let responded = false;
     // Timer to force exit after 30 seconds
     const timeout = setTimeout(() => {
@@ -10,7 +8,6 @@ module.exports.processDSA = function processDSA(req, res) {
             // Do not send a response if already sent or if time exceeded
         }
     }, 30000);
-
 
     // Random delay between 5 and 40 seconds
     const delay = Math.floor(Math.random() * (40000 - 5000 + 1)) + 5000;
@@ -31,7 +28,7 @@ module.exports.processDSA = function processDSA(req, res) {
             responded = true;
             clearTimeout(timeout);
             console.log('processDSA: Sending 409 response');
-            return res.status(409).send({ error: "Signature conflict (already signed)" });
+            return res.status(409).send({ error: "Signature conflict (already signed)"});
         }
 
         // Prepare signed DSA document
@@ -51,6 +48,4 @@ module.exports.processDSA = function processDSA(req, res) {
         });
     }, delay);
 }
-
-
 

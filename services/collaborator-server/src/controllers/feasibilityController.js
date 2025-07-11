@@ -1,4 +1,4 @@
-const service = require('../services/collaboratorService.js');
+const service = require('../services/feasibilityService.js');
 
 module.exports.checkFeasibility = function checkFeasibility(req, res) {
     service.checkFeasibility(req, res);
