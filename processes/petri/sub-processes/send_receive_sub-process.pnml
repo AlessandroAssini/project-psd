@@ -102,7 +102,7 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t2">
       <name>
-        <text>t E1</text>
+        <text>E1</text>
         <graphics>
           <offset x="400" y="250"/>
         </graphics>
@@ -119,7 +119,7 @@ Manual editing may break compatibility.-->
     </transition>
     <transition id="t3">
       <name>
-        <text>t E2</text>
+        <text>E2</text>
         <graphics>
           <offset x="540" y="250"/>
         </graphics>
@@ -249,7 +249,7 @@ Manual editing may break compatibility.-->
     <toolspecific tool="WoPeD" version="3.9.2">
       <bounds>
         <position x="11" y="33"/>
-        <dimension x="1425" y="511"/>
+        <dimension x="1425" y="513"/>
       </bounds>
       <scale>100</scale>
       <treeWidthRight>1105</treeWidthRight>

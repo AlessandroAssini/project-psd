@@ -54,7 +54,9 @@ Petri Net of the collaboration diagram above
 
 [pdf version](images/pdf/petri/initiator_petri.pdf)
 
-[Petri Nets of the subprocesses](processes/petri/sub-processes)
+[Petri Nets of the subprocesses folder](processes/petri/sub-processes)
+
+[Petri Nets of the subprocesses images folder](images/svg/petri/sub-processes)
 
 ## Third party services
 
@@ -63,175 +65,229 @@ Petri Net of the collaboration diagram above
 
 ### 1. TrialConnect API
 
-**Description**: API for discovering research lab collaborators for clinical trials  
+This service provides an API for discovering research lab collaborators for clinical trials.
 
-**Version**: 1.0.0  
+**Version**: 1.0.0
+
+#### Servers
+
+- Production: https://trialconnect.psd.polimi.it/v1
 
 #### Endpoints
 
-##### GET `/collaborators`
-Finds research lab collaborators matching criteria.
+---
 
-**Parameters**:
-| Name | Type | Location | Required | Description | Example |
-|------|------|----------|----------|-------------|---------|
-| `disease_area` | string | query | No | Disease specialization filter | `oncology` |
+**GET `/collaborators`**
+_Find research lab collaborators matching criteria._
+
+**Query Parameters**:
+
+| Name           | Type   | Required | Description                   | Example    |
+|----------------|--------|----------|-------------------------------|------------|
+| `disease_area` | string | No       | Disease specialization filter | oncology   |
 
 **Response**:
-**200 OK**: Returns array of collaborators
-  ```json
-    {
-      "lab_id": "lab-7890",
-      "lab_name": "Genomics Research Center",
-      "institution": "Stanford University",
-      "disease_specialties": ["oncology", "immunology"],
-      "location": "Palo Alto, CA",
-      "contact_email": "research@genomics.stanford.edu",
-      "certifications": ["CLIA", "CAP"],
-      "endpoint": "https://trialconnect.psd.polimi.it/v1/collaborators/lab-7890"
-    }
-  ```
+
+```json
+[
+  {
+    "lab_id": "lab-7890",
+    "lab_name": "Genomics Research Center",
+    "institution": "Stanford University",
+    "disease_specialties": ["oncology", "immunology"],
+    "location": "Palo Alto, CA",
+    "contact_email": "research@genomics.stanford.edu",
+    "certifications": ["CLIA", "CAP"],
+    "endpoint": "https://trialconnect.psd.polimi.it/v1/collaborators/lab-7890"
+  }
+]
+```
 
 ### 2. Clinical Research API
 
-This service defines the RESTful API exposed by a research Collaborators. It enables interactions with the Initiator (Research Lab) during the setup and negotiation phases of a clinical trial.
-
-**Description**: Comprehensive API for clinical research workflows
+This service exposes a RESTful API for clinical research workflows, enabling interactions between Initiator and Collaborators during feasibility, protocol review, data sharing, and technical setup phases.
 
 **Version**: 1.2.0
 
+#### Servers
+
+- Production: https://clinicaltrial.psd.polimi.it/v1
+
 #### Endpoints
 
-##### POST `/collaborator`
-Checks feasibility of a research idea.
+---
+
+**POST `/feasibility`**
+_Check feasibility of a research idea._
 
 **Request Body**:
-  ```json
-    {
-      "title": "Effects of caffeine on cognitive function",
-      "keywords": ["caffeine", "cognitive decline", "geriatrics"]
-    }
-  ```
+```json
+{
+  "title": "Effects of caffeine on cognitive function in elderly patients",
+  "keywords": ["caffeine", "cognitive decline", "geriatrics"]
+}
+```
 
 **Response**:
-  ```json
-    {
-      "feasible": true,
-      "reasons": [
-        "Adequate sample size available",
-        "Required equipment accessible"
-      ]
-    }
-  ```
+```json
+{
+  "feasible": true,
+  "reasons": [
+    "Adequate sample size available",
+    "Required equipment accessible"
+  ]
+}
+```
 
-##### POST `/protocol-review`
-Submits protocol draft for review.
+---
+
+**POST `/protocol-review`**
+_Submit a protocol draft for review._
 
 **Request Body**:
-  ```json
-    {
-      "protocolId": "prot-2025-001",
-      "title": "Double-blind trial on Drug X",
-      "content": "Trial aims to evaluate Drug X efficacy..."
-    }
-  ```
+```json
+{
+  "protocolId": "prot-2025-001",
+  "title": "Double-blind trial on Drug X",
+  "content": "This trial aims to evaluate the efficacy of Drug X in reducing blood pressure..."
+}
+```
 
 **Response**:
-  ```json
-    {
-      "approved": false,
-      "modificationRequests": [
-        "Increase sample size to 200 participants",
-        "Add control group"
-      ]
-    }
-  ```
+```json
+{
+  "approved": false,
+  "modificationRequests": [
+    "Increase sample size to 200 participants",
+    "Add control group for placebo effect"
+  ]
+}
+```
 
-##### POST `/finalprotocol`
-Submits final approved protocol.
+---
+
+**POST `/finalprotocol`**
+_Submit the final approved protocol._
 
 **Request Body**:
-  ```json
-    {
-      "protocolId": "prot-2025-001",
-      "title": "Final Protocol: Drug X Trial",
-      "content": "Final approved content..."
-    }
-  ```
+```json
+{
+  "protocolId": "prot-2025-001",
+  "title": "Final Protocol: Double-blind trial on Drug X",
+  "content": "Final approved protocol content including all revisions..."
+}
+```
 
 **Response**:
-  ```json
-    {
-      "protocolId": "prot-2025-001",
-      "status": "ACCEPTED",
-      "submittedAt": "2025-03-15T10:30:45Z"
-    }
-  ```
+```json
+{
+  "protocolId": "prot-2025-001",
+  "status": "ACCEPTED",
+  "submittedAt": "2025-03-15T10:30:45Z"
+}
+```
 
-##### POST `/dataagreement`
-Processes Data Sharing Agreement (DSA).
+---
+
+**POST `/dataagreement`**
+_Process Data Sharing Agreement (DSA)._ 
 
 **Request Body**:
-  ```json
-    {
-      "id": "DSA-2023-06-25-ABC123",
-      "dsaDocument": {
-        "agreement_id": "DSA-2023-06-25-ABC123",
-        "study_title": "COVID-19 Vaccine Study",
-        "initiator_org": "Research Institute",
-        "collaborators": ["collab-001", "collab-002"],
-        "data_types": ["deidentified_patient_data"],
-        "validity_period": {"start": "2023-06-25", "end": "2026-06-25"},
-        "security_profile": "Level2_EncryptedAtRest",
-        "signature_status": "PENDING",
-        "generated_at": "2023-06-25T14:30:00.000Z",
-        "clauses": ["Data usage restricted to approved research"]
-      }
-    }
-  ```
+```json
+{
+  "id": "DSA-2023-06-25-ABC123",
+  "dsaDocument": {
+    "agreement_id": "DSA-2023-06-25-ABC123",
+    "study_title": "COVID-19 Vaccine Efficacy Study",
+    "initiator_org": "Research Institute of Health",
+    "collaborators": ["collab-001", "collab-002"],
+    "data_types": ["deidentified_patient_data", "clinical_outcomes"],
+    "validity_period": {"start": "2023-06-25", "end": "2026-06-25"},
+    "security_profile": "Level2_EncryptedAtRest",
+    "signature_status": "PENDING",
+    "generated_at": "2023-06-25T14:30:00.000Z",
+    "clauses": [
+      "Data shall be used exclusively for the approved research protocol",
+      "All data transfers must use AES-256 encryption",
+      "Data retention period: 3 years post-study completion"
+    ]
+  }
+}
+```
 
 **Response**:
-  ```json
-    {
-      "id": "DSA-2023-06-25-ABC123",
-      "dsaDocument": {
-        "agreement_id": "DSA-2023-06-25-ABC123",
-        "study_title": "COVID-19 Vaccine Study",
-        "initiator_org": "Research Institute",
-        "collaborators": ["collab-001", "collab-002"],
-        "data_types": ["deidentified_patient_data"],
-        "validity_period": {"start": "2023-06-25", "end": "2026-06-25"},
-        "security_profile": "Level2_EncryptedAtRest",
-        "signature_status": "SIGNED",
-        "signed_at": "2023-06-25T14:32:15.000Z",
-        "generated_at": "2023-06-25T14:30:00.000Z",
-        "clauses": ["Data usage restricted to approved research"]
-      }
-    }
-  ```
+```json
+{
+  "id": "DSA-2023-06-25-ABC123",
+  "dsaDocument": {
+    "agreement_id": "DSA-2023-06-25-ABC123",
+    "study_title": "COVID-19 Vaccine Efficacy Study",
+    "initiator_org": "Research Institute of Health",
+    "collaborators": ["collab-001", "collab-002"],
+    "data_types": ["deidentified_patient_data", "clinical_outcomes"],
+    "validity_period": {"start": "2023-06-25", "end": "2026-06-25"},
+    "security_profile": "Level2_EncryptedAtRest",
+    "signature_status": "SIGNED",
+    "generated_at": "2023-06-25T14:30:00.000Z",
+    "signed_at": "2023-06-25T14:32:15.000Z",
+    "clauses": [
+      "Data shall be used exclusively for the approved research protocol",
+      "All data transfers must use AES-256 encryption",
+      "Data retention period: 3 years post-study completion"
+    ]
+  }
+}
+```
 
-##### POST `/technical-setup`
-Verifies technical configuration readiness.
+---
+
+**POST `/technical-setup`**
+_Submit technical setup configuration._
 
 **Request Body**:
-  ```json
-    {
-      "endpoint": "https://research-initiator.example.com/api",
-      "checklist": ["vpn", "dbAccess", "apiCredentials"]
-    }
-  ```
+```json
+{
+  "endpoint": "https://research-initiator.example.com/api",
+  "requirements": [
+    {"name": "Secure Network Access", "detail": ["Pipeline: Site Network → [VPN Client] → [IPsec Tunnel] → Trial Systems", "Config: Tunnel: site-to-site", "Encryption: AES-256", "Subnet: 10.8.0.0/24"]},
+    {"name": "Clinical Data Repository", "detail": ["Pipeline: EHR Data → [FHIR Converter] → [Research DB] → API", "Config: Server: Azure FHIR", "Profile: ResearchSubject", "Auth: SMART-on-FHIR"]}
+    // ... more requirements ...
+  ]
+}
+```
 
 **Response**:
-  ```json
-    {
-      "ready": true,
-      "checklist": {
-        "vpn": true,
-        "dbAccess": true,
-        "apiCredentials": true
-      }
-    }
-  ```
+```json
+{
+  "setupId": "setup-2025-001",
+  "status": "SUBMITTED",
+  "submittedAt": "2025-07-11T10:30:45Z"
+}
+```
+
+---
+
+**GET `/technical-setup`**
+_Check technical setup readiness._
+
+**Query Parameters**:
+
+| Name      | Type   | Required | Description                          | Example         |
+|-----------|--------|----------|--------------------------------------|-----------------|
+| `setupId` | string | Yes      | Unique identifier for technical setup| setup-2025-001  |
+
+**Response**:
+
+```json
+{
+  "ready": true,
+  "checklist": {
+    "vpn": true,
+    "dbAccess": true,
+    "apiCredentials": true
+  }
+}
+```
 
 ## Executable process
 Executable BPMN model of the initiator process:

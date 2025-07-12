@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC" xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI" xmlns:signavio="http://www.signavio.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" exporter="Signavio Process Editor, http://www.signavio.com" exporterVersion="19.2.2" expressionLanguage="http://www.w3.org/TR/XPath" id="sid-1b863ee3-6a68-45f9-9d15-ca52230a3c4e" targetNamespace="http://www.signavio.com" typeLanguage="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL http://www.omg.org/spec/BPMN/2.0/20100501/BPMN20.xsd">
-   <collaboration id="sid-9f60ce27-2cc2-4493-9ef8-8c448e8d0745">
+<?xml version="1.0" encoding="UTF-8"?><definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:i18n="http://www.omg.org/spec/BPMN/non-normative/extensions/i18n/1.0" xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC" xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI" xmlns:signavio="http://www.signavio.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" exporter="Signavio Process Editor, http://www.signavio.com" exporterVersion="19.2.2" expressionLanguage="http://www.w3.org/TR/XPath" id="sid-b0444cc5-5928-4360-9df3-9d0c88219e3f" targetNamespace="http://www.signavio.com" typeLanguage="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL http://www.omg.org/spec/BPMN/2.0/20100501/BPMN20.xsd">
+   <collaboration id="sid-5fb2d2ea-29ff-439e-8dbc-63f6568da532">
       <extensionElements>
-         <signavio:signavioDiagramMetaData metaKey="revisionid" metaValue="ce515b3a440247b3bc012d46fd50ddfa"/>
+         <signavio:signavioDiagramMetaData metaKey="revisionid" metaValue="a4d1cab735fe4602ad69d5c4c5b22af8"/>
       </extensionElements>
       <textAnnotation id="sid-0E6FE88B-C419-42BE-A233-165B689E7B69" signavio:alignment="left" textFormat="text/plain">
          <extensionElements>
@@ -22,8 +22,8 @@
          </extensionElements>
       </association>
    </collaboration>
-   <message id="sid-5c1ddf60-4b76-4918-8ed4-c278b9f677f2" name="final draft"/>
-   <choreography id="sid-3af9ac3f-a39f-4076-a553-7394fb3811b3" isClosed="false">
+   <message id="sid-0cedade7-3e83-40b3-bac3-fbb4d7a1e424" name="final draft"/>
+   <choreography id="sid-f7f09d38-bcad-46c6-ae84-31fbc8bdba41" isClosed="false">
       <participant id="sid-93B2733F-A1B3-44CB-B9D9-B06297157D16" name="initiator">
          <extensionElements>
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
@@ -34,7 +34,7 @@
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
             <signavio:signavioLabel bold="" fill="" fontFamily="" fontSize="14.0" italic="" ref="text_name"/>
          </extensionElements>
-         <participantMultiplicity id="sid-4633c3eb-1651-4620-913a-9e5c6ce58859" maximum="2" minimum="2"/>
+         <participantMultiplicity id="sid-77e7f8c5-2048-4434-9810-db9bae52089b" maximum="2" minimum="2"/>
       </participant>
       <participant id="sid-B86F62C8-1902-4D12-8522-3199749C2695" name="initiator">
          <extensionElements>
@@ -60,7 +60,7 @@
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
             <signavio:signavioLabel bold="" fill="" fontFamily="" fontSize="14.0" italic="" ref="text_name"/>
          </extensionElements>
-         <participantMultiplicity id="sid-e6ec072a-013e-47f0-aa46-d23650863bcd" maximum="2" minimum="2"/>
+         <participantMultiplicity id="sid-8c2a7794-dff9-4f8f-8843-2842c4fcdfb1" maximum="2" minimum="2"/>
       </participant>
       <participant id="sid-2132E99D-D1D0-4271-A4C5-C6A9341A85A3" name="initiator">
          <extensionElements>
@@ -88,7 +88,7 @@
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
             <signavio:signavioLabel bold="" fill="" fontFamily="" fontSize="14.0" italic="" ref="text_name"/>
          </extensionElements>
-         <participantMultiplicity id="sid-d301909b-3677-466f-9507-a2681da076ee" maximum="2" minimum="2"/>
+         <participantMultiplicity id="sid-b7ae27f9-6038-4b65-8971-941d25107e4c" maximum="2" minimum="2"/>
       </participant>
       <participant id="sid-3B2256FE-1A1D-4E51-851A-CE5D12581FC8" name="initiator">
          <extensionElements>
@@ -101,7 +101,7 @@
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
             <signavio:signavioLabel bold="" fill="" fontFamily="" fontSize="14.0" italic="" ref="text_name"/>
          </extensionElements>
-         <participantMultiplicity id="sid-44c71eb9-0bc4-4851-a475-abea1ffc3195" maximum="2" minimum="2"/>
+         <participantMultiplicity id="sid-e9bf6f73-60be-49b1-b16b-f6330e007ca7" maximum="2" minimum="2"/>
       </participant>
       <participant id="sid-DD646539-BCB2-4A90-A7F0-1087C5C2EEAE" name="initiator">
          <extensionElements>
@@ -128,13 +128,13 @@
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
             <signavio:signavioLabel bold="" fill="" fontFamily="" fontSize="14.0" italic="" ref="text_name"/>
          </extensionElements>
-         <participantMultiplicity id="sid-b5e65fb5-4438-4cb0-a233-dbe36cca0889" maximum="2" minimum="2"/>
+         <participantMultiplicity id="sid-65ad5e14-7f90-4411-b579-846e27511e0c" maximum="2" minimum="2"/>
       </participant>
       <participant id="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1" name="initiator">
          <extensionElements>
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
             <signavio:signavioLabel bold="" fill="" fontFamily="" fontSize="14.0" italic="" ref="text_name"/>
-            <signavio:signavioMessageName name="technical setup info"/>
+            <signavio:signavioMessageName name="request status update&#10;on the configuration "/>
          </extensionElements>
       </participant>
       <participant id="sid-542E68DF-7B13-44DF-9B7F-70C6129129A3" name="collaborator">
@@ -144,13 +144,25 @@
             <signavio:signavioLabel bold="" fill="" fontFamily="" fontSize="14.0" italic="" ref="text_name"/>
          </extensionElements>
       </participant>
-      <messageFlow id="sid-b36c3756-6631-4c5c-8fa0-78a91b50580f" sourceRef="sid-B86F62C8-1902-4D12-8522-3199749C2695" targetRef="sid-A8BEF4E4-4D31-4E95-83EF-91BFA4AF2015"/>
-      <messageFlow id="sid-ec1ad4c2-0559-4392-ad9d-d81d7c061804" sourceRef="sid-2132E99D-D1D0-4271-A4C5-C6A9341A85A3" targetRef="sid-F68187BD-B0E9-47A0-A6C9-721C39321E70"/>
-      <messageFlow id="sid-9406eeac-8e4c-4e8f-bb5e-917c71091a6c" messageRef="sid-5c1ddf60-4b76-4918-8ed4-c278b9f677f2" sourceRef="sid-908F2E99-9D9C-4DD1-938D-0C4A161D0493" targetRef="sid-863F9182-CBF9-4812-97B5-70D91F1356CE"/>
-      <messageFlow id="sid-f4d114f7-9877-435b-a031-0ad5a4fb6f13" sourceRef="sid-DD646539-BCB2-4A90-A7F0-1087C5C2EEAE" targetRef="sid-9F3B6986-2E21-4DE0-B7B1-220B7D01143D"/>
-      <messageFlow id="sid-676a46a7-031b-43b3-9200-a9139d1112a1" messageRef="sid-0b63fc9e-1295-4b70-8246-16b2b598de38" sourceRef="sid-9F3B6986-2E21-4DE0-B7B1-220B7D01143D" targetRef="sid-DD646539-BCB2-4A90-A7F0-1087C5C2EEAE"/>
-      <messageFlow id="sid-eb37e5ef-410b-42b3-aaaa-a83f56089d79" sourceRef="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1" targetRef="sid-542E68DF-7B13-44DF-9B7F-70C6129129A3"/>
-      <messageFlow id="sid-b000699d-d98b-4986-b7d7-c7b494f77241" messageRef="sid-6bdc79c6-86e3-4736-8e7d-508e33481498" sourceRef="sid-542E68DF-7B13-44DF-9B7F-70C6129129A3" targetRef="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1"/>
+      <participant id="sid-88A6904B-7FAB-4ECE-BBCD-4E6321106F9C" name="initiator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            <signavio:signavioMessageName name="technical setup info"/>
+         </extensionElements>
+      </participant>
+      <participant id="sid-44F1447F-1321-4A4A-97A1-F2AEBBD55349" name="collaborator">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </participant>
+      <messageFlow id="sid-7fd88955-6c09-4661-8be8-bb6ea38da914" sourceRef="sid-B86F62C8-1902-4D12-8522-3199749C2695" targetRef="sid-A8BEF4E4-4D31-4E95-83EF-91BFA4AF2015"/>
+      <messageFlow id="sid-6b3f133b-251f-4c96-9692-c987f79a30b6" sourceRef="sid-2132E99D-D1D0-4271-A4C5-C6A9341A85A3" targetRef="sid-F68187BD-B0E9-47A0-A6C9-721C39321E70"/>
+      <messageFlow id="sid-e6d04ba0-d622-4d64-9ba7-481bfbfa30a3" messageRef="sid-0cedade7-3e83-40b3-bac3-fbb4d7a1e424" sourceRef="sid-908F2E99-9D9C-4DD1-938D-0C4A161D0493" targetRef="sid-863F9182-CBF9-4812-97B5-70D91F1356CE"/>
+      <messageFlow id="sid-f09a9370-2e9b-4a84-87ee-195f7e44465b" sourceRef="sid-DD646539-BCB2-4A90-A7F0-1087C5C2EEAE" targetRef="sid-9F3B6986-2E21-4DE0-B7B1-220B7D01143D"/>
+      <messageFlow id="sid-77394006-7027-461c-8893-6cb5ebd2f475" messageRef="sid-122131a6-837a-4a85-8e86-6f3bc5f91672" sourceRef="sid-9F3B6986-2E21-4DE0-B7B1-220B7D01143D" targetRef="sid-DD646539-BCB2-4A90-A7F0-1087C5C2EEAE"/>
+      <messageFlow id="sid-4568b0e4-d1f5-4951-9a8b-d182645deda3" sourceRef="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1" targetRef="sid-542E68DF-7B13-44DF-9B7F-70C6129129A3"/>
+      <messageFlow id="sid-f8881b63-5f61-45da-a9d6-f32190902be6" messageRef="sid-25ba8a9f-f05e-4a1b-a6eb-7cda40c77d88" sourceRef="sid-542E68DF-7B13-44DF-9B7F-70C6129129A3" targetRef="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1"/>
+      <messageFlow id="sid-09a1fef1-1875-4974-be8e-10c4f90c9eda" sourceRef="sid-88A6904B-7FAB-4ECE-BBCD-4E6321106F9C" targetRef="sid-44F1447F-1321-4A4A-97A1-F2AEBBD55349"/>
       <textAnnotation id="sid-BFE84E89-2589-4F0D-B69C-DF08FA8C737C" signavio:alignment="left" textFormat="text/plain">
          <extensionElements>
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
@@ -210,7 +222,7 @@ The initiator waits for input from all collaborators. If no response is received
             <outgoing>sid-FD084180-EABD-4416-A8BA-4FC811EDF800</outgoing>
             <participantRef>sid-B86F62C8-1902-4D12-8522-3199749C2695</participantRef>
             <participantRef>sid-A8BEF4E4-4D31-4E95-83EF-91BFA4AF2015</participantRef>
-            <messageFlowRef>sid-b36c3756-6631-4c5c-8fa0-78a91b50580f</messageFlowRef>
+            <messageFlowRef>sid-7fd88955-6c09-4661-8be8-bb6ea38da914</messageFlowRef>
          </choreographyTask>
          <exclusiveGateway gatewayDirection="Converging" id="sid-E914CEBE-979A-4BBA-A2F9-ADB36DEAD0F9" name="">
             <extensionElements>
@@ -227,7 +239,7 @@ The initiator waits for input from all collaborators. If no response is received
                <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
                <signavio:signavioLabel ref="text_name" valign="middle" x="52.0" y="27.0"/>
             </extensionElements>
-            <timerEventDefinition id="sid-a18727e0-ce4d-44aa-a6de-d7d89c6c4a4a"/>
+            <timerEventDefinition id="sid-854a0895-0053-4f0c-b155-bb491317d2eb"/>
          </intermediateCatchEvent>
          <endEvent id="sid-6DD3EA30-D235-48F5-AC18-EA5D3FFF327D" name="">
             <extensionElements>
@@ -284,7 +296,7 @@ The initiator waits for input from all collaborators. If no response is received
             <outgoing>sid-4DA7B2CA-9533-48FF-ACF0-0FF1E5A92F5D</outgoing>
             <participantRef>sid-2132E99D-D1D0-4271-A4C5-C6A9341A85A3</participantRef>
             <participantRef>sid-F68187BD-B0E9-47A0-A6C9-721C39321E70</participantRef>
-            <messageFlowRef>sid-ec1ad4c2-0559-4392-ad9d-d81d7c061804</messageFlowRef>
+            <messageFlowRef>sid-6b3f133b-251f-4c96-9692-c987f79a30b6</messageFlowRef>
          </choreographyTask>
          <endEvent id="sid-29F39BF2-8AA5-45B3-A05B-678EEBD434DF" name="">
             <extensionElements>
@@ -308,7 +320,7 @@ The initiator waits for input from all collaborators. If no response is received
                <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
                <signavio:signavioLabel ref="text_name" valign="middle" x="54.0" y="4.0"/>
             </extensionElements>
-            <timerEventDefinition id="sid-a65feec0-d0dd-4804-9f2c-7faa1d29310c"/>
+            <timerEventDefinition id="sid-8b87039e-643e-40b2-876c-69d78a450f77"/>
          </intermediateCatchEvent>
          <sequenceFlow id="sid-05033DC9-891A-41FB-8EBE-23F927B45B52" name="" sourceRef="sid-01EA89A0-C878-4597-8E61-13540136B613" targetRef="sid-4BD97DDE-72F0-42F5-9E5B-DC75FEEBEF1F">
             <extensionElements>
@@ -341,7 +353,7 @@ The initiator waits for input from all collaborators. If no response is received
          <outgoing>sid-146AA52A-72D9-44D0-B3D4-792297DD4F1E</outgoing>
          <participantRef>sid-908F2E99-9D9C-4DD1-938D-0C4A161D0493</participantRef>
          <participantRef>sid-863F9182-CBF9-4812-97B5-70D91F1356CE</participantRef>
-         <messageFlowRef>sid-9406eeac-8e4c-4e8f-bb5e-917c71091a6c</messageFlowRef>
+         <messageFlowRef>sid-e6d04ba0-d622-4d64-9ba7-481bfbfa30a3</messageFlowRef>
       </choreographyTask>
       <subChoreography id="sid-8DE264AC-3FCE-4553-BC0F-8180D837FD26" initiatingParticipantRef="sid-3B2256FE-1A1D-4E51-851A-CE5D12581FC8" loopType="None" name="">
          <extensionElements>
@@ -362,8 +374,8 @@ The initiator waits for input from all collaborators. If no response is received
             <outgoing>sid-5C534399-2F6D-452B-8CC4-203EFD67872D</outgoing>
             <participantRef>sid-DD646539-BCB2-4A90-A7F0-1087C5C2EEAE</participantRef>
             <participantRef>sid-9F3B6986-2E21-4DE0-B7B1-220B7D01143D</participantRef>
-            <messageFlowRef>sid-f4d114f7-9877-435b-a031-0ad5a4fb6f13</messageFlowRef>
-            <messageFlowRef>sid-676a46a7-031b-43b3-9200-a9139d1112a1</messageFlowRef>
+            <messageFlowRef>sid-f09a9370-2e9b-4a84-87ee-195f7e44465b</messageFlowRef>
+            <messageFlowRef>sid-77394006-7027-461c-8893-6cb5ebd2f475</messageFlowRef>
          </choreographyTask>
          <startEvent id="sid-9FD6E8C9-CF46-48F2-BE5D-430314910DC0" name="">
             <extensionElements>
@@ -394,7 +406,7 @@ The initiator waits for input from all collaborators. If no response is received
                <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
                <signavio:signavioLabel bold="" fill="" fontFamily="" fontSize="14.0" italic="" ref="text_name" valign="middle" x="61.0" y="2.0"/>
             </extensionElements>
-            <timerEventDefinition id="sid-92382244-014f-4af2-8df3-9b2931a8b7b9"/>
+            <timerEventDefinition id="sid-feae1eda-2a3c-436c-a010-253568001ed0"/>
          </intermediateCatchEvent>
          <sequenceFlow id="sid-055F8CA5-0132-4619-8BF6-6844CAAE31FD" name="" sourceRef="sid-9FD6E8C9-CF46-48F2-BE5D-430314910DC0" targetRef="sid-E0C6F0F0-71D4-446D-B5BE-C0000054A65E">
             <extensionElements>
@@ -423,10 +435,9 @@ The initiator waits for input from all collaborators. If no response is received
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
          </extensionElements>
          <incoming>sid-80B620DA-A89B-4DD0-A5B1-6845EF4D7294</incoming>
-         <outgoing>sid-18867CA8-B712-49E3-BBFF-EAD64BE35C28</outgoing>
          <participantRef>sid-7060E51F-6B5F-4A63-A502-D1417B9D9EF1</participantRef>
          <participantRef>sid-F0FA8A35-FB8E-4ACD-8752-2C59B662BA93</participantRef>
-         <choreographyTask id="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9" initiatingParticipantRef="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1" loopType="None" name="technical setup">
+         <choreographyTask id="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9" initiatingParticipantRef="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1" loopType="None" name="request technical setup update on the configuration">
             <extensionElements>
                <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
                <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
@@ -436,8 +447,8 @@ The initiator waits for input from all collaborators. If no response is received
             <outgoing>sid-72ABF1C8-423F-4FBC-B5A6-D4E34FB93E13</outgoing>
             <participantRef>sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1</participantRef>
             <participantRef>sid-542E68DF-7B13-44DF-9B7F-70C6129129A3</participantRef>
-            <messageFlowRef>sid-eb37e5ef-410b-42b3-aaaa-a83f56089d79</messageFlowRef>
-            <messageFlowRef>sid-b000699d-d98b-4986-b7d7-c7b494f77241</messageFlowRef>
+            <messageFlowRef>sid-4568b0e4-d1f5-4951-9a8b-d182645deda3</messageFlowRef>
+            <messageFlowRef>sid-f8881b63-5f61-45da-a9d6-f32190902be6</messageFlowRef>
          </choreographyTask>
          <endEvent id="sid-F0FBEF46-EFCA-4ED7-9FD7-DF27DFC5F8BC" name="">
             <extensionElements>
@@ -451,16 +462,16 @@ The initiator waits for input from all collaborators. If no response is received
                <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
                <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
             </extensionElements>
-            <outgoing>sid-3A6C7EC5-CA13-4CD9-A690-4E53DA17F442</outgoing>
+            <outgoing>sid-E1BD1FBD-C4AB-40C3-8804-F5AD7E6CEE92</outgoing>
          </startEvent>
          <exclusiveGateway gatewayDirection="Converging" id="sid-42BAA8F7-29FA-43B1-A15E-E1B601E5F563" name="">
             <extensionElements>
                <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
                <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
             </extensionElements>
-            <incoming>sid-3A6C7EC5-CA13-4CD9-A690-4E53DA17F442</incoming>
-            <incoming>sid-3E28A85D-9C78-4CD2-A704-D79F4B39801E</incoming>
             <incoming>sid-EAC72398-DF72-4BB3-BB0E-54248F9BA7A0</incoming>
+            <incoming>sid-ABDC14AB-8582-4AA0-AD67-21F1F9899DB3</incoming>
+            <incoming>sid-3E28A85D-9C78-4CD2-A704-D79F4B39801E</incoming>
             <outgoing>sid-96F16125-6A68-4BA7-9394-A5E128C1B788</outgoing>
          </exclusiveGateway>
          <exclusiveGateway gatewayDirection="Diverging" id="sid-38D340EF-9460-4C04-834B-59998CE69182" name="is the technical &#10;setup ready?">
@@ -479,13 +490,19 @@ The initiator waits for input from all collaborators. If no response is received
                <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
                <signavio:signavioLabel bold="" fill="" fontFamily="" fontSize="14.0" italic="" ref="text_name" valign="middle" x="54.0" y="5.0"/>
             </extensionElements>
-            <timerEventDefinition id="sid-c3764524-7892-423b-8437-20a330487ccb"/>
+            <timerEventDefinition id="sid-da479bfe-7c36-476e-ba57-142e7e0ef940"/>
          </intermediateCatchEvent>
-         <sequenceFlow id="sid-3A6C7EC5-CA13-4CD9-A690-4E53DA17F442" name="" sourceRef="sid-5E10D0F8-C3BF-48CD-8999-AB4C6EBE2EF1" targetRef="sid-42BAA8F7-29FA-43B1-A15E-E1B601E5F563">
+         <choreographyTask id="sid-CD947E62-1947-4B86-89D0-9F7116CED05A" initiatingParticipantRef="sid-88A6904B-7FAB-4ECE-BBCD-4E6321106F9C" loopType="None" name="send technical setup info">
             <extensionElements>
+               <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
                <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
             </extensionElements>
-         </sequenceFlow>
+            <incoming>sid-E1BD1FBD-C4AB-40C3-8804-F5AD7E6CEE92</incoming>
+            <outgoing>sid-ABDC14AB-8582-4AA0-AD67-21F1F9899DB3</outgoing>
+            <participantRef>sid-88A6904B-7FAB-4ECE-BBCD-4E6321106F9C</participantRef>
+            <participantRef>sid-44F1447F-1321-4A4A-97A1-F2AEBBD55349</participantRef>
+            <messageFlowRef>sid-09a1fef1-1875-4974-be8e-10c4f90c9eda</messageFlowRef>
+         </choreographyTask>
          <sequenceFlow id="sid-96F16125-6A68-4BA7-9394-A5E128C1B788" name="" sourceRef="sid-42BAA8F7-29FA-43B1-A15E-E1B601E5F563" targetRef="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9">
             <extensionElements>
                <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
@@ -502,15 +519,25 @@ The initiator waits for input from all collaborators. If no response is received
                <signavio:signavioLabel bold="" edge="starttop" fill="" fontFamily="" fontSize="14.0" italic="" ref="text_name"/>
             </extensionElements>
          </sequenceFlow>
-         <sequenceFlow id="sid-3E28A85D-9C78-4CD2-A704-D79F4B39801E" name="no" sourceRef="sid-38D340EF-9460-4C04-834B-59998CE69182" targetRef="sid-42BAA8F7-29FA-43B1-A15E-E1B601E5F563">
-            <extensionElements>
-               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
-               <signavio:signavioLabel align="left" bold="" distance="-7.414704" fill="" fontFamily="" fontSize="14.0" from="0" italic="" orientation="ul" ref="text_name" to="1" valign="top" x="3861.4734974076864" y="706.9045664850687"/>
-            </extensionElements>
-         </sequenceFlow>
          <sequenceFlow id="sid-EAC72398-DF72-4BB3-BB0E-54248F9BA7A0" name="" sourceRef="sid-26E9815E-F71E-407C-B580-33292B74044E" targetRef="sid-42BAA8F7-29FA-43B1-A15E-E1B601E5F563">
             <extensionElements>
                <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+         <sequenceFlow id="sid-ABDC14AB-8582-4AA0-AD67-21F1F9899DB3" name="" sourceRef="sid-CD947E62-1947-4B86-89D0-9F7116CED05A" targetRef="sid-42BAA8F7-29FA-43B1-A15E-E1B601E5F563">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+         <sequenceFlow id="sid-E1BD1FBD-C4AB-40C3-8804-F5AD7E6CEE92" name="" sourceRef="sid-5E10D0F8-C3BF-48CD-8999-AB4C6EBE2EF1" targetRef="sid-CD947E62-1947-4B86-89D0-9F7116CED05A">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+            </extensionElements>
+         </sequenceFlow>
+         <sequenceFlow id="sid-3E28A85D-9C78-4CD2-A704-D79F4B39801E" name="no" sourceRef="sid-38D340EF-9460-4C04-834B-59998CE69182" targetRef="sid-42BAA8F7-29FA-43B1-A15E-E1B601E5F563">
+            <extensionElements>
+               <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+               <signavio:signavioLabel align="left" bold="" distance="-7.414704" fill="" fontFamily="" fontSize="14.0" from="0" italic="" orientation="ul" ref="text_name" to="1" valign="top" x="3861.4734974076864" y="700.7570731968216"/>
             </extensionElements>
          </sequenceFlow>
       </subChoreography>
@@ -519,7 +546,6 @@ The initiator waits for input from all collaborators. If no response is received
             <signavio:signavioMetaData metaKey="bgcolor" metaValue="#ffffff"/>
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
          </extensionElements>
-         <incoming>sid-18867CA8-B712-49E3-BBFF-EAD64BE35C28</incoming>
       </endEvent>
       <startEvent id="sid-EF56A9C5-74BB-43BB-96A3-ED7D347670C4" name="">
          <extensionElements>
@@ -538,16 +564,6 @@ The initiator waits for input from all collaborators. If no response is received
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
          </extensionElements>
       </sequenceFlow>
-      <sequenceFlow id="sid-80B620DA-A89B-4DD0-A5B1-6845EF4D7294" name="" sourceRef="sid-8DE264AC-3FCE-4553-BC0F-8180D837FD26" targetRef="sid-13C35179-380B-4D2E-B57A-57D4A6C838B0">
-         <extensionElements>
-            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
-         </extensionElements>
-      </sequenceFlow>
-      <sequenceFlow id="sid-18867CA8-B712-49E3-BBFF-EAD64BE35C28" name="" sourceRef="sid-13C35179-380B-4D2E-B57A-57D4A6C838B0" targetRef="sid-72504D2F-58DD-4F59-9633-570841B42B03">
-         <extensionElements>
-            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
-         </extensionElements>
-      </sequenceFlow>
       <sequenceFlow id="sid-143E1D1B-2B70-4197-BB12-DB50CB00A25E" name="" sourceRef="sid-6284D450-9075-4BD4-9462-D9E6ECE1FD63" targetRef="sid-901DFFFD-EDE3-41CC-9A1C-E3C385FF9FB5">
          <extensionElements>
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
@@ -558,9 +574,14 @@ The initiator waits for input from all collaborators. If no response is received
             <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
          </extensionElements>
       </sequenceFlow>
+      <sequenceFlow id="sid-80B620DA-A89B-4DD0-A5B1-6845EF4D7294" name="" sourceRef="sid-8DE264AC-3FCE-4553-BC0F-8180D837FD26" targetRef="sid-13C35179-380B-4D2E-B57A-57D4A6C838B0">
+         <extensionElements>
+            <signavio:signavioMetaData metaKey="bordercolor" metaValue="#000000"/>
+         </extensionElements>
+      </sequenceFlow>
    </choreography>
-   <bpmndi:BPMNDiagram id="sid-b1e8fa07-918a-4673-ac49-80164aaf888c">
-      <bpmndi:BPMNPlane bpmnElement="sid-3af9ac3f-a39f-4076-a553-7394fb3811b3" id="sid-64549705-f231-4cf9-8a46-1aeca7419127">
+   <bpmndi:BPMNDiagram id="sid-356ec30c-9dd6-4dd7-9222-7fd550e36406">
+      <bpmndi:BPMNPlane bpmnElement="sid-f7f09d38-bcad-46c6-ae84-31fbc8bdba41" id="sid-5c2228f2-eb2c-408d-a675-da9630e4ed5e">
          <bpmndi:BPMNShape bpmnElement="sid-0E6FE88B-C419-42BE-A233-165B689E7B69" id="sid-0E6FE88B-C419-42BE-A233-165B689E7B69_gui">
             <omgdc:Bounds height="70.0" width="321.4626870770362" x="2660.256355368998" y="1185.8977336047978"/>
          </bpmndi:BPMNShape>
@@ -577,13 +598,13 @@ The initiator waits for input from all collaborators. If no response is received
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-93B2733F-A1B3-44CB-B9D9-B06297157D16" choreographyActivityShape="sid-6284D450-9075-4BD4-9462-D9E6ECE1FD63_gui" id="sid-93B2733F-A1B3-44CB-B9D9-B06297157D16_gui" isMessageVisible="false" participantBandKind="top_initiating">
             <omgdc:Bounds height="20.0" width="733.075508929449" x="530.3272858807851" y="590.1112124406736"/>
-            <bpmndi:BPMNLabel labelStyle="sid-aa84178d-2ea8-45f9-94c3-f3eae8a1fea2">
+            <bpmndi:BPMNLabel labelStyle="sid-00dbde03-c32d-40dd-9eec-e3d2ac6aca25">
                <omgdc:Bounds height="12.0" width="40.885711669921875" x="876.4224244305898" y="592.1112124406736"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-E08205CC-3687-4EF4-BB7E-BB541155D0B2" choreographyActivityShape="sid-6284D450-9075-4BD4-9462-D9E6ECE1FD63_gui" id="sid-E08205CC-3687-4EF4-BB7E-BB541155D0B2_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
             <omgdc:Bounds height="30.0" width="733.075508929449" x="530.3272858807851" y="1026.7293091319768"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="81.89999389648438" x="855.9152833173085" y="1027.7293091319768"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
@@ -592,19 +613,19 @@ The initiator waits for input from all collaborators. If no response is received
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-DF83EDF9-EE78-4FA6-9900-65CED34597C3" id="sid-DF83EDF9-EE78-4FA6-9900-65CED34597C3_gui">
             <omgdc:Bounds height="140.00000000000023" width="150.0" x="822.3272858807851" y="763.9032167516782"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="42.0" width="54.0" x="870.3272858807851" y="810.9032167516782"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-B86F62C8-1902-4D12-8522-3199749C2695" choreographyActivityShape="sid-DF83EDF9-EE78-4FA6-9900-65CED34597C3_gui" id="sid-B86F62C8-1902-4D12-8522-3199749C2695_gui" isMessageVisible="true" participantBandKind="top_initiating">
             <omgdc:Bounds height="20.0" width="150.0" x="822.3272858807851" y="763.9032167516782"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="47.69999694824219" x="873.477287406664" y="764.9032167516782"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-A8BEF4E4-4D31-4E95-83EF-91BFA4AF2015" choreographyActivityShape="sid-DF83EDF9-EE78-4FA6-9900-65CED34597C3_gui" id="sid-A8BEF4E4-4D31-4E95-83EF-91BFA4AF2015_gui" isMessageVisible="true" participantBandKind="bottom_non_initiating">
             <omgdc:Bounds height="20.0" width="150.0" x="822.3272858807851" y="883.9032167516784"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="74.69999694824219" x="859.977287406664" y="884.9032167516784"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
@@ -613,7 +634,7 @@ The initiator waits for input from all collaborators. If no response is received
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-A5DD975A-2C30-42EF-9A9D-A469A49F9BA8" id="sid-A5DD975A-2C30-42EF-9A9D-A469A49F9BA8_gui">
             <omgdc:Bounds height="30.0" width="30.0" x="957.3272858807851" y="859.8264602214415"/>
-            <bpmndi:BPMNLabel labelStyle="sid-b90a0b82-9089-4d15-af29-6f79666118d8">
+            <bpmndi:BPMNLabel labelStyle="sid-545af20d-136a-459d-a38e-8ac321a85cb4">
                <omgdc:Bounds height="11.0" width="33.235717773437386" x="992.7094269940663" y="879.8264602214415"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
@@ -625,13 +646,13 @@ The initiator waits for input from all collaborators. If no response is received
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-1A601B9D-832A-48C5-9DBC-5FBE6E180CDB" choreographyActivityShape="sid-901DFFFD-EDE3-41CC-9A1C-E3C385FF9FB5_gui" id="sid-1A601B9D-832A-48C5-9DBC-5FBE6E180CDB_gui" isMessageVisible="false" participantBandKind="top_initiating">
             <omgdc:Bounds height="20.0" width="592.7981564622521" x="1479.0843474760716" y="597.3403066651715"/>
-            <bpmndi:BPMNLabel labelStyle="sid-aa84178d-2ea8-45f9-94c3-f3eae8a1fea2">
+            <bpmndi:BPMNLabel labelStyle="sid-00dbde03-c32d-40dd-9eec-e3d2ac6aca25">
                <omgdc:Bounds height="12.0" width="40.885711669921875" x="1755.0404784575169" y="599.3403066651715"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-396C530B-0682-4B53-BB6D-9DC8137A5B71" choreographyActivityShape="sid-901DFFFD-EDE3-41CC-9A1C-E3C385FF9FB5_gui" id="sid-396C530B-0682-4B53-BB6D-9DC8137A5B71_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
             <omgdc:Bounds height="30.0" width="592.7981564622521" x="1479.0843474760716" y="1033.9584033564747"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="81.89999389648438" x="1734.5333373442356" y="1034.9584033564747"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
@@ -640,19 +661,19 @@ The initiator waits for input from all collaborators. If no response is received
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-D8C983DB-CF11-4B57-B6BE-52C256FCFC51" id="sid-D8C983DB-CF11-4B57-B6BE-52C256FCFC51_gui">
             <omgdc:Bounds height="140.0" width="150.0" x="1703.8331613349412" y="711.3677489693047"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="122.39999389648438" x="1717.633164386699" y="772.3677489693047"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-2132E99D-D1D0-4271-A4C5-C6A9341A85A3" choreographyActivityShape="sid-D8C983DB-CF11-4B57-B6BE-52C256FCFC51_gui" id="sid-2132E99D-D1D0-4271-A4C5-C6A9341A85A3_gui" isMessageVisible="true" participantBandKind="top_initiating">
             <omgdc:Bounds height="20.0" width="150.0" x="1703.8331613349412" y="711.3677489693047"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="47.69999694824219" x="1754.9831628608201" y="712.3677489693047"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-F68187BD-B0E9-47A0-A6C9-721C39321E70" choreographyActivityShape="sid-D8C983DB-CF11-4B57-B6BE-52C256FCFC51_gui" id="sid-F68187BD-B0E9-47A0-A6C9-721C39321E70_gui" isMessageVisible="true" participantBandKind="bottom_non_initiating">
             <omgdc:Bounds height="20.0" width="150.0" x="1703.8331613349412" y="831.3677489693047"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="74.69999694824219" x="1741.4831628608201" y="832.3677489693047"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
@@ -664,25 +685,25 @@ The initiator waits for input from all collaborators. If no response is received
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-9BF2B612-D6F9-48D1-A797-A6A172A922D3" id="sid-9BF2B612-D6F9-48D1-A797-A6A172A922D3_gui">
             <omgdc:Bounds height="30.0" width="30.0" x="1838.8331613349412" y="801.2028261112202"/>
-            <bpmndi:BPMNLabel labelStyle="sid-b90a0b82-9089-4d15-af29-6f79666118d8">
+            <bpmndi:BPMNLabel labelStyle="sid-545af20d-136a-459d-a38e-8ac321a85cb4">
                <omgdc:Bounds height="11.0" width="33.2357177734375" x="1876.2153024482225" y="798.2028261112202"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-7DBE0E45-816E-4EAE-8E21-13E78500133C" id="sid-7DBE0E45-816E-4EAE-8E21-13E78500133C_gui">
             <omgdc:Bounds height="150.0" width="150.00000000000045" x="2227.564056604161" y="740.1112124406752"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="42.0" width="127.80000305175781" x="2238.664055078282" y="787.1112124406752"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-908F2E99-9D9C-4DD1-938D-0C4A161D0493" choreographyActivityShape="sid-7DBE0E45-816E-4EAE-8E21-13E78500133C_gui" id="sid-908F2E99-9D9C-4DD1-938D-0C4A161D0493_gui" isMessageVisible="true" participantBandKind="top_initiating">
             <omgdc:Bounds height="20.0" width="150.00000000000045" x="2227.564056604161" y="740.1112124406752"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="47.69999694824219" x="2278.71405813004" y="741.1112124406752"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-863F9182-CBF9-4812-97B5-70D91F1356CE" choreographyActivityShape="sid-7DBE0E45-816E-4EAE-8E21-13E78500133C_gui" id="sid-863F9182-CBF9-4812-97B5-70D91F1356CE_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
             <omgdc:Bounds height="30.0" width="150.00000000000045" x="2227.564056604161" y="860.1112124406752"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="81.89999389648438" x="2261.614059655919" y="861.1112124406752"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
@@ -691,31 +712,31 @@ The initiator waits for input from all collaborators. If no response is received
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-3B2256FE-1A1D-4E51-851A-CE5D12581FC8" choreographyActivityShape="sid-8DE264AC-3FCE-4553-BC0F-8180D837FD26_gui" id="sid-3B2256FE-1A1D-4E51-851A-CE5D12581FC8_gui" isMessageVisible="false" participantBandKind="top_initiating">
             <omgdc:Bounds height="20.0" width="642.416270738755" x="2482.7584369854603" y="579.319208129669"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="47.70001220703125" x="2780.1164386944447" y="580.319208129669"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-62715987-4482-4FF3-9E5E-1C42015256AE" choreographyActivityShape="sid-8DE264AC-3FCE-4553-BC0F-8180D837FD26_gui" id="sid-62715987-4482-4FF3-9E5E-1C42015256AE_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
             <omgdc:Bounds height="30.0" width="642.416270738755" x="2482.7584369854603" y="1015.9373048209723"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="81.89999389648438" x="2763.016447849718" y="1016.9373048209723"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-E5C0CD5F-9532-4128-94C6-CDE7F5FBE7CF" id="sid-E5C0CD5F-9532-4128-94C6-CDE7F5FBE7CF_gui">
             <omgdc:Bounds height="140.0" width="150.0" x="2795.246579186443" y="745.1112124406751"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="42.0" width="67.5" x="2836.496579186443" y="792.1112124406751"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-DD646539-BCB2-4A90-A7F0-1087C5C2EEAE" choreographyActivityShape="sid-E5C0CD5F-9532-4128-94C6-CDE7F5FBE7CF_gui" id="sid-DD646539-BCB2-4A90-A7F0-1087C5C2EEAE_gui" isMessageVisible="true" participantBandKind="top_initiating">
             <omgdc:Bounds height="20.0" width="150.0" x="2795.246579186443" y="745.1112124406751"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="47.69999694824219" x="2846.396580712322" y="746.1112124406751"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-9F3B6986-2E21-4DE0-B7B1-220B7D01143D" choreographyActivityShape="sid-E5C0CD5F-9532-4128-94C6-CDE7F5FBE7CF_gui" id="sid-9F3B6986-2E21-4DE0-B7B1-220B7D01143D_gui" isMessageVisible="true" participantBandKind="bottom_non_initiating">
             <omgdc:Bounds height="20.0" width="150.0" x="2795.246579186443" y="865.1112124406751"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="74.69999694824219" x="2832.896580712322" y="866.1112124406751"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
@@ -730,40 +751,40 @@ The initiator waits for input from all collaborators. If no response is received
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-2356089A-49C4-4CF7-80C5-BF47BDB6A358" id="sid-2356089A-49C4-4CF7-80C5-BF47BDB6A358_gui">
             <omgdc:Bounds height="29.87500000000091" width="29.86010898657878" x="2930.3165246931535" y="845.9113904659167"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="57.599998474121094" x="2962.516525456093" y="838.9113904659167"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-13C35179-380B-4D2E-B57A-57D4A6C838B0" id="sid-13C35179-380B-4D2E-B57A-57D4A6C838B0_gui" isExpanded="true">
-            <omgdc:Bounds height="466.6180966913032" width="642.416270738755" x="3389.6948285684693" y="578.0692081296686"/>
+            <omgdc:Bounds height="478.66010100230847" width="847.8615014668076" x="3234.833255568744" y="578.0692081296686"/>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-7060E51F-6B5F-4A63-A502-D1417B9D9EF1" choreographyActivityShape="sid-13C35179-380B-4D2E-B57A-57D4A6C838B0_gui" id="sid-7060E51F-6B5F-4A63-A502-D1417B9D9EF1_gui" isMessageVisible="false" participantBandKind="top_initiating">
-            <omgdc:Bounds height="20.0" width="642.416270738755" x="3389.6948285684693" y="578.0692081296686"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
-               <omgdc:Bounds height="14.0" width="47.70001220703125" x="3687.0528302774537" y="579.0692081296686"/>
+            <omgdc:Bounds height="20.0" width="847.8615014668076" x="3234.833255568744" y="578.0692081296686"/>
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
+               <omgdc:Bounds height="14.0" width="47.70001220703125" x="3634.9142492210876" y="579.0692081296686"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-F0FA8A35-FB8E-4ACD-8752-2C59B662BA93" choreographyActivityShape="sid-13C35179-380B-4D2E-B57A-57D4A6C838B0_gui" id="sid-F0FA8A35-FB8E-4ACD-8752-2C59B662BA93_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
-            <omgdc:Bounds height="30.0" width="642.416270738755" x="3389.6948285684693" y="1014.6873048209718"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
-               <omgdc:Bounds height="14.0" width="81.89999389648438" x="3669.952839432727" y="1015.6873048209718"/>
+            <omgdc:Bounds height="30.0" width="847.8615014668076" x="3234.833255568744" y="1026.729309131977"/>
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
+               <omgdc:Bounds height="14.0" width="81.89999389648438" x="3617.814258376361" y="1027.729309131977"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9" id="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9_gui">
             <omgdc:Bounds height="139.99999999999977" width="150.0" x="3612.8616987068967" y="726.4841309877543"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
-               <omgdc:Bounds height="14.0" width="94.5" x="3640.6116987068967" y="787.4841309877543"/>
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
+               <omgdc:Bounds height="42.0" width="147.60000610351562" x="3614.061695655139" y="773.4841309877543"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1" choreographyActivityShape="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9_gui" id="sid-B84F2DDC-CBAF-4F6E-87A2-EC2E1C4B4CF1_gui" isMessageVisible="true" participantBandKind="top_initiating">
             <omgdc:Bounds height="20.0" width="150.0" x="3612.8616987068967" y="726.4841309877543"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="47.69999694824219" x="3664.0117002327756" y="727.4841309877543"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-542E68DF-7B13-44DF-9B7F-70C6129129A3" choreographyActivityShape="sid-8B82A0DC-ECAB-45ED-9596-62BBF21C81F9_gui" id="sid-542E68DF-7B13-44DF-9B7F-70C6129129A3_gui" isMessageVisible="true" participantBandKind="bottom_non_initiating">
             <omgdc:Bounds height="20.0" width="150.0" x="3612.8616987068967" y="846.484130987754"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="74.69999694824219" x="3650.5117002327756" y="847.484130987754"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
@@ -771,25 +792,43 @@ The initiator waits for input from all collaborators. If no response is received
             <omgdc:Bounds height="28.0" width="28.0" x="3959.0852961084765" y="782.4841309877542"/>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-5E10D0F8-C3BF-48CD-8999-AB4C6EBE2EF1" id="sid-5E10D0F8-C3BF-48CD-8999-AB4C6EBE2EF1_gui">
-            <omgdc:Bounds height="30.0" width="30.0" x="3452.8616987068963" y="781.4841309877542"/>
+            <omgdc:Bounds height="30.0" width="30.0" x="3268.482499368875" y="781.4841309877543"/>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-42BAA8F7-29FA-43B1-A15E-E1B601E5F563" id="sid-42BAA8F7-29FA-43B1-A15E-E1B601E5F563_gui" isMarkerVisible="true">
             <omgdc:Bounds height="40.0" width="40.0" x="3527.8616987068963" y="776.4841309877542"/>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-38D340EF-9460-4C04-834B-59998CE69182" id="sid-38D340EF-9460-4C04-834B-59998CE69182_gui" isMarkerVisible="true">
             <omgdc:Bounds height="40.0" width="40.0" x="3840.9734974076864" y="776.4841309877543"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="28.0" width="93.60000610351562" x="3858.1734943559286" y="819.4841309877543"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-26E9815E-F71E-407C-B580-33292B74044E" id="sid-26E9815E-F71E-407C-B580-33292B74044E_gui">
             <omgdc:Bounds height="30.12499999999909" width="30.13989101342122" x="3747.791753200186" y="815.0439942531125"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.0" width="42.30000305175781" x="3780.641751674307" y="811.0439942531125"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-CD947E62-1947-4B86-89D0-9F7116CED05A" id="sid-CD947E62-1947-4B86-89D0-9F7116CED05A_gui">
+            <omgdc:Bounds height="129.13296112438456" width="150.0" x="3332.8612555163295" y="731.4841309877543"/>
+            <bpmndi:BPMNLabel labelStyle="sid-00dbde03-c32d-40dd-9eec-e3d2ac6aca25">
+               <omgdc:Bounds height="12.0" width="135.0" x="3340.3612555163295" y="788.0501328798441"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-88A6904B-7FAB-4ECE-BBCD-4E6321106F9C" choreographyActivityShape="sid-CD947E62-1947-4B86-89D0-9F7116CED05A_gui" id="sid-88A6904B-7FAB-4ECE-BBCD-4E6321106F9C_gui" isMessageVisible="true" participantBandKind="top_initiating">
+            <omgdc:Bounds height="20.0" width="150.0" x="3332.8612555163295" y="731.4841309877543"/>
+            <bpmndi:BPMNLabel labelStyle="sid-00dbde03-c32d-40dd-9eec-e3d2ac6aca25">
+               <omgdc:Bounds height="12.0" width="40.885711669921875" x="3387.4183996813686" y="733.4841309877543"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
+         <bpmndi:BPMNShape bpmnElement="sid-44F1447F-1321-4A4A-97A1-F2AEBBD55349" choreographyActivityShape="sid-CD947E62-1947-4B86-89D0-9F7116CED05A_gui" id="sid-44F1447F-1321-4A4A-97A1-F2AEBBD55349_gui" isMessageVisible="false" participantBandKind="bottom_non_initiating">
+            <omgdc:Bounds height="20.0" width="150.0" x="3332.8612555163295" y="840.6170921121388"/>
+            <bpmndi:BPMNLabel labelStyle="sid-00dbde03-c32d-40dd-9eec-e3d2ac6aca25">
+               <omgdc:Bounds height="12.0" width="64.028564453125" x="3375.846973289767" y="842.6170921121388"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-72504D2F-58DD-4F59-9633-570841B42B03" id="sid-72504D2F-58DD-4F59-9633-570841B42B03_gui">
-            <omgdc:Bounds height="28.0" width="28.0" x="4077.1110993072243" y="797.3782564753203"/>
+            <omgdc:Bounds height="28.0" width="28.0" x="4127.694757035551" y="797.3782564753203"/>
          </bpmndi:BPMNShape>
          <bpmndi:BPMNShape bpmnElement="sid-EF56A9C5-74BB-43BB-96A3-ED7D347670C4" id="sid-EF56A9C5-74BB-43BB-96A3-ED7D347670C4_gui">
             <omgdc:Bounds height="30.0" width="30.000000000000057" x="388.60099882551066" y="808.1112124406736"/>
@@ -836,10 +875,6 @@ The initiator waits for input from all collaborators. If no response is received
             <omgdi:waypoint x="2945.246579186443" y="812.4934938256639"/>
             <omgdi:waypoint x="3042.286173037979" y="812.3411822711379"/>
          </bpmndi:BPMNEdge>
-         <bpmndi:BPMNEdge bpmnElement="sid-3A6C7EC5-CA13-4CD9-A690-4E53DA17F442" id="sid-3A6C7EC5-CA13-4CD9-A690-4E53DA17F442_gui">
-            <omgdi:waypoint x="3482.8616987068963" y="796.5772986896175"/>
-            <omgdi:waypoint x="3527.8616987068963" y="796.8568017952075"/>
-         </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge bpmnElement="sid-96F16125-6A68-4BA7-9394-A5E128C1B788" id="sid-96F16125-6A68-4BA7-9394-A5E128C1B788_gui">
             <omgdi:waypoint x="3567.8616987068963" y="796.9142385146359"/>
             <omgdi:waypoint x="3612.8616987068967" y="796.7529481920553"/>
@@ -851,7 +886,7 @@ The initiator waits for input from all collaborators. If no response is received
          <bpmndi:BPMNEdge bpmnElement="sid-5696EF93-2638-441D-88D5-3D0C0FF7069C" id="sid-5696EF93-2638-441D-88D5-3D0C0FF7069C_gui">
             <omgdi:waypoint x="3880.9734974076864" y="796.8967746319433"/>
             <omgdi:waypoint x="3959.0852961084765" y="796.5468483714133"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
                <omgdc:Bounds height="14.096626966201484" width="21.66260026265809" x="3888.792473222626" y="774.7645847299442"/>
             </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
@@ -862,14 +897,6 @@ The initiator waits for input from all collaborators. If no response is received
          <bpmndi:BPMNEdge bpmnElement="sid-1BC2F185-AE9F-4A17-858B-A5099DB103F1" id="sid-1BC2F185-AE9F-4A17-858B-A5099DB103F1_gui">
             <omgdi:waypoint x="2071.8825039383237" y="818.9918635295326"/>
             <omgdi:waypoint x="2227.564056604161" y="818.996044955748"/>
-         </bpmndi:BPMNEdge>
-         <bpmndi:BPMNEdge bpmnElement="sid-80B620DA-A89B-4DD0-A5B1-6845EF4D7294" id="sid-80B620DA-A89B-4DD0-A5B1-6845EF4D7294_gui">
-            <omgdi:waypoint x="3125.1747077242153" y="818.5692081296694"/>
-            <omgdi:waypoint x="3389.6948285684693" y="818.5692081296694"/>
-         </bpmndi:BPMNEdge>
-         <bpmndi:BPMNEdge bpmnElement="sid-18867CA8-B712-49E3-BBFF-EAD64BE35C28" id="sid-18867CA8-B712-49E3-BBFF-EAD64BE35C28_gui">
-            <omgdi:waypoint x="4032.1110993072243" y="811.3782564753203"/>
-            <omgdi:waypoint x="4077.1110993072243" y="811.3782564753203"/>
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge bpmnElement="sid-FD084180-EABD-4416-A8BA-4FC811EDF800" id="sid-FD084180-EABD-4416-A8BA-4FC811EDF800_gui">
             <omgdi:waypoint x="972.3272858807851" y="833.9032167516783"/>
@@ -883,15 +910,6 @@ The initiator waits for input from all collaborators. If no response is received
          <bpmndi:BPMNEdge bpmnElement="sid-4DA7B2CA-9533-48FF-ACF0-0FF1E5A92F5D" id="sid-4DA7B2CA-9533-48FF-ACF0-0FF1E5A92F5D_gui">
             <omgdi:waypoint x="1853.8331613349412" y="781.3677489693047"/>
             <omgdi:waypoint x="1914.3339359509991" y="781.3677489693047"/>
-         </bpmndi:BPMNEdge>
-         <bpmndi:BPMNEdge bpmnElement="sid-3E28A85D-9C78-4CD2-A704-D79F4B39801E" id="sid-3E28A85D-9C78-4CD2-A704-D79F4B39801E_gui">
-            <omgdi:waypoint x="3861.4734974076864" y="776.4841309877543"/>
-            <omgdi:waypoint x="3861.4734974076864" y="639.0"/>
-            <omgdi:waypoint x="3548.3616987068963" y="639.0"/>
-            <omgdi:waypoint x="3548.3616987068963" y="776.4841309877542"/>
-            <bpmndi:BPMNLabel labelStyle="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
-               <omgdc:Bounds height="14.0" width="16.199951171875" x="3868.887939453125" y="706.905029296875"/>
-            </bpmndi:BPMNLabel>
          </bpmndi:BPMNEdge>
          <bpmndi:BPMNEdge bpmnElement="sid-9E8AF8AE-0621-4DFB-9989-61274091A5E7" id="sid-9E8AF8AE-0621-4DFB-9989-61274091A5E7_gui">
             <omgdi:waypoint x="2960.1766336797323" y="860.871864923653"/>
@@ -922,14 +940,35 @@ The initiator waits for input from all collaborators. If no response is received
             <omgdi:waypoint x="418.6009988255107" y="821.9956757397349"/>
             <omgdi:waypoint x="530.3272858807851" y="821.9956757397349"/>
          </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-80B620DA-A89B-4DD0-A5B1-6845EF4D7294" id="sid-80B620DA-A89B-4DD0-A5B1-6845EF4D7294_gui">
+            <omgdi:waypoint x="3125.1747077242153" y="818.5692081296694"/>
+            <omgdi:waypoint x="3234.833255568744" y="818.5692081296694"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-ABDC14AB-8582-4AA0-AD67-21F1F9899DB3" id="sid-ABDC14AB-8582-4AA0-AD67-21F1F9899DB3_gui">
+            <omgdi:waypoint x="3482.8612555163295" y="796.9841309877542"/>
+            <omgdi:waypoint x="3527.8616987068963" y="796.9841309877542"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-E1BD1FBD-C4AB-40C3-8804-F5AD7E6CEE92" id="sid-E1BD1FBD-C4AB-40C3-8804-F5AD7E6CEE92_gui">
+            <omgdi:waypoint x="3298.482499368875" y="796.431848815392"/>
+            <omgdi:waypoint x="3332.8612555163295" y="796.3120224117583"/>
+         </bpmndi:BPMNEdge>
+         <bpmndi:BPMNEdge bpmnElement="sid-3E28A85D-9C78-4CD2-A704-D79F4B39801E" id="sid-3E28A85D-9C78-4CD2-A704-D79F4B39801E_gui">
+            <omgdi:waypoint x="3861.4734974076864" y="776.4841309877543"/>
+            <omgdi:waypoint x="3861.4734974076864" y="627.0"/>
+            <omgdi:waypoint x="3548.3616987068963" y="627.0"/>
+            <omgdi:waypoint x="3548.3616987068963" y="776.4841309877542"/>
+            <bpmndi:BPMNLabel labelStyle="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
+               <omgdc:Bounds height="14.0" width="16.199951171875" x="3868.887939453125" y="700.7570190429688"/>
+            </bpmndi:BPMNLabel>
+         </bpmndi:BPMNEdge>
       </bpmndi:BPMNPlane>
-      <bpmndi:BPMNLabelStyle id="sid-c890e06a-4d00-4f08-bfb0-327cfb561e1e">
+      <bpmndi:BPMNLabelStyle id="sid-e1384fd0-eff4-44a2-8f0b-b6ad92b763c9">
          <omgdc:Font isBold="false" isItalic="false" size="14.0"/>
       </bpmndi:BPMNLabelStyle>
-      <bpmndi:BPMNLabelStyle id="sid-b90a0b82-9089-4d15-af29-6f79666118d8">
+      <bpmndi:BPMNLabelStyle id="sid-545af20d-136a-459d-a38e-8ac321a85cb4">
          <omgdc:Font isBold="false" isItalic="false" isStrikeThrough="false" isUnderline="false" name="Arial" size="11.0"/>
       </bpmndi:BPMNLabelStyle>
-      <bpmndi:BPMNLabelStyle id="sid-aa84178d-2ea8-45f9-94c3-f3eae8a1fea2">
+      <bpmndi:BPMNLabelStyle id="sid-00dbde03-c32d-40dd-9eec-e3d2ac6aca25">
          <omgdc:Font isBold="false" isItalic="false" isStrikeThrough="false" isUnderline="false" name="Arial" size="12.0"/>
       </bpmndi:BPMNLabelStyle>
    </bpmndi:BPMNDiagram>
