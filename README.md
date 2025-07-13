@@ -9,7 +9,9 @@ The process involves three main types of actors:
 ## Members:
 
 * Nicolo' Bossi, 10710040
+
 * Alessandro Assini, 10726342
+
 * Alessio Bezzi, 10710931
 
 ## Choreographed process
