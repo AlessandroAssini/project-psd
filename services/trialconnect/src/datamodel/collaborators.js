@@ -1,123 +1,153 @@
 var collaborators = [
         {
-            "lab_id": "onco-001",
-            "lab_name": "Precision Oncology Center",
-            "institution": "Memorial Sloan Kettering",
-            "disease_specialties": ["oncology", "cancer genomics"],
-            "location": "New York, NY",
-            "contact_email": "oncology@mskcc.org",
-            "certifications": ["CLIA", "CAP", "GMP"],
-            "endpoint": "http://172.27.68.215:9091/v1"
+            "lab_id": "multimed-001",
+            "lab_name": "Comprehensive Medical Research Center",
+            "institution": "Mayo Clinic",
+            "disease_specialties": ["Cardiology", "Neurology", "Endocrinology"],
+            "location": "Rochester, MN",
+            "contact_email": "research@mayo.edu",
+            "certifications": ["CLIA", "CAP", "ISO15189", "JCI"],
+            "endpoint": "http://192.168.1.66:9091/v1"
         },
         {
-            "lab_id": "neuro-101",
-            "lab_name": "Advanced Neurodegeneration Lab",
-            "institution": "Harvard Medical School",
-            "disease_specialties": ["neurology", "alzheimers", "parkinsons"],
-            "location": "Boston, MA",
-            "contact_email": "neuro@hms.harvard.edu",
-            "certifications": ["CAP", "ISO15189"],
-            "endpoint": "http://172.27.68.215:9092/v1"
-        },
-        {
-            "lab_id": "cardio-205",
-            "lab_name": "Cardiovascular Genetics Institute",
-            "institution": "Cleveland Clinic",
-            "disease_specialties": ["cardiology", "genetics"],
-            "location": "Cleveland, OH",
-            "contact_email": "cvgi@ccf.org",
-            "certifications": ["CLIA", "CAP"],
-            "endpoint": "http://172.27.68.215:9093/v1"
-        },
-        {
-            "lab_id": "immuno-077",
-            "lab_name": "Immunotherapy Innovation Hub",
-            "institution": "Stanford University",
-            "disease_specialties": ["immunology", "autoimmune disorders"],
-            "location": "Stanford, CA",
-            "contact_email": "immuno.research@stanford.edu",
-            "certifications": ["CLIA", "ISO17025"],
-            "endpoint": "http://172.27.68.215:9094/v1"
-        },
-        {
-            "lab_id": "gene-330",
-            "lab_name": "Rare Disease Genomics Center",
+            "lab_id": "brain-heart-002",
+            "lab_name": "Neurological & Cardiovascular Institute",
             "institution": "Johns Hopkins University",
-            "disease_specialties": ["genetics", "rare diseases"],
+            "disease_specialties": ["Neurology", "Cardiology", "Genetics"],
             "location": "Baltimore, MD",
-            "contact_email": "rare.diseases@jhu.edu",
+            "contact_email": "neuro.cardio@jhu.edu",
+            "certifications": ["CAP", "CLIA", "AABB"],
+            "endpoint": "http://192.168.1.66:9092/v1"
+        },
+        {
+            "lab_id": "onco-gen-003",
+            "lab_name": "Cancer Genomics Laboratory",
+            "institution": "Memorial Sloan Kettering",
+            "disease_specialties": ["Oncology", "Genetics"],
+            "location": "New York, NY",
+            "contact_email": "oncogenomics@mskcc.org",
+            "certifications": ["CLIA", "CAP", "GMP"],
+            "endpoint": "http://192.168.1.66:9093/v1"
+        },
+        {
+            "lab_id": "infec-psych-004",
+            "lab_name": "Infectious Disease & Mental Health Research Hub",
+            "institution": "Harvard Medical School",
+            "disease_specialties": ["Infectious Diseases", "Psychiatry", "Neurology"],
+            "location": "Boston, MA",
+            "contact_email": "infectpsych@hms.harvard.edu",
+            "certifications": ["BSL-3", "CAP", "ISO15189"],
+            "endpoint": "http://192.168.1.66:9094/v1"
+        },
+        {
+            "lab_id": "endo-meta-005",
+            "lab_name": "Endocrine & Metabolic Disorders Center",
+            "institution": "Stanford University",
+            "disease_specialties": ["Endocrinology", "Genetics"],
+            "location": "Stanford, CA",
+            "contact_email": "endocrine@stanford.edu",
+            "certifications": ["CLIA", "CAP", "ISO13485"],
+            "endpoint": "http://192.168.1.66:9095/v1"
+        },
+        {
+            "lab_id": "cardio-spec-006",
+            "lab_name": "Specialized Cardiology Research Unit",
+            "institution": "Cleveland Clinic",
+            "disease_specialties": ["Cardiology"],
+            "location": "Cleveland, OH",
+            "contact_email": "cardio.research@ccf.org",
+            "certifications": ["CLIA", "CAP"],
+            "endpoint": "http://192.168.1.66:9096/v1"
+        },
+        {
+            "lab_id": "neuro-onco-007",
+            "lab_name": "Neuro-Oncology Research Institute",
+            "institution": "MD Anderson Cancer Center",
+            "disease_specialties": ["Neurology", "Oncology"],
+            "location": "Houston, TX",
+            "contact_email": "neuro.onco@mdanderson.org",
+            "certifications": ["CLIA", "CAP", "NCI"],
+            "endpoint": "http://192.168.1.66:9097/v1"
+        },
+        {
+            "lab_id": "psych-gen-008",
+            "lab_name": "Psychiatric Genetics Laboratory",
+            "institution": "UCLA",
+            "disease_specialties": ["Psychiatry", "Genetics"],
+            "location": "Los Angeles, CA",
+            "contact_email": "psychgen@mednet.ucla.edu",
             "certifications": ["CAP", "CLIA"],
-            "endpoint": "http://172.27.68.215:9095/v1"
+            "endpoint": "http://192.168.1.66:9098/v1"
         },
         {
-            "lab_id": "peds-422",
-            "lab_name": "Pediatric Oncology Research Group",
-            "institution": "St. Jude Children's Research Hospital",
-            "disease_specialties": ["pediatric oncology", "hematology"],
-            "location": "Memphis, TN",
-            "contact_email": "pedsonc@stjude.org",
-            "certifications": ["CLIA", "CAP", "JCI"],
-            "endpoint": "http://172.27.68.215:9096/v1"
-        },
-        {
-            "lab_id": "infec-555",
-            "lab_name": "Emerging Pathogens Institute",
+            "lab_id": "infec-pure-009",
+            "lab_name": "Emerging Pathogens Research Lab",
             "institution": "University of Florida",
-            "disease_specialties": ["infectious diseases", "virology"],
+            "disease_specialties": ["Infectious Diseases"],
             "location": "Gainesville, FL",
             "contact_email": "pathogens@ufl.edu",
             "certifications": ["BSL-4", "ISO15189"],
-            "endpoint": "http://172.27.68.215:9097/v1"
+            "endpoint": "http://192.168.1.66:9099/v1"
         },
         {
-            "lab_id": "derm-619",
-            "lab_name": "Skin Cancer Research Center",
-            "institution": "MD Anderson Cancer Center",
-            "disease_specialties": ["dermatology", "oncology"],
-            "location": "Houston, TX",
-            "contact_email": "skincancer@mdanderson.org",
+            "lab_id": "multi-spec-010",
+            "lab_name": "Integrated Disease Research Center",
+            "institution": "University of Pennsylvania",
+            "disease_specialties": ["Neurology", "Infectious Diseases", "Genetics"],
+            "location": "Philadelphia, PA",
+            "contact_email": "integrated.research@upenn.edu",
+            "certifications": ["CLIA", "CAP", "ISO15189", "BSL-3"],
+            "endpoint": "http://192.168.1.66:9100/v1"
+        },
+        {
+            "lab_id": "endo-cardio-011",
+            "lab_name": "Diabetes & Heart Disease Research Unit",
+            "institution": "Joslin Diabetes Center",
+            "disease_specialties": ["Endocrinology", "Cardiology"],
+            "location": "Boston, MA",
+            "contact_email": "diabetes.heart@joslin.harvard.edu",
             "certifications": ["CLIA", "CAP"],
-            "endpoint": "http://172.27.68.215:9098/v1"
+            "endpoint": "http://192.168.1.66:9101/v1"
         },
         {
-            "lab_id": "metab-888",
-            "lab_name": "Metabolic Disorders Laboratory",
-            "institution": "Mayo Clinic",
-            "disease_specialties": ["metabolism", "endocrinology"],
-            "location": "Rochester, MN",
-            "contact_email": "metabolic.research@mayo.edu",
-            "certifications": ["CLIA", "CAP", "ISO13485"],
-            "endpoint": "http://172.27.68.215:9099/v1"
-        },
-        {
-            "lab_id": "psych-246",
-            "lab_name": "Neuropsychiatric Research Facility",
-            "institution": "UCLA",
-            "disease_specialties": ["psychiatry", "neurology"],
-            "location": "Los Angeles, CA",
-            "contact_email": "neuropsych@mednet.ucla.edu",
-            "certifications": ["CAP", "CLIA"],
-            "endpoint": "http://172.27.68.215:9100/v1"
-        },
-        {
-            "lab_id": "gero-150",
-            "lab_name": "Aging and Longevity Institute",
-            "institution": "Buck Institute",
-            "disease_specialties": ["gerontology", "age-related diseases"],
-            "location": "Novato, CA",
-            "contact_email": "aging.research@buckinstitute.org",
-            "certifications": ["CLIA", "ISO9001"],
-            "endpoint": "http://172.27.68.215:9101/v1"
-        },
-        {
-            "lab_id": "ortho-789",
-            "lab_name": "Musculoskeletal Research Center",
-            "institution": "Hospital for Special Surgery",
-            "disease_specialties": ["orthopedics", "rheumatology"],
+            "lab_id": "psych-mono-012",
+            "lab_name": "Clinical Psychiatry Research Center",
+            "institution": "Mount Sinai Health System",
+            "disease_specialties": ["Psychiatry"],
             "location": "New York, NY",
-            "contact_email": "msk.research@hss.edu",
-            "certifications": ["CAP", "AABB"],
-            "endpoint": "http://172.27.68.215:9102/v1"
+            "contact_email": "psychiatry.research@mountsinai.org",
+            "certifications": ["CAP", "CLIA"],
+            "endpoint": "http://192.168.1.66:9102/v1"
+        },
+        {
+            "lab_id": "gene-wide-013",
+            "lab_name": "Broad Genomics Institute",
+            "institution": "Broad Institute",
+            "disease_specialties": ["Genetics", "Oncology", "Neurology", "Psychiatry"],
+            "location": "Cambridge, MA",
+            "contact_email": "genomics@broadinstitute.org",
+            "certifications": ["CLIA", "CAP", "ISO17025"],
+            "endpoint": "http://192.168.1.66:9103/v1"
+        },
+        {
+            "lab_id": "infec-endo-014",
+            "lab_name": "Infectious Endocrine Disorders Lab",
+            "institution": "Emory University",
+            "disease_specialties": ["Infectious Diseases", "Endocrinology"],
+            "location": "Atlanta, GA",
+            "contact_email": "infect.endo@emory.edu",
+            "certifications": ["BSL-3", "CLIA", "CAP"],
+            "endpoint": "http://192.168.1.66:9104/v1"
+        },
+        {
+            "lab_id": "super-multi-015",
+            "lab_name": "Universal Medical Research Consortium",
+            "institution": "Washington University",
+            "disease_specialties": ["Oncology", "Cardiology", "Neurology", "Genetics", "Endocrinology", "Infectious Diseases", "Psychiatry"],
+            "location": "St. Louis, MO",
+            "contact_email": "universal.research@wustl.edu",
+            "certifications": ["CLIA", "CAP", "ISO15189", "BSL-4", "GMP", "JCI"],
+            "endpoint": "http://192.168.1.66:9105/v1"
         }
     ]
 

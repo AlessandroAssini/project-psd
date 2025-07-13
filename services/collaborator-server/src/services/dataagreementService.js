@@ -42,7 +42,7 @@ module.exports.processDSA = function processDSA(req, res) {
         responded = true;
         clearTimeout(timeout);
         console.log('processDSA: Sending 200 response');
-        res.send({
+        res.status(200).send({
             id,
             dsaDocument: signedDSA
         });

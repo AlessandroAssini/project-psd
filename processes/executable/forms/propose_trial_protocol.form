@@ -11,7 +11,8 @@
       "key": "protocolID",
       "validate": {
         "required": true
-      }
+      },
+      "defaultValue": "CT-NSCLC-2025-001"
     },
     {
       "label": "Protocol Title",
@@ -24,7 +25,8 @@
       "key": "protocolTitle",
       "validate": {
         "required": true
-      }
+      },
+      "defaultValue": "Phase II Clinical Trial of XYZ-123 in Advanced NSCLC"
     },
     {
       "label": "Protocol Content",
@@ -37,7 +39,8 @@
       "key": "protocolContent",
       "validate": {
         "required": true
-      }
+      },
+      "defaultValue": "This protocol describes a phase II clinical trial to evaluate the efficacy and safety of the monoclonal antibody XYZ-123 in 200 patients with advanced non-small cell lung cancer. The trial will measure progression-free survival as the primary endpoint and overall survival at 12 months as a secondary endpoint."
     },
     {
       "label": "Collaborators",
@@ -57,7 +60,7 @@
   "executionPlatformVersion": "8.7.0",
   "exporter": {
     "name": "Camunda Modeler",
-    "version": "5.35.0"
+    "version": "5.36.1"
   },
   "schemaVersion": 18
 }

@@ -3,6 +3,9 @@ const setups = new Map();
 
 module.exports.submitTechnicalSetup = function submitTechnicalSetup(req, res) {
     const { endpoint, requirements } = req.body;
+    if (!endpoint || !requirements) {
+        return res.status(400).send({ error: 'Missing required parameters: endpoint and requirements' });
+    }
     const setupId = `setup-${Date.now()}`;
     // store endpoint and requirements array
     setups.set(setupId, { endpoint, requirements });
@@ -20,9 +23,13 @@ module.exports.checkTechnicalSetupStatus = async function checkTechnicalSetupSta
      const { setupId } = req.query;
      // Validate setupId
      
-     if (!setupId || !setups.has(setupId)) {
-         return res.status(400).send({ error: 'Invalid or missing setupId parameter' });
-     }
+     if (!setupId) {
+        return res.status(400).send({ error: 'Invalid or missing setupId parameter' });
+    }
+    if (!setups.has(setupId)) {
+        return res.status(404).send({ error: 'Technical setup not found' });
+    }
+
      const setupData = setups.get(setupId);
      const requirements = setupData.requirements || [];
      
@@ -47,7 +54,7 @@ module.exports.checkTechnicalSetupStatus = async function checkTechnicalSetupSta
          if (previousStatus[itemKey] === true) {
              result[itemKey] = true;
          } else {
-             const status = Math.random() < 0.8;
+             const status = Math.random() < 0.65;
              result[itemKey] = status;
          }
          
@@ -87,7 +94,7 @@ module.exports.checkTechnicalSetupStatus = async function checkTechnicalSetupSta
                  ready: allReady,
                  checklist: result
              });
-             res.send({ 
+             res.status(200).send({ 
                  ready: allReady,
                  checklist: result
              });

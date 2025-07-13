@@ -11,7 +11,8 @@
       "key": "title",
       "validate": {
         "required": true
-      }
+      },
+      "defaultValue": "Phase II Trial of a New Monoclonal Antibody in Lung Cancer"
     },
     {
       "label": "Propose your research idea",
@@ -24,7 +25,8 @@
       "key": "propose_idea_area",
       "validate": {
         "required": true
-      }
+      },
+      "defaultValue": "We propose a phase II clinical trial to evaluate the efficacy and safety of the monoclonal antibody XYZ-123 in patients with advanced non-small cell lung cancer (NSCLC). The trial will enroll 150 participants and assess progression-free survival at 6 months as the primary endpoint."
     },
     {
       "label": "Research Area",
@@ -90,7 +92,7 @@
   "executionPlatformVersion": "8.7.0",
   "exporter": {
     "name": "Camunda Modeler",
-    "version": "5.35.0"
+    "version": "5.36.1"
   },
   "schemaVersion": 18
 }

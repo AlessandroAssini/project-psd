@@ -11,19 +11,19 @@
       "key": "title",
       "validate": {
         "required": false
-      }
+      },
+      "readonly": "on"
     },
     {
       "label": "Proposed Idea",
-      "type": "textfield",
+      "type": "textarea",
       "layout": {
-        "row": "Row_1n8ioyz",
+        "row": "Row_00orqim",
         "columns": null
       },
-      "id": "Field_0d4tn96",
+      "id": "Field_1m2askb",
       "key": "propose_idea_area",
-      "disabled": false,
-      "readonly": "on"
+      "readonly": true
     },
     {
       "label": "Approve",
@@ -56,7 +56,7 @@
   "executionPlatformVersion": "8.7.0",
   "exporter": {
     "name": "Camunda Modeler",
-    "version": "5.35.0"
+    "version": "5.36.1"
   },
   "schemaVersion": 18
 }

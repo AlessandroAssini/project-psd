@@ -22,15 +22,16 @@ module.exports.submitProtocolForReview = function submitProtocolForReview(req, r
         return;
     }
 
-    // Random delay between 10 and 60 seconds
-    const randomDelay = Math.floor(Math.random() * (50000 - 10000 + 1)) + 10000;
-    console.log(`Reply will be sent after a delay of ${Math.round(randomDelay / 1000)} seconds.`);
+    // Random delay between 5 and 40 seconds
+    const delay = Math.floor(Math.random() * (40000 - 5000 + 1)) + 5000;
+    console.log(`Reply will be sent after a delay of ${Math.round(delay / 1000)} seconds.`);
 
     setTimeout(() => {
         if (responded) return;
         
         // Simulate review outcome
-        const approved = Math.random() < 0.6;
+        const approved = Math.random() < 0.8; // 75% chance of approval
+        
         let responsePayload;
 
         if (approved) {
@@ -59,5 +60,5 @@ module.exports.submitProtocolForReview = function submitProtocolForReview(req, r
         console.log('submitProtocolForReview: Sending 200 response');
         res.set('Content-Type', 'application/json; charset=utf-8');
         res.status(200).send(responsePayload);
-    }, randomDelay);
+    }, delay);
 };

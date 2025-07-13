@@ -13,14 +13,14 @@
     },
     {
       "label": "Propose your research idea",
-      "type": "textfield",
+      "type": "textarea",
       "layout": {
-        "row": "Row_0fn7xbk",
+        "row": "Row_1qbtpoi",
         "columns": null
       },
-      "id": "Field_0v7zcye",
+      "id": "Field_1whjluy",
       "key": "propose_idea_area",
-      "readonly": "on"
+      "readonly": true
     },
     {
       "label": "Critical changes",
@@ -33,7 +33,8 @@
       "key": "changes_area",
       "validate": {
         "required": true
-      }
+      },
+      "defaultValue": "Adjust sample size from 150 to 200 participants to improve statistical power. Add secondary endpoint to assess overall survival at 12 months."
     }
   ],
   "type": "default",
@@ -42,7 +43,7 @@
   "executionPlatformVersion": "8.7.0",
   "exporter": {
     "name": "Camunda Modeler",
-    "version": "5.35.0"
+    "version": "5.36.1"
   },
   "schemaVersion": 18
 }

@@ -1,4 +1,10 @@
 module.exports.checkFeasibility = function checkFeasibility(req, res) {
+    res.set('Content-Type', 'application/json; charset=utf-8');
+
+    
+    if (!req.body || !req.body.title) {
+        return res.status(400).send({ error: "Missing required field: title" });
+    }
     // Log the received research idea with timestamp
     const startTime = new Date();
     console.log(`[${startTime.toISOString()}] Received feasibility check for: "${req.body.title}"`);
@@ -74,7 +80,9 @@ module.exports.checkFeasibility = function checkFeasibility(req, res) {
         clearTimeout(timeout);
         console.log(`[${endTime.toISOString()}] Completed in ${totalTime}s for "${req.body.title}":`, 
             `${feasible ? 'FEASIBLE' : 'NOT FEASIBLE'} - ${reasons.join('; ')}`);
-        res.type('application/json').send(response);
+        
+        
+        res.status(200).send(response);
     }, delay);
 };
 
