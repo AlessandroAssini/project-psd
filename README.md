@@ -1,9 +1,7 @@
 # CLINICAL TRIAL
 
 This project aims to model the process of defining a clinical trial, capturing the interactions among key stakeholders and ensuring a structured workflow. The model will the approval mechanisms necessary for conducting a clinical trial in a hospital setting.
-
 The process involves three main types of actors:
-
 - Initiator Hospital: The hospital that originates the research idea and defines the clinical trial protocol.
 - Collaborator Hospitals: Other hospitals participating in the trial by running the experiment based on the protocol set by the initiator and using their own data.
 - Ethical Committees: The regulatory body responsible for approving the trial protocol, one per Hospital.
@@ -66,8 +64,6 @@ Petri Net of the collaboration diagram above
 ### 1. TrialConnect API
 
 This service provides an API for discovering research lab collaborators for clinical trials.
-
-**Version**: 1.0.0
 
 #### Servers
 
