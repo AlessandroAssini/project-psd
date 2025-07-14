@@ -12,6 +12,9 @@ module.exports.getCollaborators = function getCollaborators(req, res) {
         }
     }
 
+    // display filters for debugging
+    console.log('Filters applied:', filters);
+
     let results = collaborators;
     if (filters.length > 0) {
         // Select labs having at least one matching filter
@@ -21,6 +24,9 @@ module.exports.getCollaborators = function getCollaborators(req, res) {
             )
         );
     }
+
+    // display collaborators found, using the lab_id for clarity
+    console.log('Collaborators found:', results.map(lab => lab.lab_id));
 
     res.set('Content-Type', 'application/json');
     if (results.length === 0) {

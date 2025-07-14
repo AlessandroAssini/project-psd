@@ -40,7 +40,7 @@
       "validate": {
         "required": true
       },
-      "defaultValue": "This protocol describes a phase II clinical trial to evaluate the efficacy and safety of the monoclonal antibody XYZ-123 in 200 patients with advanced non-small cell lung cancer. The trial will measure progression-free survival as the primary endpoint and overall survival at 12 months as a secondary endpoint."
+      "defaultValue": "This protocol details a Phase II, randomized, controlled, multi-center trial designed to assess the monoclonal antibody XYZ-123. The study will enroll 200 patients with advanced non-small cell lung cancer who have progressed after prior therapy.\n\nParticipants will be randomized on a 1:1 basis into two arms:\n\n- Arm A (Experimental): XYZ-123 combined with the current standard-of-care treatment.\n- Arm B (Control): Standard-of-care treatment alone.\nThe primary objective is to evaluate efficacy by comparing Progression-Free Survival (PFS) between the two arms.\n\nSecondary objectives include assessing Overall Survival (OS) at 12 months, Objective Response Rate (ORR), and the duration of response. The study will also rigorously characterize the safety and tolerability profile of adding XYZ-123 to standard therapy, monitoring for all adverse events. Tumor assessments will be performed at baseline and at regular intervals to measure response."
     },
     {
       "label": "Collaborators",
@@ -60,7 +60,7 @@
   "executionPlatformVersion": "8.7.0",
   "exporter": {
     "name": "Camunda Modeler",
-    "version": "5.36.1"
+    "version": "5.35.0"
   },
   "schemaVersion": 18
 }

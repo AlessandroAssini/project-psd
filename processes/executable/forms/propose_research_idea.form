@@ -29,6 +29,22 @@
       "defaultValue": "We propose a phase II clinical trial to evaluate the efficacy and safety of the monoclonal antibody XYZ-123 in patients with advanced non-small cell lung cancer (NSCLC). The trial will enroll 150 participants and assess progression-free survival at 6 months as the primary endpoint."
     },
     {
+      "label": "minimun partecipant",
+      "type": "number",
+      "layout": {
+        "row": "Row_1kk9rya",
+        "columns": null
+      },
+      "id": "Field_04v0ory",
+      "key": "min_collaborators",
+      "decimalDigits": 0,
+      "increment": "1",
+      "validate": {
+        "required": true
+      },
+      "defaultValue": 2
+    },
+    {
       "label": "Research Area",
       "values": [
         {
@@ -92,7 +108,7 @@
   "executionPlatformVersion": "8.7.0",
   "exporter": {
     "name": "Camunda Modeler",
-    "version": "5.36.1"
+    "version": "5.35.0"
   },
   "schemaVersion": 18
 }

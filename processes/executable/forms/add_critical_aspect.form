@@ -45,7 +45,8 @@
       "properties": {},
       "validate": {
         "required": true
-      }
+      },
+      "defaultValue": "My motivation is the unwavering commitment to protect human research participants. I am driven by the ethical principles of respect, beneficence, and justice, ensuring that risks are minimized, benefits are justified, and the rights and welfare of every individual are paramount above all other considerations."
     }
   ],
   "type": "default",

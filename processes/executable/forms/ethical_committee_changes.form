@@ -34,7 +34,7 @@
       "validate": {
         "required": true
       },
-      "defaultValue": "Adjust sample size from 150 to 200 participants to improve statistical power. Add secondary endpoint to assess overall survival at 12 months."
+      "defaultValue": "Approval for the XYZ-123 clinical trial is denied. The proposal is rejected due to a scientifically unsound single-arm design, an inadequate informed consent process that fails to properly disclose risks, and insufficiently defined patient safety measures."
     }
   ],
   "type": "default",
@@ -43,7 +43,7 @@
   "executionPlatformVersion": "8.7.0",
   "exporter": {
     "name": "Camunda Modeler",
-    "version": "5.36.1"
+    "version": "5.35.0"
   },
   "schemaVersion": 18
 }
