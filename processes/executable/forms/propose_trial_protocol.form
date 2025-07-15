@@ -51,7 +51,8 @@
       },
       "id": "Field_03u19u2",
       "key": "collaborators_id",
-      "valuesKey": "collaborators_id"
+      "valuesKey": "collaborators_id",
+      "readonly": true
     }
   ],
   "type": "default",

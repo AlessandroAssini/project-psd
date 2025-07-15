@@ -1,4 +1,5 @@
 module.exports.processDSA = function processDSA(req, res) {
+    res.set('Content-Type', 'application/json; charset=utf-8');
     let responded = false;
     // Timer to force exit after 30 seconds
     const timeout = setTimeout(() => {
@@ -38,7 +39,7 @@ module.exports.processDSA = function processDSA(req, res) {
             signed_at: new Date().toISOString()
         };
 
-        res.set('Content-Type', 'application/json; charset=utf-8');
+
         responded = true;
         clearTimeout(timeout);
         console.log('processDSA: Sending 200 response');

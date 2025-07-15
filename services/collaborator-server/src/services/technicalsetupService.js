@@ -2,6 +2,7 @@
 const setups = new Map();
 
 module.exports.submitTechnicalSetup = function submitTechnicalSetup(req, res) {
+    res.set('Content-Type', 'application/json; charset=utf-8');
     const { endpoint, requirements } = req.body;
     if (!endpoint || !requirements) {
         return res.status(400).send({ error: 'Missing required parameters: endpoint and requirements' });
@@ -9,7 +10,7 @@ module.exports.submitTechnicalSetup = function submitTechnicalSetup(req, res) {
     const setupId = `setup-${Date.now()}`;
     // store endpoint and requirements array
     setups.set(setupId, { endpoint, requirements });
-    res.set('Content-Type', 'application/json; charset=utf-8');
+
     res.status(200).send({
         setupId,
         status: 'SUBMITTED',

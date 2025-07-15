@@ -1,6 +1,10 @@
 module.exports.getCollaborators = function getCollaborators(req, res) {
     // Get query parameter
     const diseaseFilter = req.query.disease_area;
+
+    if (diseaseFilter.length > 50){
+        return res.status(400).send({ message: 'Disease area filter is too long' });
+    }
     
     // Support comma-separated or repeated disease_area values
     let filters = [];
