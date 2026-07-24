@@ -395,7 +395,7 @@
                       "required": ["name","detail"]
                     },
                     "example": [
-                      {"name":"Secure Network Access","detail":["Pipeline: Site Network → [VPN Client] → [IPsec Tunnel] → Trial Systems","Config: Tunnel: site-to-site","Encryption: AES-256","Subnet: 10.8.0.0/24"]},
+                      {"name":"Secure Network Access","detail":["Pipeline: Site Network → [VPN Client] → [IPsec Tunnel] → Trial Systems","Config: Tunnel: site-to-site","Encryption: AES-256","Subnet: 192.0.2.0/24"]},
                       {"name":"Clinical Data Repository","detail":["Pipeline: EHR Data → [FHIR Converter] → [Research DB] → API","Config: Server: Azure FHIR","Profile: ResearchSubject","Auth: SMART-on-FHIR"]},
                       {"name":"Data De-identification","detail":["Pipeline: Raw Data → [PHI Scanner] → [Tokenizer] → Safe Dataset","Config: Engine: HIPAA Safe Harbor","Rules: dates→year-only","IDs→pseudonyms"]},
                       {"name":"Regulatory API Gateway","detail":["Pipeline: Client → [OAuth Check] → [Audit Logger] → FHIR Server","Config: Auth: OAuth2 MTLS","Audit: 21 CFR Part 11","Rate: 500 req/sec"]},

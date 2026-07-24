@@ -406,7 +406,7 @@
                           "Pipeline: Site Network → [VPN Client] → [IPsec Tunnel] → Trial Systems",
                           "Config: Tunnel: site-to-site",
                           "Encryption: AES-256",
-                          "Subnet: 10.8.0.0/24"
+                          "Subnet: 192.0.2.0/24"
                         ]
                       },
                       {

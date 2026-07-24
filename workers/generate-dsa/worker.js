@@ -3,8 +3,8 @@ import { Camunda8 } from '@camunda8/sdk';
 const camunda = new Camunda8({
 	ZEEBE_ADDRESS: 'localhost:26500',
 	//ZEEBE_REST_ADDRESS: 'http://localhost:8088',
-	ZEEBE_CLIENT_ID: 'zeebe',
-	ZEEBE_CLIENT_SECRET: 'zecret',
+	ZEEBE_CLIENT_ID: process.env.ZEEBE_CLIENT_ID || 'zeebe',
+	ZEEBE_CLIENT_SECRET: process.env.ZEEBE_CLIENT_SECRET,
 	CAMUNDA_OAUTH_STRATEGY: 'OAUTH',
 	CAMUNDA_OAUTH_URL:
 		'http://localhost:18080/auth/realms/camunda-platform/protocol/openid-connect/token',
@@ -55,7 +55,6 @@ const worker = zeebe.createWorker({
     });
   },
 });
-
 
 
 

@@ -245,7 +245,7 @@ _Submit technical setup configuration._
 {
   "endpoint": "https://research-initiator.example.com/api",
   "requirements": [
-    {"name": "Secure Network Access", "detail": ["Pipeline: Site Network → [VPN Client] → [IPsec Tunnel] → Trial Systems", "Config: Tunnel: site-to-site", "Encryption: AES-256", "Subnet: 10.8.0.0/24"]},
+    {"name": "Secure Network Access", "detail": ["Pipeline: Site Network → [VPN Client] → [IPsec Tunnel] → Trial Systems", "Config: Tunnel: site-to-site", "Encryption: AES-256", "Subnet: 192.0.2.0/24"]},
     {"name": "Clinical Data Repository", "detail": ["Pipeline: EHR Data → [FHIR Converter] → [Research DB] → API", "Config: Server: Azure FHIR", "Profile: ResearchSubject", "Auth: SMART-on-FHIR"]}
     // ... more requirements ...
   ]

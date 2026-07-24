@@ -7,7 +7,7 @@ var collaborators = [
             "location": "Rochester, MN",
             "contact_email": "research@mayo.edu",
             "certifications": ["CLIA", "CAP", "ISO15189", "JCI"],
-            "endpoint": "http://192.168.154.55:9091/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9091/v1"
         },
         {
             "lab_id": "brain-heart-002",
@@ -17,7 +17,7 @@ var collaborators = [
             "location": "Baltimore, MD",
             "contact_email": "neuro.cardio@jhu.edu",
             "certifications": ["CAP", "CLIA", "AABB"],
-            "endpoint": "http://192.168.154.55:9092/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9092/v1"
         },
         {
             "lab_id": "onco-gen-003",
@@ -27,7 +27,7 @@ var collaborators = [
             "location": "New York, NY",
             "contact_email": "oncogenomics@mskcc.org",
             "certifications": ["CLIA", "CAP", "GMP"],
-            "endpoint": "http://192.168.154.55:9093/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9093/v1"
         },
         {
             "lab_id": "infec-psych-004",
@@ -37,7 +37,7 @@ var collaborators = [
             "location": "Boston, MA",
             "contact_email": "infectpsych@hms.harvard.edu",
             "certifications": ["BSL-3", "CAP", "ISO15189"],
-            "endpoint": "http://192.168.154.55:9094/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9094/v1"
         },
         {
             "lab_id": "endo-meta-005",
@@ -47,7 +47,7 @@ var collaborators = [
             "location": "Stanford, CA",
             "contact_email": "endocrine@stanford.edu",
             "certifications": ["CLIA", "CAP", "ISO13485"],
-            "endpoint": "http://192.168.154.55:9095/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9095/v1"
         },
         {
             "lab_id": "cardio-spec-006",
@@ -57,7 +57,7 @@ var collaborators = [
             "location": "Cleveland, OH",
             "contact_email": "cardio.research@ccf.org",
             "certifications": ["CLIA", "CAP"],
-            "endpoint": "http://192.168.154.55:9096/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9096/v1"
         },
         {
             "lab_id": "neuro-onco-007",
@@ -67,7 +67,7 @@ var collaborators = [
             "location": "Houston, TX",
             "contact_email": "neuro.onco@mdanderson.org",
             "certifications": ["CLIA", "CAP", "NCI"],
-            "endpoint": "http://192.168.154.55:9097/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9097/v1"
         },
         {
             "lab_id": "psych-gen-008",
@@ -77,7 +77,7 @@ var collaborators = [
             "location": "Los Angeles, CA",
             "contact_email": "psychgen@mednet.ucla.edu",
             "certifications": ["CAP", "CLIA"],
-            "endpoint": "http://192.168.154.55:9098/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9098/v1"
         },
         {
             "lab_id": "infec-pure-009",
@@ -87,7 +87,7 @@ var collaborators = [
             "location": "Gainesville, FL",
             "contact_email": "pathogens@ufl.edu",
             "certifications": ["BSL-4", "ISO15189"],
-            "endpoint": "http://192.168.154.55:9099/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9099/v1"
         },
         {
             "lab_id": "multi-spec-010",
@@ -97,7 +97,7 @@ var collaborators = [
             "location": "Philadelphia, PA",
             "contact_email": "integrated.research@upenn.edu",
             "certifications": ["CLIA", "CAP", "ISO15189", "BSL-3"],
-            "endpoint": "http://192.168.154.55:9100/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9100/v1"
         },
         {
             "lab_id": "endo-cardio-011",
@@ -107,7 +107,7 @@ var collaborators = [
             "location": "Boston, MA",
             "contact_email": "diabetes.heart@joslin.harvard.edu",
             "certifications": ["CLIA", "CAP"],
-            "endpoint": "http://192.168.154.55:9101/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9101/v1"
         },
         {
             "lab_id": "psych-mono-012",
@@ -117,7 +117,7 @@ var collaborators = [
             "location": "New York, NY",
             "contact_email": "psychiatry.research@mountsinai.org",
             "certifications": ["CAP", "CLIA"],
-            "endpoint": "http://192.168.154.55:9102/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9102/v1"
         },
         {
             "lab_id": "gene-wide-013",
@@ -127,7 +127,7 @@ var collaborators = [
             "location": "Cambridge, MA",
             "contact_email": "genomics@broadinstitute.org",
             "certifications": ["CLIA", "CAP", "ISO17025"],
-            "endpoint": "http://192.168.154.55:9103/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9103/v1"
         },
         {
             "lab_id": "infec-endo-014",
@@ -137,7 +137,7 @@ var collaborators = [
             "location": "Atlanta, GA",
             "contact_email": "infect.endo@emory.edu",
             "certifications": ["BSL-3", "CLIA", "CAP"],
-            "endpoint": "http://192.168.154.55:9104/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9104/v1"
         },
         {
             "lab_id": "super-multi-015",
@@ -147,7 +147,7 @@ var collaborators = [
             "location": "St. Louis, MO",
             "contact_email": "universal.research@wustl.edu",
             "certifications": ["CLIA", "CAP", "ISO15189", "BSL-4", "GMP", "JCI"],
-            "endpoint": "http://192.168.154.55:9105/v1"
+            "endpoint": "https://collaborator-api.example.invalid:9105/v1"
         }
     ]
 

@@ -63,7 +63,7 @@
         <zeebe:ioMapping>
           <zeebe:input source="noAuth" target="authentication.type" />
           <zeebe:input source="GET" target="method" />
-          <zeebe:input source="http://192.168.154.55:8080/v1/collaborators " target="url" />
+          <zeebe:input source="https://collaborator-api.example.invalid/v1/collaborators" target="url" />
           <zeebe:input source="={&#10;  &#34;disease_area&#34;: research_areas&#10;}" target="queryParameters" />
           <zeebe:input source="=false" target="storeResponse" />
           <zeebe:input source="=20" target="connectionTimeoutInSeconds" />
