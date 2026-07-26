@@ -20,12 +20,6 @@ This project was developed collaboratively in the original private repository
 This public repository is maintained as a portfolio version with the permission
 of the project contributors.
 
-## My contribution
-
-- Updated the technical setup examples and network configuration documentation.
-- Replaced environment-specific collaborator endpoints with public-safe placeholders.
-- Updated the DSA worker to read Camunda credentials from environment variables.
-
 ## Choreographed process
 
 ### Description
